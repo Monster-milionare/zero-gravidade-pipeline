@@ -96,7 +96,7 @@ troca("musica_real.py", '''        opcoes = [x for x in opcoes if not any(p in x
 anexar("vozes.py", '''# NFI: vozes do canal de humor - narrador de zoeira (rapido, animado) e papeis femininos novos
 FEMININOS |= {"crush", "chefa", "noiva", "convidada", "sogra", "jorginha"}
 GRAVES |= {"seguranca", "chefe", "padre"}
-NARRADORES_M = [("pt-BR-MacerioMultilingualNeural", "~+4Hz@+10%"), ("pt-BR-AntonioNeural", "~+3Hz@+8%")]
+NARRADORES_M = [("pt-BR-MacerioMultilingualNeural", "~+6Hz@+14%"), ("pt-BR-AntonioNeural", "~+5Hz@+12%")]
 NARRADORES_F = [("pt-BR-ThalitaMultilingualNeural", "~+3Hz@+9%")]
 NARRADORES = NARRADORES_M + NARRADORES_F''', "NFI: vozes")
 
@@ -167,8 +167,13 @@ def risada(rng, dur=2.2):
     return s / (np.abs(s).max() + 1e-6) * _env(n, 0.15, 0.9)
 
 
-EFEITOS.update({"peido": peido, "scratch": scratch, "boing": boing, "buzina": buzina, "plim": plim, "risada": risada})
-VOLUME.update({"peido": 0.7, "scratch": 0.45, "boing": 0.45, "buzina": 0.4, "plim": 0.35, "risada": 0.3})''', "NFI: efeitos de comedia")
+def splat(rng, dur=0.5):
+    n = int(SR * dur)
+    return _passa_banda(_ruido(n, rng), 120, 1800) * _env(n, 0.003, 0.09)
+
+
+EFEITOS.update({"peido": peido, "scratch": scratch, "boing": boing, "buzina": buzina, "plim": plim, "risada": risada, "splat": splat})
+VOLUME.update({"peido": 0.7, "scratch": 0.45, "boing": 0.45, "buzina": 0.4, "plim": 0.35, "risada": 0.3, "splat": 0.65})''', "NFI: efeitos de comedia")
 
 # ---------------------------------------------------------------- na tela: regra, carimbo, censura
 troca("render3d.py", '''"pov": "POV", "escolha": "VOCÊ ESCOLHE", "futuro": "VOCÊ ACORDA NO FUTURO"}''',
@@ -246,25 +251,29 @@ anexar("roteirista.py", '''# NFI: roteirista do canal de humor "Nao Faca Isso"
 PROMPT = """Voce e roteirista de Shorts de HUMOR ABSURDO em portugues do Brasil para o canal "Nao Faca Isso" (animacao 3D de bonecos redondinhos).
 Formato: {formato}. Tema: {titulo}{bloco_2d}
 
-O CANAL: o manual do que NUNCA fazer na vida. O protagonista e sempre o JORGINHO ("prot"), um cara sem nocao que faz exatamente o que
-nao se deve, do jeito mais ABSURDO possivel, na frente de quem nao devia. O narrador e um brasileiro zoeiro que fala como amigo no bar:
-girias, palavrao liberado (porra, caralho, merda, cacete, puta que pariu, vai tomar no cu) quando a piada pede, ritmo rapido.
-O humor vem do ABSURDO e da reacao das pessoas (ex.: no primeiro encontro, o Jorginho sobe na mesa e caga na frente da crush).
+O CANAL: o manual do que NUNCA fazer na vida, versao SEM FREIO. O protagonista e sempre o JORGINHO ("prot"), um animal sem nocao
+que faz o PIOR possivel, do jeito mais ABSURDO e EXAGERADO, na frente de quem nao devia. O narrador e um brasileiro puto da vida com o
+Jorginho, que conta tudo gritando e XINGANDO ele ("seu animal", "seu jumento", "esse desgracado", "filho da mae", "olha esse
+arrombado") com palavrao a vontade (porra, caralho, merda, cacete, puta que pariu, vai tomar no cu, fudeu). Ritmo de metralhadora.
+O humor vem do ABSURDO que ninguem espera e da reacao EXPLOSIVA das pessoas: grito, xingamento, torta na cara, desmaio, seguranca.
+Ex.: no primeiro encontro o Jorginho sobe na mesa e caga na frente da crush; no casamento ele joga o bolo na cara da noiva.
 
-ESTRUTURA (35 a 50 segundos de fala, 90 a 130 palavras no total, 7 a 9 cenas):
-1. GANCHO (cena 1, ate 14 palavras): "Primeiro encontro? Presta atencao, porque o Jorginho fez TUDO errado." Ja com a crush/o chefe na cena.
-2. TRES REGRAS. Cada regra ocupa 2 cenas:
-   a) o narrador anuncia ("Regra numero um: nunca, em hipotese alguma, ...") e o Jorginho FAZ a besteira (batida muda com acao);
-   b) a REACAO: a outra pessoa xinga ou reage curto e grosso (ate 10 palavras) e entra o carimbo "NAO FACA ISSO".
-   A terceira regra e a MAIS absurda (escalada).
-3. FECHO (ultima cena): "Comenta a pior coisa que voce ja fez num <situacao>. E segue, que o Jorginho nao aprende nunca."
+ESTRUTURA (30 a 45 segundos de fala, 80 a 110 palavras no total, 7 a 9 cenas):
+1. GANCHO EM FLASH-FORWARD (cena 1, ate 12 palavras): ABRE no momento mais absurdo, ja acontecendo ("Olha esse animal em cima da mesa
+   do chefe."), e o narrador volta: "Calma, eu explico." Nada de "hoje vamos ver". A pessoa tem que pensar "que porra e essa?".
+2. TRES REGRAS em ESCALADA. Cada regra ocupa 2 cenas:
+   a) o narrador anuncia xingando ("Regra numero um, seu jumento: nunca ...") e o Jorginho FAZ a besteira (batida muda com acao + sfx);
+   b) a REACAO: a outra pessoa explode (xinga curto e grosso, ate 10 palavras, grita, joga torta, desmaia) e entra o carimbo.
+   A regra 1 ja e absurda; a 2 e pior; a 3 e IMPOSSIVEL de prever (e a do flash-forward).
+3. FECHO (ultima cena): "Comenta a maior merda que voce ja fez num <situacao>. E segue, porque o Jorginho nao aprende nunca."
 
 USE "beats" (batidas) em cada cena: lista de {{"quem": "narrador|prot|f0|f1|f2", "texto": "...", "cam": "...", "acoes": [...], "sfx": "...",
 "dur": 1.6, "regra": "REGRA Nº 1", "carimbo": true, "censura": true}}. Batida muda (sem texto) com "dur" serve para a acao acontecer.
 - cam: ampla | grupo | mesa | alto | eu-frente (close do Jorginho) | eu-lado | f0 | f0c (close da outra pessoa) | f1 | f1c | f2 | f2c
-- acoes: {{"quem": "prot|f0|f1|todos", "faz": "sobe|agacha|danca|rebola|grita|treme|cai|vira|susto|comemora|aponta|olha", "para": "mesa|f0|camera"}}
+- acoes: {{"quem": "prot|f0|f1|todos", "faz": "sobe|agacha|danca|rebola|grita|treme|cai|vira|joga|susto|comemora|aponta|olha", "para": "mesa|f0|camera"}}
+  ("joga" com "para": "f0|f1|prot" = TORTA NA CARA: a torta voa e gruda na cara de quem levou)
   ("sobe" com "para": "mesa" = sobe em cima da mesa e fica la; "cai" = cai duro no chao)
-- sfx: peido | scratch (disco arranhando, na hora da besteira) | boing | buzina | plim | risada | impacto | whoosh
+- sfx: peido | scratch (disco arranhando, na hora da besteira) | splat (torta na cara) | boing | buzina | plim | risada | impacto | whoosh
 - "censura": true na batida da nojeira/pelada (o quadro fica pixelado com a tarja CENSURADO); "carimbo": true na batida da reacao.
 Cada cena tambem tem "amb" (o cenario, fixo no video), "fala" (todos os textos da cena juntos, em ordem) e "presentes": ["f0"] na cena 1.
 
@@ -292,8 +301,10 @@ _validar_planob = _validar
 
 def _validar(d):
     for c in d.get("cenas", []) if isinstance(d, dict) else []:
-        if not c.get("fala") and c.get("beats"):
-            c["fala"] = " ".join(b.get("texto", "") for b in c["beats"] if b.get("texto")).strip() or "..."
+        if c.get("beats"):
+            falas = [{"quem": b.get("quem") or "narrador", "texto": b["texto"]} for b in c["beats"] if b.get("texto")]
+            c["fala"] = " ".join(x["texto"] for x in falas).strip() or "..."
+            c.setdefault("falas", falas or [{"quem": "narrador", "texto": "..."}])
     return _validar_planob(d)''', "NFI: o roteiro de humor sai sempre 3D")
 
 print("[humor_patch] pronto.")
