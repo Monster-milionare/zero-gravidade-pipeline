@@ -211,15 +211,15 @@ const SENTADO = -0.46;      // altura da base de quem esta sentado (a toalha/mes
   // bolo de casamento no canto
   for (let k = 0; k < 3; k++) mesh(new THREE.CylinderGeometry(0.55 - k * 0.15, 0.55 - k * 0.15, 0.4, 18), M(0xfbf6ee), 5.6, 1.1 + k * 0.4, -15, a.g);
   mesh(new THREE.BoxGeometry(1.4, 0.9, 1.4), M(0xf6f1e6), 5.6, 0.45, -15, a.g);
-  hCam(a, 'ampla', [0.55, 2.6, -5.6], [0.55, 1.7, -15.0], 50);
+  hCam(a, 'ampla', [0.55, 2.6, -6.0], [0.55, 1.7, -15.0], 50);
   hCam(a, 'grupo', [-2.4, 3.0, -8.0], [0.4, 1.7, -15.8], 54);
   hCam(a, 'alto', [-3.5, 6.5, -4.0], [0, 0.8, -12], 64);
-  hCam(a, 'eu-frente', [0.75, 1.95, -15.7], [2.0, 1.75, -13.9], 46);
-  hCam(a, 'eu-lado', [-0.6, 2.2, -11.6], [2.0, 1.7, -13.9], 48);
-  hCam(a, 'f0c', [0.75, 2.25, -14.5], [-0.9, 2.1, -16.4], 44); hCam(a, 'f0', [2.6, 2.4, -12.6], [-0.9, 2.0, -16.4], 46);
-  hCam(a, 'f1c', [-0.2, 2.25, -14.2], [0.9, 2.1, -16.4], 44); hCam(a, 'f1', [-1.6, 2.4, -12.6], [0.9, 2.0, -16.4], 46);
+  hCam(a, 'eu-frente', [0.55, 1.95, -14.4], [-1.8, 1.75, -14.8], 46);
+  hCam(a, 'eu-lado', [0.8, 2.2, -12.0], [-1.8, 1.7, -14.8], 48);
+  hCam(a, 'f0c', [-0.2, 2.25, -14.5], [-0.9, 2.1, -16.4], 44); hCam(a, 'f0', [2.6, 2.4, -12.6], [-0.9, 2.0, -16.4], 46);
+  hCam(a, 'f1c', [-1.0, 2.25, -15.2], [0.9, 2.1, -16.4], 44); hCam(a, 'f1', [-1.6, 2.4, -12.6], [0.9, 2.0, -16.4], 46);
   hCam(a, 'f2c', [0.0, 2.95, -15.5], [0, 2.15, -18.6], 42); hCam(a, 'f2', [-0.8, 3.0, -13.2], [0, 2.1, -18.6], 46);
-  stdCams(a, [2.0, -13.9], [0.2, 1.7, -17.2], [[-0.9, -16.4], [0.9, -16.4], [0, -18.6]]);
+  stdCams(a, [-1.8, -14.8], [0.0, 1.7, -17.2], [[-0.9, -16.4], [0.9, -16.4], [0, -18.6]]);
   a.chaoAlt = {f0: 0.4, f1: 0.4, f2: 0.4};      // noiva, noivo e padre ficam no degrau do altar
 })();
 
@@ -268,27 +268,50 @@ const SENTADO = -0.46;      // altura da base de quem esta sentado (a toalha/mes
   const ez = x => x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x);
   // posicao: "sobe" leva o personagem ate o ponto (mesa) e o deixa EM CIMA dele (fica la ate o fim)
   window.humorPos = function (c, a, t, acoes) {
-    for (const ac of acoes) {
-      if (ac.faz !== 'sobe') continue;
+    for (const ac of acoes) {      // "-flash" = so enquanto dura (abertura em flash-forward); sem "-flash" fica ate o fim
+      if (ac.faz !== 'sobe' && !(ac.faz === 'sobe-flash' && t < ac.t1)) continue;
       const P = (a.pontos && a.pontos[ac.para]) ? a.pontos[ac.para].pos : null; if (!P) continue;
       const k = ez((t - ac.t0) / Math.max(0.2, Math.min(1.0, ac.t1 - ac.t0)));
       c.position.x += (P[0] - c.position.x) * k; c.position.z += (P[2] - c.position.z) * k;
       c.userData._sobe = {k, alt: P[1]};
     }
   };
+  // TORTA NA CARA: "joga" com "para": "f0|f1|prot" -> a torta voa num arco e gruda na cara de quem levou (fica ate o fim)
+  function tortaVoa(c, a, t, ac) {
+    a._tortas = a._tortas || {};
+    const k = ac.t0 + '|' + ac.para;
+    let m = a._tortas[k];
+    if (!m) { m = new THREE.Group(); const g2 = new THREE.Group(); g2.rotation.x = Math.PI / 2; m.add(g2);
+      mesh(new THREE.CylinderGeometry(0.34, 0.27, 0.12, 16), M(0xd8a040), 0, 0, 0, g2);
+      mesh(new THREE.SphereGeometry(0.31, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), M(0xfff6e8), 0, 0.05, 0, g2);
+      mesh(new THREE.SphereGeometry(0.08, 8, 6), M(0xc8102e), 0, 0.3, 0, g2);
+      a.g.add(m); a._tortas[k] = m; }
+    const alvo = a.chars.find(x => ac.para === 'prot' ? x.userData.prot : x.userData.id === ac.para);
+    if (!alvo) { m.visible = false; return; }
+    const da = alvo.userData, p0 = da.p0 || alvo.position, ry = da.ry0 !== undefined ? da.ry0 : alvo.rotation.y;
+    const fim = new THREE.Vector3(p0.x + Math.sin(ry) * 0.52, (da.base || 0) + 1.7 * alvo.scale.y, p0.z + Math.cos(ry) * 0.52);
+    const pc = c.userData.p0 || c.position, ini = new THREE.Vector3(pc.x, (c.userData.base || 0) + 1.5, pc.z);
+    const u = (t - ac.t0) / 0.45;
+    m.visible = u >= 0 && !(ac.faz === 'joga-flash' && t >= ac.t1);
+    if (u < 1) { m.position.lerpVectors(ini, fim, Math.max(0, u)); m.position.y += Math.sin(Math.PI * Math.max(0, u)) * 0.9; m.rotation.set(u * 7, u * 3, 0); m.scale.setScalar(1); }
+    else { m.position.copy(fim); m.rotation.set(0, ry, 0); m.scale.set(1.5, 1.5, 0.45); }
+  }
+  const _hp = window.humorPos;
+  window.humorPos = function (c, a, t, acoes) { _hp(c, a, t, acoes); for (const ac of acoes) if (ac.faz === 'joga' || ac.faz === 'joga-flash') tortaVoa(c, a, t, ac); };
   // pose: altura, bracos e tombos. Devolve {y, bE, bD}
   window.humorPose = function (c, a, t, acoes, p) {
     const d = c.userData; c.rotation.x = 0;
     if (d._sobe) { const s = d._sobe; p.y = p.y + (s.alt - d.base) * s.k + Math.sin(Math.PI * Math.min(1, s.k)) * 0.5; d._sobe = null; }
     for (const ac of acoes) {
       const ativo = t < ac.t1, u = Math.min(1, (t - ac.t0) / Math.max(0.1, ac.t1 - ac.t0));
-      if (ac.faz === 'cai') { const k = ez((t - ac.t0) / 0.5); c.rotation.x = -1.45 * k; p.y -= 0.35 * k; p.bE = -1.2; p.bD = 1.2; }   // fica caido
+      if (ac.faz === 'cai' || (ac.faz === 'cai-flash' && ativo)) { const k = ez((t - ac.t0) / 0.5); c.rotation.x = -1.45 * k; p.y -= 0.35 * k; p.bE = -1.2; p.bD = 1.2; }   // fica caido
       if (ac.faz === 'vira' ) { c.rotation.y += Math.PI * ez((t - ac.t0) / 0.4); }
       if (!ativo) continue;
       if (ac.faz === 'agacha') { const k = ez(u * 3); c.scale.y = (d.esc0 || (d.esc0 = c.scale.x)) * (1 - 0.32 * k); p.y -= 0.15 * k; p.bE = 0.9; p.bD = -0.9; }
       if (ac.faz === 'danca') { p.y += Math.abs(Math.sin(t * 8)) * 0.18; c.rotation.y += Math.sin(t * 5) * 0.5; p.bE = -2.4 + Math.sin(t * 8) * 0.8; p.bD = 2.4 + Math.sin(t * 8 + 1) * 0.8; }
       if (ac.faz === 'rebola') { c.rotation.z = Math.sin(t * 10) * 0.18; c.position.x += Math.sin(t * 10) * 0.08; p.bE = -1.6; p.bD = 1.6; }
       if (ac.faz === 'grita') { p.bE = -2.8 + Math.sin(t * 20) * 0.15; p.bD = 2.8 - Math.sin(t * 20) * 0.15; p.y += Math.abs(Math.sin(t * 16)) * 0.05; c.rotation.z = Math.sin(t * 30) * 0.04; }
+      if (ac.faz === 'joga' || ac.faz === 'joga-flash') { const k = Math.min(1, (t - ac.t0) / 0.3); p.bD = 2.6 * (1 - k) - 0.6 * k; }
       if (ac.faz === 'treme') { c.position.x += Math.sin(t * 60) * 0.03; c.rotation.z = Math.sin(t * 47) * 0.05; }
     }
     if (!acoes.some(x => x.faz === 'agacha' && t < x.t1) && d.esc0 && !acoes.some(x => x.faz === 'abaixa' && t < x.t1)) c.scale.y = d.esc0;
