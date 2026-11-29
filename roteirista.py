@@ -16,8 +16,8 @@ Formato: {formato}. Tema: {titulo}
 
 OBJETIVO: o espectador precisa ESCOLHER ASSISTIR (nao deslizar) e ver ate o fim e REASSISTIR. Tudo abaixo existe pra isso.
 
-ESTRUTURA OBRIGATORIA (45 a 60 segundos de fala, 105 a 150 palavras no total):
-1. GANCHO (cena 1, no maximo 14 palavras): uma afirmacao chocante, um numero concreto ou uma pergunta que o espectador PRECISA ver respondida. Nada de "ola", "hoje vamos falar", nem repetir o titulo palavra por palavra. Ex bons: "Em 1969, o computador da Apollo 11 quase cancelou a Lua." / "Voce tem 40 segundos pra decidir quem vive."
+ESTRUTURA OBRIGATORIA (30 a 40 segundos de fala, 75 a 105 palavras no total; video curto segura mais gente ate o fim):
+1. GANCHO (cena 1, no maximo 12 palavras, e o choque vem nas 3 PRIMEIRAS palavras): PROIBIDO abrir com data ou lugar ("Ano de 1348.", "Franca, 1429.", "Voce acorda no Egito, ano..."): a data vai no campo "ano" (aparece na tela). Comece pelo perigo, pelo absurdo ou pela pergunta: uma afirmacao chocante, um numero concreto ou uma pergunta que o espectador PRECISA ver respondida. Nada de "ola", "hoje vamos falar", nem repetir o titulo palavra por palavra. Ex bons: "Em 1969, o computador da Apollo 11 quase cancelou a Lua." / "Voce tem 40 segundos pra decidir quem vive."
 2. LACUNA ABERTA (cena 2): prometa algo concreto que so sera revelado no fim ("o ultimo detalhe muda tudo"), mas SO se voce realmente entregar.
 3. ESCALADA (cenas 3 a 6): a cada cena sobe a tensao ou a surpresa. Cada cena traz um fato novo, um numero ou uma reviravolta. Frases curtas (4 a 14 palavras), ritmo de narrador de suspense. Corte qualquer enrolacao.
 4. VIRADA (penultima cena): a revelacao prometida, a consequencia mais inesperada.
@@ -37,7 +37,7 @@ CENAS: 7 a 9 cenas. Cada cena: "fala" (1 a 2 frases, o texto completo da cena), 
 - Se o formato for "pov" ou "pov3d": narre em PRIMEIRA PESSOA, como se o espectador fosse o personagem, sempre com perigo ou decisao iminente.
 - Inclua "thumb_texto" (gancho de 2 a 4 palavras em MAIUSCULAS que gere curiosidade), "titulo_curto" (ate 24 caracteres, MAIUSCULAS), "titulo_youtube" (ate 62 caracteres, com lacuna de curiosidade e um nome ou numero concreto, sem clickbait falso) e "comentario_fixado" (1 frase que pergunta a opiniao e repete a votacao).
 HISTORIA CONSTRUIDA (regra do Andre, a mais importante): o video e um FILME em primeira pessoa, nao uma apresentacao de elenco.
-- Cena 1: SO VOCE ("prot") no lugar. O narrador diz onde voce esta e o que voce ve ou ouve. Nenhum figurante fala na cena 1.
+- Cena 1: o PERIGO ou o ABSURDO ja esta acontecendo (nada de apresentar o lugar com calma). Voce ("prot") esta no centro; nenhum figurante fala na cena 1.
 - Os personagens ENTRAM UM POR VEZ, quando a historia precisa deles: a PRIMEIRA fala de um figurante e o momento em que ele aparece
   (o narrador pode anunciar: "um colega chega correndo", "o capitao se vira pra voce"). Nunca apresente todo mundo de uma vez.
 - Tem ACAO: voce ve algo ao longe, aponta, chama alguem, ANDA ate outro lugar, ABRE uma porta, pega o radio. Para mostrar isso,
@@ -120,8 +120,11 @@ def _validar(d: dict):
     cenas = d.get("cenas")
     if not isinstance(cenas, list) or not 6 <= len(cenas) <= 10:
         return "numero de cenas fora de 6-10"
-    if len(str(cenas[0].get("fala", "")).split()) > 18:
-        return "gancho longo demais (max 18 palavras)"
+    if len(str(cenas[0].get("fala", "")).split()) > 13:
+        return "gancho longo demais (max 12 palavras)"
+    import re as _re
+    if _re.match(r"\s*(ano de|no ano|em mil|era o ano|[A-Z\u00c0-\u00dc][a-z\u00e0-\u00fc]+, ano)", str(cenas[0].get("fala", "")), _re.I):
+        return "gancho abrindo com data/lugar (comece pelo choque; a data vai no campo ano)"
     if not any(w in str(cenas[-1].get("fala", "")).lower() for w in ("comenta", "vermelho", "azul", "vota")):
         return "ultima cena sem pedido de voto/comentario"
     total = 0
@@ -155,8 +158,8 @@ def _validar(d: dict):
             c.pop("acao", None)
     if sum(1 for c in cenas if any(x.get("quem") != "narrador" for x in c.get("falas", []))) < 2:
         return "poucas falas de personagem (minimo 2 cenas com dialogo)"
-    if not 95 <= total <= 160:
-        return f"{total} palavras (precisa 95-160)"
+    if not 70 <= total <= 110:
+        return f"{total} palavras (precisa 70-110: 30 a 40 s)"
     return None
 
 
@@ -304,25 +307,29 @@ if __name__ == "__main__":
 PROMPT = """Voce e roteirista de Shorts de HUMOR ABSURDO em portugues do Brasil para o canal "Nao Faca Isso" (animacao 3D de bonecos redondinhos).
 Formato: {formato}. Tema: {titulo}{bloco_2d}
 
-O CANAL: o manual do que NUNCA fazer na vida. O protagonista e sempre o JORGINHO ("prot"), um cara sem nocao que faz exatamente o que
-nao se deve, do jeito mais ABSURDO possivel, na frente de quem nao devia. O narrador e um brasileiro zoeiro que fala como amigo no bar:
-girias, palavrao liberado (porra, caralho, merda, cacete, puta que pariu, vai tomar no cu) quando a piada pede, ritmo rapido.
-O humor vem do ABSURDO e da reacao das pessoas (ex.: no primeiro encontro, o Jorginho sobe na mesa e caga na frente da crush).
+O CANAL: o manual do que NUNCA fazer na vida, versao SEM FREIO. O protagonista e sempre o JORGINHO ("prot"), um animal sem nocao
+que faz o PIOR possivel, do jeito mais ABSURDO e EXAGERADO, na frente de quem nao devia. O narrador e um brasileiro puto da vida com o
+Jorginho, que conta tudo gritando e XINGANDO ele ("seu animal", "seu jumento", "esse desgracado", "filho da mae", "olha esse
+arrombado") com palavrao a vontade (porra, caralho, merda, cacete, puta que pariu, vai tomar no cu, fudeu). Ritmo de metralhadora.
+O humor vem do ABSURDO que ninguem espera e da reacao EXPLOSIVA das pessoas: grito, xingamento, torta na cara, desmaio, seguranca.
+Ex.: no primeiro encontro o Jorginho sobe na mesa e caga na frente da crush; no casamento ele joga o bolo na cara da noiva.
 
-ESTRUTURA (35 a 50 segundos de fala, 90 a 130 palavras no total, 7 a 9 cenas):
-1. GANCHO (cena 1, ate 14 palavras): "Primeiro encontro? Presta atencao, porque o Jorginho fez TUDO errado." Ja com a crush/o chefe na cena.
-2. TRES REGRAS. Cada regra ocupa 2 cenas:
-   a) o narrador anuncia ("Regra numero um: nunca, em hipotese alguma, ...") e o Jorginho FAZ a besteira (batida muda com acao);
-   b) a REACAO: a outra pessoa xinga ou reage curto e grosso (ate 10 palavras) e entra o carimbo "NAO FACA ISSO".
-   A terceira regra e a MAIS absurda (escalada).
-3. FECHO (ultima cena): "Comenta a pior coisa que voce ja fez num <situacao>. E segue, que o Jorginho nao aprende nunca."
+ESTRUTURA (30 a 45 segundos de fala, 80 a 110 palavras no total, 7 a 9 cenas):
+1. GANCHO EM FLASH-FORWARD (cena 1, ate 12 palavras): ABRE no momento mais absurdo, ja acontecendo ("Olha esse animal em cima da mesa
+   do chefe."), e o narrador volta: "Calma, eu explico." Nada de "hoje vamos ver". A pessoa tem que pensar "que porra e essa?".
+2. TRES REGRAS em ESCALADA. Cada regra ocupa 2 cenas:
+   a) o narrador anuncia xingando ("Regra numero um, seu jumento: nunca ...") e o Jorginho FAZ a besteira (batida muda com acao + sfx);
+   b) a REACAO: a outra pessoa explode (xinga curto e grosso, ate 10 palavras, grita, joga torta, desmaia) e entra o carimbo.
+   A regra 1 ja e absurda; a 2 e pior; a 3 e IMPOSSIVEL de prever (e a do flash-forward).
+3. FECHO (ultima cena): "Comenta a maior merda que voce ja fez num <situacao>. E segue, porque o Jorginho nao aprende nunca."
 
 USE "beats" (batidas) em cada cena: lista de {{"quem": "narrador|prot|f0|f1|f2", "texto": "...", "cam": "...", "acoes": [...], "sfx": "...",
 "dur": 1.6, "regra": "REGRA Nº 1", "carimbo": true, "censura": true}}. Batida muda (sem texto) com "dur" serve para a acao acontecer.
 - cam: ampla | grupo | mesa | alto | eu-frente (close do Jorginho) | eu-lado | f0 | f0c (close da outra pessoa) | f1 | f1c | f2 | f2c
-- acoes: {{"quem": "prot|f0|f1|todos", "faz": "sobe|agacha|danca|rebola|grita|treme|cai|vira|susto|comemora|aponta|olha", "para": "mesa|f0|camera"}}
+- acoes: {{"quem": "prot|f0|f1|todos", "faz": "sobe|agacha|danca|rebola|grita|treme|cai|vira|joga|susto|comemora|aponta|olha", "para": "mesa|f0|camera"}}
+  ("joga" com "para": "f0|f1|prot" = TORTA NA CARA: a torta voa e gruda na cara de quem levou)
   ("sobe" com "para": "mesa" = sobe em cima da mesa e fica la; "cai" = cai duro no chao)
-- sfx: peido | scratch (disco arranhando, na hora da besteira) | boing | buzina | plim | risada | impacto | whoosh
+- sfx: peido | scratch (disco arranhando, na hora da besteira) | splat (torta na cara) | boing | buzina | plim | risada | impacto | whoosh
 - "censura": true na batida da nojeira/pelada (o quadro fica pixelado com a tarja CENSURADO); "carimbo": true na batida da reacao.
 Cada cena tambem tem "amb" (o cenario, fixo no video), "fala" (todos os textos da cena juntos, em ordem) e "presentes": ["f0"] na cena 1.
 
@@ -351,6 +358,8 @@ _validar_planob = _validar
 
 def _validar(d):
     for c in d.get("cenas", []) if isinstance(d, dict) else []:
-        if not c.get("fala") and c.get("beats"):
-            c["fala"] = " ".join(b.get("texto", "") for b in c["beats"] if b.get("texto")).strip() or "..."
+        if c.get("beats"):
+            falas = [{"quem": b.get("quem") or "narrador", "texto": b["texto"]} for b in c["beats"] if b.get("texto")]
+            c["fala"] = " ".join(x["texto"] for x in falas).strip() or "..."
+            c.setdefault("falas", falas or [{"quem": "narrador", "texto": "..."}])
     return _validar_planob(d)

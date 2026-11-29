@@ -303,5 +303,10 @@ def risada(rng, dur=2.2):
     return s / (np.abs(s).max() + 1e-6) * _env(n, 0.15, 0.9)
 
 
-EFEITOS.update({"peido": peido, "scratch": scratch, "boing": boing, "buzina": buzina, "plim": plim, "risada": risada})
-VOLUME.update({"peido": 0.7, "scratch": 0.45, "boing": 0.45, "buzina": 0.4, "plim": 0.35, "risada": 0.3})
+def splat(rng, dur=0.5):
+    n = int(SR * dur)
+    return _passa_banda(_ruido(n, rng), 120, 1800) * _env(n, 0.003, 0.09)
+
+
+EFEITOS.update({"peido": peido, "scratch": scratch, "boing": boing, "buzina": buzina, "plim": plim, "risada": risada, "splat": splat})
+VOLUME.update({"peido": 0.7, "scratch": 0.45, "boing": 0.45, "buzina": 0.4, "plim": 0.35, "risada": 0.3, "splat": 0.65})

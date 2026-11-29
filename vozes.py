@@ -103,6 +103,6 @@ class Elenco:
 # NFI: vozes do canal de humor - narrador de zoeira (rapido, animado) e papeis femininos novos
 FEMININOS |= {"crush", "chefa", "noiva", "convidada", "sogra", "jorginha"}
 GRAVES |= {"seguranca", "chefe", "padre"}
-NARRADORES_M = [("pt-BR-MacerioMultilingualNeural", "~+4Hz@+10%"), ("pt-BR-AntonioNeural", "~+3Hz@+8%")]
+NARRADORES_M = [("pt-BR-MacerioMultilingualNeural", "~+6Hz@+14%"), ("pt-BR-AntonioNeural", "~+5Hz@+12%")]
 NARRADORES_F = [("pt-BR-ThalitaMultilingualNeural", "~+3Hz@+9%")]
 NARRADORES = NARRADORES_M + NARRADORES_F
