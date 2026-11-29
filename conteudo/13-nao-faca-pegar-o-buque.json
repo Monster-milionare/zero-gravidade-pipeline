@@ -1,0 +1,253 @@
+{
+ "id": "13-nao-faca-pegar-o-buque",
+ "ordem": 13,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer quando jogam o buquê",
+ "titulo_youtube": "Ele se CASOU com o próprio buquê",
+ "titulo_curto": "O BUQUÊ",
+ "thumb_texto": "CASOU COM O MATO",
+ "descricao": "A noiva jogou o buquê e o Jorginho levou a brincadeira a sério demais.",
+ "comentario_fixado": "Você já viu briga por causa de buquê?",
+ "tags": [
+  "casamento",
+  "buque",
+  "festa",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "noiva",
+   "convidada",
+   "padre"
+  ],
+  "amb": {
+   "casamento": [
+    "noiva",
+    "convidada",
+    "padre"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse jumento tá casando com um buquê no meio da igreja.",
+     "cam": "ampla",
+     "sfx": "plim",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca",
+       "dur": 3
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "fala": "Esse jumento tá casando com um buquê no meio da igreja. Calma, eu explico."
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número um, seu animal: não disputa o buquê no grito.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Sai da frente que esse mato é meu!",
+     "cam": "eu-frente",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita"
+      },
+      {
+       "quem": "f1",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número um, seu animal: não disputa o buquê no grito. Sai da frente que esse mato é meu!"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Você me atropelou, seu filho da mãe!",
+     "cam": "f1c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "cai"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Você me atropelou, seu filho da mãe!"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número dois: não usa as flores como desodorante.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "dur": 1.6,
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha",
+       "dur": 1.6
+      },
+      {
+       "quem": "prot",
+       "faz": "treme",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Agora o sovaco tá cheirando a noivado.",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número dois: não usa as flores como desodorante. Agora o sovaco tá cheirando a noivado."
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Meu buquê, seu porco do caralho!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Meu buquê, seu porco do caralho!"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a regra três, seu desgraçado: nunca exige que o padre te case com o buquê.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "dur": 1.8,
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Eu aceito esse mato na saúde e na rinite.",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a regra três, seu desgraçado: nunca exige que o padre te case com o buquê. Eu aceito esse mato na saúde e na rinite."
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "f2",
+     "texto": "Sai da minha igreja, criatura dos infernos!",
+     "cam": "f2c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "grita"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O buquê pediu o divórcio na mesma tarde.",
+     "cam": "ampla",
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Sai da minha igreja, criatura dos infernos! O buquê pediu o divórcio na mesma tarde."
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta a maior confusão que você já viu num casamento. E segue, porque o Jorginho não aprende nunca.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta a maior confusão que você já viu num casamento. E segue, porque o Jorginho não aprende nunca."
+  }
+ ]
+}

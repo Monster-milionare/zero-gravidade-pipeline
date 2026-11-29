@@ -1,0 +1,245 @@
+{
+ "id": "12-nao-faca-dividir-a-conta",
+ "ordem": 12,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer na hora de dividir a conta",
+ "titulo_youtube": "Ele tentou pagar a conta REBOLANDO",
+ "titulo_curto": "DIVIDIR A CONTA",
+ "thumb_texto": "PAGOU REBOLANDO",
+ "descricao": "A conta chegou e o Jorginho resolveu pagar com tudo, menos dinheiro.",
+ "comentario_fixado": "Qual a pior desculpa que você já ouviu na hora da conta?",
+ "tags": [
+  "conta",
+  "restaurante",
+  "amigo caloteiro",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "vizinho",
+   "garcom"
+  ],
+  "amb": {
+   "restaurante": [
+    "vizinho",
+    "garcom"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse animal tentou pagar o jantar rebolando em cima da mesa.",
+     "cam": "ampla",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe-flash",
+       "para": "mesa",
+       "dur": 3
+      },
+      {
+       "quem": "prot",
+       "faz": "rebola",
+       "dur": 3
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "presentes": [
+    "f0"
+   ],
+   "fala": "Esse animal tentou pagar o jantar rebolando em cima da mesa. Calma, eu explico."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número um, seu jumento: não finge que esqueceu a carteira.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Ih, rapaz, ficou na outra bermuda.",
+     "cam": "eu-frente",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número um, seu jumento: não finge que esqueceu a carteira. Ih, rapaz, ficou na outra bermuda."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Você só tem uma bermuda, desgraçado!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Você só tem uma bermuda, desgraçado!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número dois: não divide a conta no centavo.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "prot",
+     "texto": "Você olhou minha batata. São dois reais.",
+     "cam": "eu-frente",
+     "sfx": "plim",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "f0"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número dois: não divide a conta no centavo. Você olhou minha batata. São dois reais."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Vai se foder com esses dois reais!",
+     "cam": "f0",
+     "carimbo": true,
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Vai se foder com esses dois reais!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a regra três, seu desgraçado: nunca sobe na mesa e oferece rebolado como pagamento.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "dur": 1.8,
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe",
+       "para": "mesa"
+      },
+      {
+       "quem": "prot",
+       "faz": "rebola",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Aceita no débito ou no requebrado?",
+     "cam": "mesa"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a regra três, seu desgraçado: nunca sobe na mesa e oferece rebolado como pagamento. Aceita no débito ou no requebrado?"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "A casa só aceita pix, caralho!",
+     "cam": "f1c",
+     "carimbo": true,
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "grita"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O vizinho pagou tudo e mudou de bairro.",
+     "cam": "ampla",
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "A casa só aceita pix, caralho! O vizinho pagou tudo e mudou de bairro."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta a pior desculpa que você já deu na hora da conta. E segue, porque o Jorginho não aprende nunca.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta a pior desculpa que você já deu na hora da conta. E segue, porque o Jorginho não aprende nunca."
+  }
+ ]
+}

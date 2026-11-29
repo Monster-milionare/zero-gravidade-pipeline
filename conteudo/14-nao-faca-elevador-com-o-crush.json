@@ -1,0 +1,250 @@
+{
+ "id": "14-nao-faca-elevador-com-o-crush",
+ "ordem": 14,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer no elevador com o crush",
+ "titulo_youtube": "Ele TRAVOU o elevador pra fazer serenata",
+ "titulo_curto": "ELEVADOR COM O CRUSH",
+ "thumb_texto": "SERENATA TRAVADA",
+ "descricao": "Três andares com a crush. O Jorginho só precisava ficar quieto.",
+ "comentario_fixado": "O que você faz quando entra no elevador com o crush?",
+ "tags": [
+  "crush",
+  "elevador",
+  "cantada",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "crush",
+   "vizinho"
+  ],
+  "amb": {
+   "elevador": [
+    "crush",
+    "vizinho"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Ouve esse animal berrando serenata no elevador travado.",
+     "cam": "ampla",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita",
+       "dur": 3
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "presentes": [
+    "f0",
+    "f1"
+   ],
+   "fala": "Ouve esse animal berrando serenata no elevador travado. Calma, eu explico."
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número um, seu jumento: não faz biquinho no espelho.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Espelho meu, existe alguém mais gostoso que eu?",
+     "cam": "eu-frente",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "rebola",
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número um, seu jumento: não faz biquinho no espelho. Espelho meu, existe alguém mais gostoso que eu?"
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Meu Deus, que homem ridículo.",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "vira"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Meu Deus, que homem ridículo."
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número dois: não solta cantada de elevador.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "prot",
+     "texto": "Gata, você é meu andar. Só subo por você.",
+     "cam": "eu-frente",
+     "sfx": "plim",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "f0"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número dois: não solta cantada de elevador. Gata, você é meu andar. Só subo por você."
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Eu subo de escada, puta que pariu!",
+     "cam": "f1c",
+     "carimbo": true,
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Eu subo de escada, puta que pariu!"
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a regra três, seu desgraçado: nunca trava o elevador pra fazer serenata.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "dur": 1.8,
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "todos",
+       "faz": "treme",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Essa é pra você, rainha do terceiro andar!",
+     "cam": "eu-frente",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca",
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a regra três, seu desgraçado: nunca trava o elevador pra fazer serenata. Essa é pra você, rainha do terceiro andar!"
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Ela desmaiou de vergonha.",
+     "cam": "ampla",
+     "carimbo": true,
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "cai"
+      }
+     ]
+    },
+    {
+     "quem": "f1",
+     "texto": "Acaba logo, filho de uma égua!",
+     "cam": "f1",
+     "sfx": "risada",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Ela desmaiou de vergonha. Acaba logo, filho de uma égua!"
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta a pior cantada que você já ouviu. E segue, porque o Jorginho não aprende nunca.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta a pior cantada que você já ouviu. E segue, porque o Jorginho não aprende nunca."
+  }
+ ]
+}

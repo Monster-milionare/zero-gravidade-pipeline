@@ -1,0 +1,252 @@
+{
+ "id": "15-nao-faca-garcom-errou-o-pedido",
+ "ordem": 15,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer quando o garçom erra o pedido",
+ "titulo_youtube": "Ele fez GREVE em cima da mesa do restaurante",
+ "titulo_curto": "PEDIDO ERRADO",
+ "thumb_texto": "GREVE NA MESA",
+ "descricao": "Veio salada no lugar do bife e o Jorginho declarou guerra.",
+ "comentario_fixado": "Você reclama quando o pedido vem errado ou come calado?",
+ "tags": [
+  "garcom",
+  "restaurante",
+  "pedido errado",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "convidada",
+   "garcom"
+  ],
+  "amb": {
+   "restaurante": [
+    "convidada",
+    "garcom"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse animal fez greve em cima da mesa por um bife.",
+     "cam": "ampla",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe-flash",
+       "para": "mesa",
+       "dur": 3
+      },
+      {
+       "quem": "prot",
+       "faz": "grita",
+       "dur": 3
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "presentes": [
+    "f0"
+   ],
+   "fala": "Esse animal fez greve em cima da mesa por um bife. Calma, eu explico."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número um, seu jumento: não chama o garçom assobiando.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Ô campeão! Fiu fiu! Veio mato no meu prato!",
+     "cam": "eu-frente",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "f1"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número um, seu jumento: não chama o garçom assobiando. Ô campeão! Fiu fiu! Veio mato no meu prato!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Assobia pra sua avó, seu infeliz!",
+     "cam": "f1c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Assobia pra sua avó, seu infeliz!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número dois: não chora abraçado na alface.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "prot",
+     "texto": "Eu sonhei com um boi, não com um jardim!",
+     "cam": "eu-frente",
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme",
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número dois: não chora abraçado na alface. Eu sonhei com um boi, não com um jardim!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Para com essa merda, tá todo mundo olhando!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "plim",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Para com essa merda, tá todo mundo olhando!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a regra três, seu desgraçado: nunca sobe na mesa e declara greve de fome.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "dur": 1.8,
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe",
+       "para": "mesa"
+      },
+      {
+       "quem": "prot",
+       "faz": "comemora",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Só desço com bife! E com fritas!",
+     "cam": "mesa",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a regra três, seu desgraçado: nunca sobe na mesa e declara greve de fome. Só desço com bife! E com fritas!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Eu não conheço esse corno!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "vira"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A greve durou até chegar a sobremesa.",
+     "cam": "ampla",
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Eu não conheço esse corno! A greve durou até chegar a sobremesa."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta o pedido mais errado que já chegou na sua mesa. E segue, porque o Jorginho não aprende nunca.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta o pedido mais errado que já chegou na sua mesa. E segue, porque o Jorginho não aprende nunca."
+  }
+ ]
+}

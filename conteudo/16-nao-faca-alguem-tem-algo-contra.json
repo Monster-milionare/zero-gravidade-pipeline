@@ -1,0 +1,243 @@
+{
+ "id": "16-nao-faca-alguem-tem-algo-contra",
+ "ordem": 16,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer quando o padre pergunta se alguém é contra",
+ "titulo_youtube": "Ele foi CONTRA o casamento por causa de COXINHA",
+ "titulo_curto": "SOU CONTRA",
+ "thumb_texto": "EU SOU CONTRA",
+ "descricao": "O padre fez a pergunta. A igreja inteira calou. Menos o Jorginho.",
+ "comentario_fixado": "Você já viu alguém interromper um casamento?",
+ "tags": [
+  "casamento",
+  "padre",
+  "coxinha",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "noiva",
+   "noivo",
+   "padre"
+  ],
+  "amb": {
+   "casamento": [
+    "noiva",
+    "noivo",
+    "padre"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse jumento parou um casamento por causa de coxinha.",
+     "cam": "ampla",
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita",
+       "dur": 3
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "fala": "Esse jumento parou um casamento por causa de coxinha. Calma, eu explico."
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número um, seu animal: na hora da pergunta, não levanta a mão.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Padre, posso ir no banheiro rapidinho?",
+     "cam": "eu-frente",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número um, seu animal: na hora da pergunta, não levanta a mão. Padre, posso ir no banheiro rapidinho?"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "f2",
+     "texto": "Senta essa bunda no banco, praga!",
+     "cam": "f2c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Senta essa bunda no banco, praga!"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número dois: não faz suspense pra ganhar atenção.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "dur": 2,
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca",
+       "dur": 2
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Eu tenho uma coisa... mas esqueci.",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número dois: não faz suspense pra ganhar atenção. Eu tenho uma coisa... mas esqueci."
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Quer me matar do coração, caralho?",
+     "cam": "f1c",
+     "carimbo": true,
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "treme"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Quer me matar do coração, caralho?"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a regra três, seu desgraçado: nunca é contra porque o buffet não tem coxinha.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "prot",
+     "texto": "Sou contra! Casamento sem coxinha é golpe!",
+     "cam": "eu-frente",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a regra três, seu desgraçado: nunca é contra porque o buffet não tem coxinha. Sou contra! Casamento sem coxinha é golpe!"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Some daqui, seu esfomeado do cacete!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A noiva desmaiou. O padre pediu coxinha.",
+     "cam": "ampla",
+     "sfx": "risada",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "cai"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Some daqui, seu esfomeado do cacete! A noiva desmaiou. O padre pediu coxinha."
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta o que não pode faltar numa festa. E segue, porque o Jorginho não aprende nunca.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta o que não pode faltar numa festa. E segue, porque o Jorginho não aprende nunca."
+  }
+ ]
+}
