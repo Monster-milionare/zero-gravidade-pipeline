@@ -1,19 +1,13 @@
 {
- "data": "2026-11-28",
+ "data": "2026-11-29",
  "shorts": [
   {
-   "slot": 2,
-   "id": "01-nao-faca-primeiro-encontro",
-   "motor": "3d",
-   "publicar_em": "2026-11-28T17:05:00Z"
-  },
-  {
    "slot": 3,
-   "id": "02-nao-faca-entrevista-de-emprego",
+   "id": "05-nao-faca-jantar-com-a-sogra",
    "motor": "3d",
-   "publicar_em": "2026-11-28T21:15:00Z"
+   "publicar_em": "2026-11-29T21:15:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-11-28T21:46:16+00:00"
+ "gerado_em": "2026-11-29T16:55:32+00:00"
 }
