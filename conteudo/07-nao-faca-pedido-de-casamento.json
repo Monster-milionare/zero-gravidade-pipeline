@@ -1,1 +1,236 @@
-{"id":"07-nao-faca-pedido-de-casamento","ordem":7,"formato":"nao-faca","motor":"3d","estilo":"aquarela","titulo":"O que NÃO fazer no pedido de casamento","titulo_youtube":"O que NUNCA fazer na hora de pedir em casamento","titulo_curto":"PEDIDO DE CASAMENTO","thumb_texto":"CADÊ A ALIANÇA?","descricao":"O Jorginho resolveu pedir a namorada em casamento. Ela ainda está tentando esquecer.","comentario_fixado":"Conta aí: qual foi o pedido de casamento mais vergonhoso que você já viu?","tags":["pedido de casamento","namoro","restaurante","alianca","humor","comedia","nao faca isso","jorginho","zoeira"],"elenco":{"prot":"jorginho","f":["crush","garcom"],"amb":{"restaurante":["crush","garcom"]}},"cenas":[{"amb":"restaurante","beats":[{"quem":"narrador","texto":"Vai pedir em casamento? Então olha o que o Jorginho aprontou.","cam":"ampla"},{"quem":"f0","texto":"Amor, por que você tá suando tanto?","cam":"f0c"}],"emocao":"feliz","clima":"animada","fala":"Vai pedir em casamento? Então olha o que o Jorginho aprontou. Amor, por que você tá suando tanto?","presentes":["f0"]},{"amb":"restaurante","beats":[{"quem":"narrador","texto":"Regra número um: não esconde a aliança dentro do pastel.","cam":"ampla","regra":"REGRA Nº 1"},{"quem":"prot","texto":"Come, amor. Morde com força.","cam":"eu-frente","acoes":[{"quem":"prot","faz":"aponta","para":"f0"}]}],"emocao":"feliz","clima":"animada","fala":"Regra número um: não esconde a aliança dentro do pastel. Come, amor. Morde com força."},{"amb":"restaurante","beats":[{"quem":"f0","texto":"Quase quebrei o dente, seu animal!","cam":"f0c","carimbo":true,"sfx":"scratch","acoes":[{"quem":"f0","faz":"grita"}]}],"emocao":"surpreso","clima":"animada","fala":"Quase quebrei o dente, seu animal!"},{"amb":"restaurante","beats":[{"quem":"narrador","texto":"Regra número dois: não pede o dinheiro da aliança de volta antes da resposta.","cam":"ampla","regra":"REGRA Nº 2"},{"quem":"prot","texto":"Se for não, me avisa, que ainda tá na garantia.","cam":"eu-frente"}],"emocao":"feliz","clima":"animada","fala":"Regra número dois: não pede o dinheiro da aliança de volta antes da resposta. Se for não, me avisa, que ainda tá na garantia."},{"amb":"restaurante","beats":[{"quem":"f0","texto":"Que porra de romantismo é essa?","cam":"f0c","carimbo":true,"sfx":"boing","acoes":[{"quem":"f0","faz":"susto"}]}],"emocao":"surpreso","clima":"animada","fala":"Que porra de romantismo é essa?"},{"amb":"restaurante","beats":[{"quem":"narrador","texto":"E a regra de ouro: nunca ajoelha depois de três pratos de feijoada.","cam":"ampla","regra":"REGRA Nº 3"},{"quem":"","texto":"","cam":"ampla","dur":1.6,"sfx":"peido","censura":true,"acoes":[{"quem":"prot","faz":"agacha"},{"quem":"todos","faz":"treme"}]},{"quem":"prot","texto":"Casa comigo! E não respira agora.","cam":"eu-frente"}],"emocao":"feliz","clima":"animada","fala":"E a regra de ouro: nunca ajoelha depois de três pratos de feijoada. Casa comigo! E não respira agora."},{"amb":"restaurante","beats":[{"quem":"","texto":"","cam":"ampla","dur":1.2,"sfx":"impacto","acoes":[{"quem":"f1","faz":"cai"}]},{"quem":"f0","texto":"O garçom desmaiou, e a minha resposta é não.","cam":"f0c"},{"quem":"narrador","texto":"A aliança ficou de gorjeta.","cam":"ampla","carimbo":true,"sfx":"risada"}],"emocao":"surpreso","clima":"animada","fala":"O garçom desmaiou, e a minha resposta é não. A aliança ficou de gorjeta."},{"amb":"restaurante","beats":[{"quem":"narrador","texto":"Comenta o pior pedido que você já viu. E segue, que o Jorginho não aprende nunca.","cam":"ampla"}],"emocao":"feliz","clima":"animada","fala":"Comenta o pior pedido que você já viu. E segue, que o Jorginho não aprende nunca."}]}
+{
+ "id": "07-nao-faca-pedido-de-casamento",
+ "ordem": 7,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer no pedido de casamento",
+ "titulo_youtube": "Ele pediu ela em casamento com uma TORTA",
+ "titulo_curto": "PEDIDO DE CASAMENTO",
+ "thumb_texto": "ELA DISSE NÃO",
+ "descricao": "O Jorginho resolveu pedir a crush em casamento. No primeiro encontro.",
+ "comentario_fixado": "Qual o pedido mais vergonhoso que você já viu?",
+ "tags": [
+  "pedido de casamento",
+  "namoro",
+  "restaurante",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira",
+  "humor absurdo"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "crush",
+   "garcom"
+  ],
+  "amb": {
+   "restaurante": [
+    "crush",
+    "garcom"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse animal pediu a menina em casamento com uma torta na cara.",
+     "cam": "ampla",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "joga-flash",
+       "para": "f0",
+       "dur": 3.0
+      }
+     ],
+     "sfx": "splat"
+    },
+    {
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Esse animal pediu a menina em casamento com uma torta na cara. Calma, eu explico.",
+   "presentes": [
+    "f0"
+   ]
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número um, seu jumento: não pede em casamento no primeiro encontro.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Casa comigo? A gente se conheceu ontem, mas eu sinto.",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número um, seu jumento: não pede em casamento no primeiro encontro. Casa comigo? A gente se conheceu ontem, mas eu sinto."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Tá maluco? Eu nem sei seu sobrenome!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Tá maluco? Eu nem sei seu sobrenome!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra dois: não pede o garçom pra cantar pagode no meio do pedido.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "f1",
+     "texto": "Eu não canto pagode, senhor.",
+     "cam": "f1"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "dur": 2.0,
+     "cam": "ampla",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca",
+       "dur": 2.0
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra dois: não pede o garçom pra cantar pagode no meio do pedido. Eu não canto pagode, senhor."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Que vergonha, puta que pariu.",
+     "cam": "f0",
+     "carimbo": true,
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "vira"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Que vergonha, puta que pariu."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a regra três, seu desgraçado: nunca esconde a aliança dentro de uma torta e taca na cara dela.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "dur": 1.4,
+     "cam": "ampla",
+     "sfx": "splat",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "joga",
+       "para": "f0"
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Achou a aliança? Tá aí no seu nariz!",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a regra três, seu desgraçado: nunca esconde a aliança dentro de uma torta e taca na cara dela. Achou a aliança? Tá aí no seu nariz!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Nunca mais me liga, seu animal!",
+     "cam": "f0",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita",
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ela disse não. O garçom disse sim.",
+     "cam": "ampla",
+     "carimbo": true,
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Nunca mais me liga, seu animal! Ela disse não. O garçom disse sim."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta o pedido mais vergonhoso que você já viu. E segue, porque o Jorginho não aprende nunca.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta o pedido mais vergonhoso que você já viu. E segue, porque o Jorginho não aprende nunca."
+  }
+ ]
+}

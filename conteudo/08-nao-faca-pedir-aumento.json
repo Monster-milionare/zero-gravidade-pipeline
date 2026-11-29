@@ -1,1 +1,243 @@
-{"id":"08-nao-faca-pedir-aumento","ordem":8,"formato":"nao-faca","motor":"3d","estilo":"aquarela","titulo":"O que NÃO fazer quando pede aumento pro chefe","titulo_youtube":"O que NUNCA fazer na hora de pedir aumento","titulo_curto":"PEDINDO AUMENTO","thumb_texto":"PATRÃOZINHO!","descricao":"O Jorginho foi pedir aumento. Saiu devendo para a firma.","comentario_fixado":"Qual foi a resposta mais cara de pau que você já ouviu quando pediu aumento?","tags":["aumento","chefe","salario","trabalho","escritorio","humor","comedia","nao faca isso","jorginho","zoeira"],"elenco":{"prot":"jorginho","f":["chefe"],"amb":{"escritorio":["chefe"]}},"cenas":[{"amb":"escritorio","beats":[{"quem":"narrador","texto":"Vai pedir aumento? Calma, porque o Jorginho foi antes de você.","cam":"ampla"},{"quem":"f0","texto":"Fala logo, Jorginho. Tenho reunião.","cam":"f0c"}],"emocao":"feliz","clima":"animada","fala":"Vai pedir aumento? Calma, porque o Jorginho foi antes de você. Fala logo, Jorginho. Tenho reunião.","presentes":["f0"]},{"amb":"escritorio","beats":[{"quem":"narrador","texto":"Regra número um: não chega dançando e chamando o chefe de patrãozinho.","cam":"ampla","regra":"REGRA Nº 1"},{"quem":"","texto":"","cam":"ampla","dur":1.4,"sfx":"boing","acoes":[{"quem":"prot","faz":"danca"}]},{"quem":"prot","texto":"E aí, patrãozinho, solta o dinheiro do pai!","cam":"eu-frente","acoes":[{"quem":"prot","faz":"aponta","para":"f0"}]}],"emocao":"feliz","clima":"animada","fala":"Regra número um: não chega dançando e chamando o chefe de patrãozinho. E aí, patrãozinho, solta o dinheiro do pai!"},{"amb":"escritorio","beats":[{"quem":"f0","texto":"Patrãozinho é o cacete!","cam":"f0c","carimbo":true,"sfx":"scratch","acoes":[{"quem":"f0","faz":"grita"}]}],"emocao":"surpreso","clima":"animada","fala":"Patrãozinho é o cacete!"},{"amb":"escritorio","beats":[{"quem":"narrador","texto":"Regra número dois: não mostra os boletos fazendo teatro no chão.","cam":"ampla","regra":"REGRA Nº 2"},{"quem":"","texto":"","cam":"ampla","dur":1.5,"sfx":"impacto","acoes":[{"quem":"prot","faz":"cai"}]},{"quem":"prot","texto":"Me ajuda, doutor, o boleto tá me comendo vivo!","cam":"eu-frente","acoes":[{"quem":"prot","faz":"treme"}]}],"emocao":"feliz","clima":"animada","fala":"Regra número dois: não mostra os boletos fazendo teatro no chão. Me ajuda, doutor, o boleto tá me comendo vivo!"},{"amb":"escritorio","beats":[{"quem":"f0","texto":"Para com essa palhaçada, cacete.","cam":"f0c","carimbo":true,"sfx":"boing"}],"emocao":"surpreso","clima":"animada","fala":"Para com essa palhaçada, cacete."},{"amb":"escritorio","beats":[{"quem":"narrador","texto":"E a regra número três: nunca sobe na mesa e rebola até ele dizer sim.","cam":"ampla","regra":"REGRA Nº 3"},{"quem":"","texto":"","cam":"mesa","dur":1.2,"sfx":"boing","acoes":[{"quem":"prot","faz":"sobe","para":"mesa"}]},{"quem":"prot","texto":"Só desço com trinta por cento!","cam":"mesa","sfx":"buzina","acoes":[{"quem":"prot","faz":"rebola"}]}],"emocao":"feliz","clima":"animada","fala":"E a regra número três: nunca sobe na mesa e rebola até ele dizer sim. Só desço com trinta por cento!"},{"amb":"escritorio","beats":[{"quem":"f0","texto":"Tá bom. Trinta por cento a menos.","cam":"f0"},{"quem":"narrador","texto":"E o desconto começou no mesmo dia.","cam":"ampla","carimbo":true,"sfx":"risada"}],"emocao":"surpreso","clima":"animada","fala":"Tá bom. Trinta por cento a menos. E o desconto começou no mesmo dia."},{"amb":"escritorio","beats":[{"quem":"narrador","texto":"Comenta como foi o seu pedido de aumento. E segue, que o Jorginho não aprende nunca.","cam":"ampla"}],"emocao":"feliz","clima":"animada","fala":"Comenta como foi o seu pedido de aumento. E segue, que o Jorginho não aprende nunca."}]}
+{
+ "id": "08-nao-faca-pedir-aumento",
+ "ordem": 8,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer quando pede aumento",
+ "titulo_youtube": "Ele pediu aumento EM CIMA da mesa do chefe",
+ "titulo_curto": "PEDIR AUMENTO",
+ "thumb_texto": "TORTA NO CHEFE",
+ "descricao": "O Jorginho achou que merecia aumento. O chefe discorda.",
+ "comentario_fixado": "Já pediu aumento? Conta como foi (pior que o Jorginho não dá).",
+ "tags": [
+  "aumento",
+  "chefe",
+  "salario",
+  "trabalho",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira",
+  "humor absurdo"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "chefe"
+  ],
+  "amb": {
+   "escritorio": [
+    "chefe"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse animal subiu na mesa do chefe pra pedir aumento.",
+     "cam": "mesa",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe-flash",
+       "para": "mesa",
+       "dur": 3.2
+      },
+      {
+       "quem": "prot",
+       "faz": "grita",
+       "dur": 2.0
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Esse animal subiu na mesa do chefe pra pedir aumento. Calma, eu explico.",
+   "presentes": [
+    "f0"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número um, seu jumento: não chama o chefe de pão duro.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Fala aí, pão duro. Cadê meu dinheiro?",
+     "cam": "eu-frente",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "f0"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número um, seu jumento: não chama o chefe de pão duro. Fala aí, pão duro. Cadê meu dinheiro?"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Pão duro é a sua mãe.",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Pão duro é a sua mãe."
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra dois: não pede o dobro do salário dele.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "prot",
+     "texto": "Eu quero ganhar o dobro do senhor. Justo, né?",
+     "cam": "eu-frente"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra dois: não pede o dobro do salário dele. Eu quero ganhar o dobro do senhor. Justo, né?"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Você tá de sacanagem comigo, porra?",
+     "cam": "f0",
+     "carimbo": true,
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita",
+       "dur": 1.3
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Você tá de sacanagem comigo, porra?"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a regra três, seu desgraçado: nunca sobe na mesa e taca torta no chefe pra comemorar.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "dur": 1.3,
+     "cam": "mesa",
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe",
+       "para": "mesa",
+       "dur": 1.0
+      }
+     ]
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "dur": 1.4,
+     "cam": "ampla",
+     "sfx": "splat",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "joga",
+       "para": "f0"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a regra três, seu desgraçado: nunca sobe na mesa e taca torta no chefe pra comemorar."
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Você tá demitido, seu filho da mãe!",
+     "cam": "ampla",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita",
+       "dur": 1.5
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Ele pediu aumento e ganhou a rua.",
+     "cam": "ampla",
+     "carimbo": true,
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Você tá demitido, seu filho da mãe! Ele pediu aumento e ganhou a rua."
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta como foi quando você pediu aumento. E segue, porque o Jorginho não aprende nunca.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta como foi quando você pediu aumento. E segue, porque o Jorginho não aprende nunca."
+  }
+ ]
+}

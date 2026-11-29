@@ -5,21 +5,21 @@
  "motor": "3d",
  "estilo": "aquarela",
  "titulo": "O que NÃO fazer no elevador com a sua chefe",
- "titulo_youtube": "O que NUNCA fazer no elevador com a chefe",
+ "titulo_youtube": "Ele fez ISSO no elevador com a chefe",
  "titulo_curto": "ELEVADOR",
  "thumb_texto": "FOI ELA!",
- "descricao": "Treze andares presos com a chefe. O Jorginho transformou o elevador num pesadelo.",
- "comentario_fixado": "Qual o pior mico que você já pagou num elevador?",
+ "descricao": "Treze andares presos com a chefe e o Jorginho resolveu fazer TUDO errado.",
+ "comentario_fixado": "Qual a maior merda que você já fez num elevador?",
  "tags": [
   "elevador",
   "chefe",
   "trabalho",
-  "predio",
   "humor",
   "comedia",
   "nao faca isso",
   "jorginho",
-  "zoeira"
+  "zoeira",
+  "humor absurdo"
  ],
  "elenco": {
   "prot": "jorginho",
@@ -40,18 +40,26 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Elevador lotado com a sua chefe? Olha o que o Jorginho fez.",
-     "cam": "ampla"
+     "texto": "Olha esse animal dançando no elevador da firma.",
+     "cam": "ampla",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca",
+       "dur": 2.2
+      }
+     ],
+     "sfx": "buzina"
     },
     {
-     "quem": "f0",
-     "texto": "Bom dia, Jorginho.",
-     "cam": "f0c"
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "eu-frente"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Elevador lotado com a sua chefe? Olha o que o Jorginho fez. Bom dia, Jorginho.",
+   "fala": "Olha esse animal dançando no elevador da firma. Calma, eu explico.",
    "presentes": [
     "f0",
     "f1"
@@ -62,14 +70,14 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número um: não aperta todos os botões.",
+     "texto": "Regra número um, seu jumento: não aperta todos os botões.",
      "cam": "ampla",
      "regra": "REGRA Nº 1"
     },
     {
      "quem": "",
      "texto": "",
-     "dur": 1.6,
+     "dur": 1.4,
      "cam": "eu-lado",
      "sfx": "plim",
      "acoes": [
@@ -77,52 +85,59 @@
        "quem": "prot",
        "faz": "aponta",
        "para": "botoes",
-       "dur": 1.6
+       "dur": 1.4
       }
      ]
     },
     {
      "quem": "prot",
-     "texto": "Ops. Vai parar em todos.",
+     "texto": "Ops. Vai parar em todos, chefinha.",
      "cam": "eu-frente"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número um: não aperta todos os botões. Ops. Vai parar em todos."
+   "fala": "Regra número um, seu jumento: não aperta todos os botões. Ops. Vai parar em todos, chefinha."
   },
   {
    "amb": "elevador",
    "beats": [
     {
      "quem": "f0",
-     "texto": "Tá de brincadeira, né?",
+     "texto": "Você tá de sacanagem com a minha cara?",
      "cam": "f0c",
      "carimbo": true,
-     "sfx": "scratch"
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita",
+       "dur": 1.4
+      }
+     ]
     }
    ],
    "emocao": "surpreso",
    "clima": "animada",
-   "fala": "Tá de brincadeira, né?"
+   "fala": "Você tá de sacanagem com a minha cara?"
   },
   {
    "amb": "elevador",
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número dois: não canta a musiquinha do elevador. Bem alto.",
+     "texto": "Regra número dois: não canta a musiquinha do elevador rebolando na cara do segurança.",
      "cam": "ampla",
      "regra": "REGRA Nº 2"
     },
     {
      "quem": "prot",
      "texto": "Tchu tcha tcha, tchu tchu tcha!",
-     "cam": "eu-frente",
+     "cam": "ampla",
      "acoes": [
       {
        "quem": "prot",
-       "faz": "danca",
+       "faz": "rebola",
        "dur": 2.0
       }
      ]
@@ -130,14 +145,14 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número dois: não canta a musiquinha do elevador. Bem alto. Tchu tcha tcha, tchu tchu tcha!"
+   "fala": "Regra número dois: não canta a musiquinha do elevador rebolando na cara do segurança. Tchu tcha tcha, tchu tchu tcha!"
   },
   {
    "amb": "elevador",
    "beats": [
     {
      "quem": "f1",
-     "texto": "Para com essa porra.",
+     "texto": "Para com essa porra agora.",
      "cam": "f1c",
      "carimbo": true,
      "sfx": "boing"
@@ -145,14 +160,14 @@
    ],
    "emocao": "surpreso",
    "clima": "animada",
-   "fala": "Para com essa porra."
+   "fala": "Para com essa porra agora."
   },
   {
    "amb": "elevador",
    "beats": [
     {
      "quem": "narrador",
-     "texto": "E a regra de ouro: nunca solta um peido silencioso e aponta pra chefe.",
+     "texto": "E a regra de ouro, seu desgraçado: nunca solta um peido e culpa a chefe.",
      "cam": "ampla",
      "regra": "REGRA Nº 3"
     },
@@ -177,7 +192,7 @@
     },
     {
      "quem": "prot",
-     "texto": "Foi ela!",
+     "texto": "Foi ela! Foi a chefe!",
      "cam": "eu-frente",
      "acoes": [
       {
@@ -190,27 +205,28 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "E a regra de ouro: nunca solta um peido silencioso e aponta pra chefe. Foi ela!"
+   "fala": "E a regra de ouro, seu desgraçado: nunca solta um peido e culpa a chefe. Foi ela! Foi a chefe!"
   },
   {
    "amb": "elevador",
    "beats": [
     {
      "quem": "f0",
-     "texto": "Eu? Seu porco!",
-     "cam": "f0c",
+     "texto": "Seu porco imundo!",
+     "cam": "ampla",
      "acoes": [
       {
        "quem": "f0",
-       "faz": "grita",
-       "dur": 1.4
+       "faz": "joga",
+       "para": "prot"
       }
-     ]
+     ],
+     "sfx": "splat"
     },
     {
      "quem": "",
      "texto": "",
-     "dur": 1.2,
+     "dur": 1.1,
      "cam": "ampla",
      "sfx": "impacto",
      "acoes": [
@@ -222,7 +238,7 @@
     },
     {
      "quem": "narrador",
-     "texto": "O segurança desmaiou no décimo andar.",
+     "texto": "O segurança desmaiou no décimo andar. Puta que pariu.",
      "cam": "ampla",
      "carimbo": true,
      "sfx": "risada"
@@ -230,20 +246,20 @@
    ],
    "emocao": "surpreso",
    "clima": "animada",
-   "fala": "Eu? Seu porco! O segurança desmaiou no décimo andar."
+   "fala": "Seu porco imundo! O segurança desmaiou no décimo andar. Puta que pariu."
   },
   {
    "amb": "elevador",
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Comenta o pior mico que você já pagou num elevador. E segue, que o Jorginho agora sobe de escada.",
+     "texto": "Comenta a maior merda que você já fez num elevador. E segue, porque o Jorginho não aprende nunca.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Comenta o pior mico que você já pagou num elevador. E segue, que o Jorginho agora sobe de escada."
+   "fala": "Comenta a maior merda que você já fez num elevador. E segue, porque o Jorginho não aprende nunca."
   }
  ]
 }

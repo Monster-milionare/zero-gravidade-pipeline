@@ -5,21 +5,21 @@
  "motor": "3d",
  "estilo": "aquarela",
  "titulo": "O que NÃO fazer no casamento do seu amigo",
- "titulo_youtube": "O que NUNCA fazer no casamento do seu amigo",
+ "titulo_youtube": "Ele jogou o BOLO na cara da noiva",
  "titulo_curto": "CASAMENTO",
- "thumb_texto": "PEIDOU NO ALTAR",
- "descricao": "O Jorginho foi padrinho. A noiva nunca mais vai esquecer.",
+ "thumb_texto": "TORTA NA NOIVA",
+ "descricao": "O Jorginho foi padrinho. A noiva quer matar ele até hoje.",
  "comentario_fixado": "Qual a maior vergonha que você já passou num casamento?",
  "tags": [
   "casamento",
   "padrinho",
   "noiva",
-  "festa",
   "humor",
   "comedia",
   "nao faca isso",
   "jorginho",
-  "zoeira"
+  "zoeira",
+  "humor absurdo"
  ],
  "elenco": {
   "prot": "jorginho",
@@ -42,18 +42,27 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Casamento do seu melhor amigo? O Jorginho vai te ensinar o que nunca fazer.",
-     "cam": "ampla"
+     "texto": "Esse animal acabou de tacar uma torta na noiva.",
+     "cam": "ampla",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "joga-flash",
+       "para": "f0",
+       "dur": 3.0
+      }
+     ],
+     "sfx": "splat"
     },
     {
-     "quem": "f2",
-     "texto": "Se alguém tem algo contra, fale agora.",
-     "cam": "f2c"
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "eu-frente"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Casamento do seu melhor amigo? O Jorginho vai te ensinar o que nunca fazer. Se alguém tem algo contra, fale agora.",
+   "fala": "Esse animal acabou de tacar uma torta na noiva. Calma, eu explico.",
    "presentes": [
     "f0",
     "f1",
@@ -64,8 +73,13 @@
    "amb": "casamento",
    "beats": [
     {
+     "quem": "f2",
+     "texto": "Se alguém tem algo contra, fale agora.",
+     "cam": "f2c"
+    },
+    {
      "quem": "narrador",
-     "texto": "Regra número um: quando o padre perguntar isso, fica quieto.",
+     "texto": "Regra número um, seu jumento: aqui você fica de boca fechada.",
      "cam": "ampla",
      "regra": "REGRA Nº 1"
     },
@@ -84,14 +98,14 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número um: quando o padre perguntar isso, fica quieto. Eu tenho! Ela me deu um fora em dois mil e dezoito!"
+   "fala": "Se alguém tem algo contra, fale agora. Regra número um, seu jumento: aqui você fica de boca fechada. Eu tenho! Ela me deu um fora em dois mil e dezoito!"
   },
   {
    "amb": "casamento",
    "beats": [
     {
      "quem": "f0",
-     "texto": "Cala a boca, Jorginho!",
+     "texto": "Cala essa boca, Jorginho!",
      "cam": "f0c",
      "carimbo": true,
      "sfx": "scratch",
@@ -105,20 +119,20 @@
    ],
    "emocao": "surpreso",
    "clima": "animada",
-   "fala": "Cala a boca, Jorginho!"
+   "fala": "Cala essa boca, Jorginho!"
   },
   {
    "amb": "casamento",
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número dois: não conta os podres do noivo no meio da cerimônia.",
+     "texto": "Regra número dois: não conta os podres do noivo pro padre.",
      "cam": "ampla",
      "regra": "REGRA Nº 2"
     },
     {
      "quem": "prot",
-     "texto": "Ele chorou vendo Titanic. Três vezes!",
+     "texto": "Padre, ele chorou vendo Titanic. Três vezes!",
      "cam": "eu-frente",
      "acoes": [
       {
@@ -131,76 +145,77 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número dois: não conta os podres do noivo no meio da cerimônia. Ele chorou vendo Titanic. Três vezes!"
+   "fala": "Regra número dois: não conta os podres do noivo pro padre. Padre, ele chorou vendo Titanic. Três vezes!"
   },
   {
    "amb": "casamento",
    "beats": [
     {
      "quem": "f1",
-     "texto": "Porra, Jorginho.",
+     "texto": "Vai tomar no cu, Jorginho.",
      "cam": "f1c",
      "carimbo": true,
-     "sfx": "boing"
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "grita",
+       "dur": 1.2
+      }
+     ]
     }
    ],
    "emocao": "surpreso",
    "clima": "animada",
-   "fala": "Porra, Jorginho."
+   "fala": "Vai tomar no cu, Jorginho."
   },
   {
    "amb": "casamento",
    "beats": [
     {
      "quem": "narrador",
-     "texto": "E a regra mais importante: nunca vai até o altar soltar um peido na hora do sim.",
+     "texto": "E a regra três, seu desgraçado: nunca, jamais, joga torta na cara da noiva.",
      "cam": "ampla",
      "regra": "REGRA Nº 3"
     },
     {
      "quem": "",
      "texto": "",
-     "dur": 1.6,
+     "dur": 1.5,
      "cam": "ampla",
+     "sfx": "splat",
      "acoes": [
       {
        "quem": "prot",
-       "faz": "anda",
-       "para": "altar",
-       "dur": 1.4
+       "faz": "joga",
+       "para": "f0"
       }
      ]
     },
     {
      "quem": "",
      "texto": "",
-     "dur": 1.7,
-     "cam": "ampla",
-     "sfx": "peido",
+     "dur": 1.0,
+     "cam": "f0c",
+     "sfx": "impacto",
      "acoes": [
       {
-       "quem": "prot",
-       "faz": "agacha",
-       "dur": 1.5
-      },
-      {
-       "quem": "todos",
-       "faz": "treme",
-       "dur": 1.7
+       "quem": "f0",
+       "faz": "susto"
       }
      ]
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "E a regra mais importante: nunca vai até o altar soltar um peido na hora do sim."
+   "fala": "E a regra três, seu desgraçado: nunca, jamais, joga torta na cara da noiva."
   },
   {
    "amb": "casamento",
    "beats": [
     {
      "quem": "f2",
-     "texto": "Que cheiro é esse, meu Deus do céu?",
+     "texto": "Meu Deus do céu, que pecado!",
      "cam": "ampla",
      "acoes": [
       {
@@ -211,20 +226,8 @@
      ]
     },
     {
-     "quem": "f0",
-     "texto": "Eu odeio você, Jorginho!",
-     "cam": "f0c",
-     "acoes": [
-      {
-       "quem": "f0",
-       "faz": "grita",
-       "dur": 1.4
-      }
-     ]
-    },
-    {
      "quem": "narrador",
-     "texto": "O Jorginho não foi convidado pro batizado.",
+     "texto": "O Jorginho saiu da igreja arrastado. Bem feito.",
      "cam": "ampla",
      "carimbo": true,
      "sfx": "risada"
@@ -232,20 +235,20 @@
    ],
    "emocao": "surpreso",
    "clima": "animada",
-   "fala": "Que cheiro é esse, meu Deus do céu? Eu odeio você, Jorginho! O Jorginho não foi convidado pro batizado."
+   "fala": "Meu Deus do céu, que pecado! O Jorginho saiu da igreja arrastado. Bem feito."
   },
   {
    "amb": "casamento",
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Comenta a maior vergonha que você já passou num casamento. E segue, que o Jorginho nunca mais foi padrinho.",
+     "texto": "Comenta a maior vergonha que você já passou num casamento. E segue, porque o Jorginho não aprende nunca.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Comenta a maior vergonha que você já passou num casamento. E segue, que o Jorginho nunca mais foi padrinho."
+   "fala": "Comenta a maior vergonha que você já passou num casamento. E segue, porque o Jorginho não aprende nunca."
   }
  ]
 }
