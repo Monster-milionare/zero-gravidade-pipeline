@@ -1,0 +1,247 @@
+{
+ "id": "17-nao-faca-chefe-pega-dormindo",
+ "ordem": 17,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer quando o chefe te pega dormindo",
+ "titulo_youtube": "Ele foi DORMIR em cima da mesa do chefe",
+ "titulo_curto": "PEGO DORMINDO",
+ "thumb_texto": "SONECA NA MESA",
+ "descricao": "O chefe pegou o Jorginho cochilando. Ele podia pedir desculpa. Podia.",
+ "comentario_fixado": "Onde foi o lugar mais errado que você já cochilou?",
+ "tags": [
+  "chefe",
+  "escritorio",
+  "soneca",
+  "trabalho",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "chefe"
+  ],
+  "amb": {
+   "escritorio": [
+    "chefe"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Olha esse animal roncando em cima da mesa do chefe.",
+     "cam": "ampla",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe-flash",
+       "para": "mesa",
+       "dur": 3
+      },
+      {
+       "quem": "prot",
+       "faz": "treme",
+       "dur": 3
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Olha esse animal roncando em cima da mesa do chefe. Calma, eu explico.",
+   "presentes": [
+    "f0"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número um, seu jumento: não finge que era meditação.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Ommm... Tô alinhando o chakra da planilha.",
+     "cam": "eu-frente",
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha",
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número um, seu jumento: não finge que era meditação. Ommm... Tô alinhando o chakra da planilha."
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Alinha o seu rabo na cadeira, porra!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Alinha o seu rabo na cadeira, porra!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número dois: não convida o chefe pra soneca.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "prot",
+     "texto": "Deita aqui, chefinho. Conchinha corporativa!",
+     "cam": "eu-frente",
+     "sfx": "plim",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "f0"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número dois: não convida o chefe pra soneca. Deita aqui, chefinho. Conchinha corporativa!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Sai de perto de mim, seu maluco!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Sai de perto de mim, seu maluco!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a regra três, seu desgraçado: nunca usa a mesa dele de cama.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "dur": 1.8,
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe",
+       "para": "mesa"
+      },
+      {
+       "quem": "prot",
+       "faz": "treme",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Apaga a luz e me acorda sexta!",
+     "cam": "mesa",
+     "sfx": "peido"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a regra três, seu desgraçado: nunca usa a mesa dele de cama. Apaga a luz e me acorda sexta!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Acorda na rua, seu filho da mãe!",
+     "cam": "f0",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Dormiu empregado e acordou autônomo.",
+     "cam": "ampla",
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Acorda na rua, seu filho da mãe! Dormiu empregado e acordou autônomo."
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta onde você já cochilou escondido. E segue, que o Jorginho não aprende nunca.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta onde você já cochilou escondido. E segue, que o Jorginho não aprende nunca."
+  }
+ ]
+}

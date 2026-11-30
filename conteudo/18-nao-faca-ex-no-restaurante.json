@@ -1,0 +1,255 @@
+{
+ "id": "18-nao-faca-ex-no-restaurante",
+ "ordem": 18,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer quando a ex aparece no restaurante",
+ "titulo_youtube": "Ele viu a ex e fez um DISCURSO na mesa",
+ "titulo_curto": "A EX APARECEU",
+ "thumb_texto": "ELE SURTOU",
+ "descricao": "A ex sentou na mesa ao lado. O Jorginho prometeu agir com maturidade.",
+ "comentario_fixado": "Você cumprimenta ou finge que não viu a ex?",
+ "tags": [
+  "ex",
+  "restaurante",
+  "termino",
+  "vergonha",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "crush",
+   "garcom"
+  ],
+  "amb": {
+   "restaurante": [
+    "crush",
+    "garcom"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Olha esse animal chorando de pé na mesa da ex.",
+     "cam": "ampla",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe-flash",
+       "para": "mesa",
+       "dur": 3
+      },
+      {
+       "quem": "prot",
+       "faz": "grita",
+       "dur": 3
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Olha esse animal chorando de pé na mesa da ex. Calma, eu explico.",
+   "presentes": [
+    "f0",
+    "f1"
+   ]
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número um, seu jumento: não finge que ficou rico.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Garçom! O vinho mais caro! No fiado!",
+     "cam": "eu-frente",
+     "sfx": "plim",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "f1"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número um, seu jumento: não finge que ficou rico. Garçom! O vinho mais caro! No fiado!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Fiado é o caralho, paga a água primeiro!",
+     "cam": "f1c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Fiado é o caralho, paga a água primeiro!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número dois: não rebola pra mostrar que superou.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "prot",
+     "texto": "Olha o que você perdeu, neném!",
+     "cam": "eu-frente",
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "rebola",
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número dois: não rebola pra mostrar que superou. Olha o que você perdeu, neném!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Perdi foi tempo, seu ridículo!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "splat",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "vira"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Perdi foi tempo, seu ridículo!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a regra três, seu desgraçado: nunca sobe na mesa pra ler o textão.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "dur": 1.8,
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe",
+       "para": "mesa"
+      },
+      {
+       "quem": "prot",
+       "faz": "treme",
+       "dur": 1.8
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Parágrafo um de quarenta e sete!",
+     "cam": "mesa",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a regra três, seu desgraçado: nunca sobe na mesa pra ler o textão. Parágrafo um de quarenta e sete!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Desce daí, que merda!",
+     "cam": "f0",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "No parágrafo três até a vela apagou de vergonha.",
+     "cam": "ampla",
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Desce daí, que merda! No parágrafo três até a vela apagou de vergonha."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta o que você faz quando vê a ex. E segue, que o Jorginho não aprende nunca.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta o que você faz quando vê a ex. E segue, que o Jorginho não aprende nunca."
+  }
+ ]
+}

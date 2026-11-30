@@ -1,0 +1,246 @@
+{
+ "id": "19-nao-faca-aniversario-da-chefe",
+ "ordem": 19,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer no aniversário da chefe",
+ "titulo_youtube": "O BOLO foi parar na cara da chefe",
+ "titulo_curto": "ANIVERSÁRIO",
+ "thumb_texto": "BOLO NA CARA",
+ "descricao": "Era só cantar parabéns e comer bolo. O Jorginho quis inovar.",
+ "comentario_fixado": "Qual o maior mico que você já viu numa festa da firma?",
+ "tags": [
+  "chefe",
+  "aniversario",
+  "bolo",
+  "firma",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "chefa",
+   "seguranca"
+  ],
+  "amb": {
+   "escritorio": [
+    "chefa",
+    "seguranca"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Olha esse animal jogando o bolo na cara da chefe.",
+     "cam": "ampla",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "joga-flash",
+       "para": "f0",
+       "dur": 3
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Calma, eu explico.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Olha esse animal jogando o bolo na cara da chefe. Calma, eu explico.",
+   "presentes": [
+    "f0",
+    "f1"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número um, seu jumento: não chuta a idade dela.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Parabéns pelos oitenta! Tá conservada!",
+     "cam": "eu-frente",
+     "sfx": "plim",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora",
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número um, seu jumento: não chuta a idade dela. Parabéns pelos oitenta! Tá conservada!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Tenho trinta e cinco, seu arrombado!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Tenho trinta e cinco, seu arrombado!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra número dois: não sopra a vela dos outros.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "prot",
+     "texto": "Fiz o pedido primeiro! Quero o seu cargo!",
+     "cam": "eu-frente",
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca",
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra número dois: não sopra a vela dos outros. Fiz o pedido primeiro! Quero o seu cargo!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Pediu pra levar um sacode, porra?",
+     "cam": "f1c",
+     "carimbo": true,
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "aponta",
+       "para": "prot"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Pediu pra levar um sacode, porra?"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a regra três, seu desgraçado: nunca usa o bolo como declaração.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "dur": 1.8,
+     "sfx": "splat",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "joga",
+       "para": "f0"
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Feliz aniversário, agora na versão máscara facial!",
+     "cam": "ampla",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a regra três, seu desgraçado: nunca usa o bolo como declaração. Feliz aniversário, agora na versão máscara facial!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Puta que pariu, Jorginho!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "treme"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "O presente dele foi a carta de demissão.",
+     "cam": "ampla",
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Puta que pariu, Jorginho! O presente dele foi a carta de demissão."
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta o maior mico de festa da firma. E segue, que o Jorginho não aprende nunca.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta o maior mico de festa da firma. E segue, que o Jorginho não aprende nunca."
+  }
+ ]
+}
