@@ -59,7 +59,8 @@ _PITCH_VARIACAO = ("+0Hz", "+2Hz", "-2Hz", "+4Hz", "-3Hz", "+1Hz")
 _RATE_VARIACAO_ENERGICA = ("+24%", "+26%", "+25%", "+27%")
 _PITCH_VARIACAO_ENERGICA = ("+4Hz", "+6Hz", "+8Hz", "+5Hz")
 
-PAUSA_ENTRE_FRASES_SEC = 0.10
+RATE_EXTRA = 0   # % a mais em todas as frases (o render3d sobe isso quando o Short passa de 40 s)
+PAUSA_ENTRE_FRASES_SEC = 0.04   # ritmo de Short: quase sem respiro entre frases
 
 
 @dataclass
@@ -227,8 +228,13 @@ def synthesize_sentences(text: str, out_dir: Path, cta: bool = False, voz: str |
         elif tom:   # voz de personagem: tom fixo (com uma variacao minima) em vez de sortear
             base = int(tom.replace("Hz", ""))
             pitch = f"{base + (4 if energica else 0):+d}Hz"
+        if RATE_EXTRA:
+            rate = f"{int(rate.rstrip('%')) + RATE_EXTRA:+d}%"
         words = _synth_com_fallback(sentence, audio_path, rate, pitch, voz)
-        duration = _probe_duration(audio_path) + PAUSA_ENTRE_FRASES_SEC
+        duration = _probe_duration(audio_path)
+        if words:   # o edge-tts deixa ~0,3-0,6 s de silencio no fim de cada frase: corta logo depois da ultima palavra
+            duration = min(duration, max(w[2] for w in words) + 0.12)
+        duration += PAUSA_ENTRE_FRASES_SEC
         segments.append(Segment(text=sentence, audio_path=audio_path, duration_sec=duration,
                                 is_cta=cta, words=words, energica=energica))
     return segments

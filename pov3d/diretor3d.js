@@ -76,7 +76,7 @@ function camDe(i, t) {
   else if (ENTS3D[s.cam] && a.camExterna) { pos = mundo(a, a.camExterna); look = L.clone().add(_v(0, -3, 0)); fov = 46; }
   else if (ids[s.cam]) {
     const c = ids[s.cam], ry = c.rotation.y, f = _v(Math.sin(ry), 0, Math.cos(ry)), side = _v(f.z, 0, -f.x);
-    pos = L.clone().add(f.multiplyScalar(2.3)).add(side.multiplyScalar(0.45)).add(_v(0, 0.12, 0)); look = L.clone(); fov = 46;
+    pos = L.clone().add(f.multiplyScalar(2.6)).add(side.multiplyScalar(0.55)).add(_v(0, 0.15, 0)); look = L.clone().add(_v(0, -0.25, 0)); fov = 54;   // plano medio: rosto + ombros (antes era so o rosto)
   } else {
     const e = olho(a), d = L.clone().sub(e).normalize(), side = _v(d.z, 0, -d.x);
     pos = e.clone().sub(d.clone().multiplyScalar(2.4)).add(side.multiplyScalar(0.9)).add(_v(0, 0.6, 0)); look = L; fov = 52;
@@ -87,7 +87,7 @@ function camDe(i, t) {
     let B = null;
     if (i > 0 && shots[i - 1].amb === s.amb) { if (!_fim3[i - 1]) _fim3[i - 1] = camDe(i - 1, shots[i - 1].t1 - 0.001); B = _fim3[i - 1]; }
     if (B) {
-      const tp = mov === 'chicote' ? 0.26 : Math.min(1.2, dur * 0.6), k = ease(Math.min(1, (t - s.t0) / tp));
+      const tp = mov === 'chicote' ? 0.2 : Math.min(0.55, dur * 0.4), k = ease(Math.min(1, (t - s.t0) / tp));
       const dA = B.look.clone().sub(B.pos).normalize(), dB = look.clone().sub(pos).normalize();
       const dist = lerp(B.look.distanceTo(B.pos), look.distanceTo(pos), k);
       pos = B.pos.clone().lerp(pos, k);
@@ -95,15 +95,19 @@ function camDe(i, t) {
       look = pos.clone().add(d.multiplyScalar(dist));
       fov = lerp(B.fov, fov, k);
     }
-  } else if (mov === 'zoom') fov *= lerp(1.12, 0.92, ease(u));
+  } else if (mov === 'zoom') fov *= lerp(1.16, 0.88, ease(u));
+  else if (mov === 'punch') {     // corte seco com "soco" de zoom (0,2 s) e depois um empurrao lento: ritmo de Short
+    const q = Math.min(1, (t - s.t0) / 0.2);
+    fov *= lerp(1.3, 1.0, 1 - Math.pow(1 - q, 3)) * lerp(1.0, 0.93, u);
+  }
   else if (mov === 'recua') fov *= lerp(0.82, 1.08, ease(u));
-  else if (mov === 'corte') fov *= lerp(1.0, 0.96, u);
+  else if (mov === 'corte') fov *= lerp(1.03, 0.93, u);   // nunca parado: empurra devagar o plano inteiro
   else if (mov === 'caminha') {   // voce anda (1a pessoa): a camera avanca na direcao do alvo, com o balanco do passo
     const d = look.clone().sub(pos); d.y = 0; const dist = d.length(); d.normalize();
     pos = pos.clone().add(d.multiplyScalar(Math.min(3.2, dist * 0.55) * ease(u))).add(_v(0, Math.abs(Math.sin(t * 7.5)) * 0.06 - 0.03, 0));
     look = look.clone().add(_v(Math.sin(t * 3.75) * 0.08, 0, 0));
   }
-  return {pos, look, fov, tremor: (mov === 'tremor' || s.tremor) ? (s.tremor || 1) * 0.06 * Math.max(0.2, 1 - u) : (s.pov ? 0.006 : 0.01)};
+  return {pos, look, fov, tremor: (mov === 'punch' && t - s.t0 < 0.25) ? 0.035 : (mov === 'tremor' || s.tremor) ? (s.tremor || 1) * 0.06 * Math.max(0.2, 1 - u) : (s.pov ? 0.006 : 0.01)};
 }
 
 // ------------------------------------------------ gestos dos personagens

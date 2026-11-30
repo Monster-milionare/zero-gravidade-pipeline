@@ -16,12 +16,12 @@ Formato: {formato}. Tema: {titulo}
 
 OBJETIVO: o espectador precisa ESCOLHER ASSISTIR (nao deslizar) e ver ate o fim e REASSISTIR. Tudo abaixo existe pra isso.
 
-ESTRUTURA OBRIGATORIA (30 a 40 segundos de fala, 75 a 105 palavras no total; video curto segura mais gente ate o fim):
+ESTRUTURA OBRIGATORIA (30 a 40 segundos de fala, 70 a 100 palavras no total; video curto segura mais gente ate o fim):
 1. GANCHO (cena 1, no maximo 12 palavras, e o choque vem nas 3 PRIMEIRAS palavras): PROIBIDO abrir com data ou lugar ("Ano de 1348.", "Franca, 1429.", "Voce acorda no Egito, ano..."): a data vai no campo "ano" (aparece na tela). Comece pelo perigo, pelo absurdo ou pela pergunta: uma afirmacao chocante, um numero concreto ou uma pergunta que o espectador PRECISA ver respondida. Nada de "ola", "hoje vamos falar", nem repetir o titulo palavra por palavra. Ex bons: "Em 1969, o computador da Apollo 11 quase cancelou a Lua." / "Voce tem 40 segundos pra decidir quem vive."
 2. LACUNA ABERTA (cena 2): prometa algo concreto que so sera revelado no fim ("o ultimo detalhe muda tudo"), mas SO se voce realmente entregar.
 3. ESCALADA (cenas 3 a 6): a cada cena sobe a tensao ou a surpresa. Cada cena traz um fato novo, um numero ou uma reviravolta. Frases curtas (4 a 14 palavras), ritmo de narrador de suspense. Corte qualquer enrolacao.
 4. VIRADA (penultima cena): a revelacao prometida, a consequencia mais inesperada.
-5. FECHO EM LOOP (ultima cena): uma pergunta para o espectador VOTAR nos comentarios entre duas opcoes ("Comenta VERMELHO ou AZUL") e uma frase final que reconecta com a primeira frase do video, de modo que ao reiniciar tudo faca sentido de novo.
+5. FECHO (ultima cena): siga o FECHO sorteado no bloco VARIEDADE (quando houver); sempre pede um COMENTARIO (a palavra "comenta" aparece na ultima cena). Sem bloco VARIEDADE: voto A ou B e uma frase final que reconecta com a primeira frase do video.
 
 REGRAS DE VERDADE (nao negociaveis):
 - Fatos historicos (datas, nomes, numeros) tem que ser REAIS e verificaveis. Se nao tiver certeza, NAO cite. Proibido inventar "detalhe que ninguem viu", estatistica ou citacao.
@@ -247,7 +247,41 @@ def gerar(fmt: str, titulo: str, contexto: str = "", motor_de=None):
     return melhor
 
 
-FILA_ALVO = 10     # 4 Shorts por dia: a fila nunca deve ficar abaixo de ~2 dias e meio
+FILA_ALVO = 8      # 2 Shorts por dia (teste ate 21/12): 4 dias de estoque
+
+# VARIEDADE (teste de 3 semanas): cada roteiro sorteia uma ABERTURA, uma ESTRUTURA e um FECHO diferentes,
+# para os Shorts nao parecerem producao em massa. O sorteio e pelo titulo (o mesmo tema sempre cai no mesmo trio).
+ABERTURAS = [
+    "ABERTURA = AFIRMACAO CHOCANTE: uma frase curta que parece impossivel mas e verdade (ex.: 'Roma quase caiu por causa de um ganso.').",
+    "ABERTURA = PERGUNTA DIRETA ao espectador, que ele precisa ver respondida (ex.: 'Voce sobreviveria um dia em Pompeia?').",
+    "ABERTURA = NUMERO CONCRETO E ABSURDO (ex.: 'Quarenta segundos. Foi o que separou a Apollo 11 do desastre.').",
+    "ABERTURA = FIM PRIMEIRO (flash-forward): mostre o desfecho dramatico e depois volte ('Ele perdeu o imperio por causa de uma carta. Volta comigo.').",
+    "ABERTURA = CONTRADICAO: 'Todo mundo acha que X. Errado.' (sobre um fato real e conhecido).",
+    "ABERTURA = PERSONAGEM GRITANDO no meio do perigo (o protagonista fala a primeira frase, em panico ou em choque).",
+]
+ESTRUTURAS = [
+    "ESTRUTURA = ESCALADA: cada cena piora a situacao, ate a virada final.",
+    "ESTRUTURA = CONTAGEM REGRESSIVA: o tempo acabando ('faltam 10 minutos', 'faltam 2') guia as cenas.",
+    "ESTRUTURA = MITO X VERDADE: o que todo mundo acha, e o que realmente aconteceu, cena a cena.",
+    "ESTRUTURA = DUAS LINHAS DO TEMPO: o que aconteceu de verdade x o que teria acontecido no 'e se' (marque a hipotese).",
+    "ESTRUTURA = 3 CONSEQUENCIAS: 'primeiro...', 'depois...', 'e a terceira ninguem esperava'.",
+]
+FECHOS = [
+    "FECHO = VOTO A ou B entre duas opcoes concretas ('Comenta A para... ou B para...').",
+    "FECHO = PERGUNTA ABERTA: 'E voce, faria o que? Comenta.' (sem A/B).",
+    "FECHO = LOOP: a ultima frase completa a PRIMEIRA frase do video, para reassistir, e pede um comentario curto.",
+    "FECHO = DESAFIO: 'Comenta se voce ja sabia disso' ou 'Comenta o ano em que voce acha que isso aconteceu'.",
+    "FECHO = GANCHO DE PARTE 2: deixe uma pergunta pendente e diga 'comenta PARTE 2 que eu conto o resto'.",
+]
+
+
+def variacao(titulo: str, formato: str = "") -> str:
+    import zlib
+    h = zlib.crc32(_slug(titulo).encode())
+    fechos = FECHOS if formato != "escolha" else [FECHOS[0], FECHOS[4]]
+    return ("\nVARIEDADE (obrigatorio, este roteiro tem que ser diferente dos outros do canal):\n- " + ABERTURAS[h % len(ABERTURAS)] +
+            "\n- " + ESTRUTURAS[(h // 7) % len(ESTRUTURAS)] + "\n- " + fechos[(h // 41) % len(fechos)] +
+            "\n- Duracao: 30 a 40 segundos FALADOS (70 a 100 palavras no total). Mais que isso o video e reprovado.\n")
 MAX_POR_DISPARO = 3
 
 
@@ -272,7 +306,7 @@ def _um():
         print("[roteirista] temas.txt acabou - adicione mais temas.")
         return None
     fmt, titulo = t
-    d = gerar(fmt, titulo)
+    d = gerar(fmt, titulo, variacao(titulo, fmt))
     if not d:
         return None
     amb2d, p2d = _quer_2d(titulo)
@@ -308,20 +342,31 @@ PROMPT = """Voce e roteirista de Shorts de HUMOR ABSURDO em portugues do Brasil 
 Formato: {formato}. Tema: {titulo}{bloco_2d}
 
 O CANAL: o manual do que NUNCA fazer na vida, versao SEM FREIO. O protagonista e sempre o JORGINHO ("prot"), um animal sem nocao
-que faz o PIOR possivel, do jeito mais ABSURDO e EXAGERADO, na frente de quem nao devia. O narrador e um brasileiro puto da vida com o
-Jorginho, que conta tudo gritando e XINGANDO ele ("seu animal", "seu jumento", "esse desgracado", "filho da mae", "olha esse
-arrombado") com palavrao a vontade (porra, caralho, merda, cacete, puta que pariu, vai tomar no cu, fudeu). Ritmo de metralhadora.
+que faz o PIOR possivel, do jeito mais ABSURDO e EXAGERADO, na frente de quem nao devia. O canal EXISTE para o Jorginho ser
+XINGADO: o narrador e um brasileiro PUTO DA VIDA que conta tudo gritando e xingando o Jorginho com xingamento PESADO, criativo e
+absurdo, do tipo que faz rir de nervoso. Palavrao a vontade (porra, caralho, merda, cacete, puta que pariu, vai tomar no cu, fudeu).
+BANCO DE XINGAMENTOS (use 3 a 5 DIFERENTES por video, e nunca os mesmos do video anterior): filho da puta, arrombado, desgracado do
+caralho, corno, cuzao, pau no cu, cara de cu, traste, lazarento, energumeno, encosto, erro de fabrica, bosta ambulante, desgraca
+humana, vergonha da familia, filho do capeta, praga, porco imundo, cabeca de bagre, jegue, anta, toupeira, mane, cretino, vagabundo,
+sem nocao do caralho. Invente combinacoes ("seu jegue apaixonado", "sua anta de cracha").
+PROIBIDO: repetir a mesma abertura de outros videos ("Esse animal...", "Calma, eu explico" e "seu jumento" estao GASTOS: nao use).
+PROIBIDO xingamento de preconceito (raca, religiao, deficiencia, orientacao, genero): o xingamento e pela burrice dele, nunca por quem ele e.
+Ritmo de metralhadora.
 O humor vem do ABSURDO que ninguem espera e da reacao EXPLOSIVA das pessoas: grito, xingamento, torta na cara, desmaio, seguranca.
 Ex.: no primeiro encontro o Jorginho sobe na mesa e caga na frente da crush; no casamento ele joga o bolo na cara da noiva.
 
 ESTRUTURA (30 a 45 segundos de fala, 80 a 110 palavras no total, 7 a 9 cenas):
-1. GANCHO EM FLASH-FORWARD (cena 1, ate 12 palavras): ABRE no momento mais absurdo, ja acontecendo ("Olha esse animal em cima da mesa
-   do chefe."), e o narrador volta: "Calma, eu explico." Nada de "hoje vamos ver". A pessoa tem que pensar "que porra e essa?".
+1. GANCHO (cena 1, ate 15 palavras): ABRE no momento mais absurdo, ja acontecendo, COM XINGAMENTO, e cada video abre de um jeito:
+   flash-forward ("Primeiro dia de trabalho e esse filho da puta ja ta roncando na mesa da chefe."), contagem ("Tres regras. Esse
+   traste quebrou as tres em dez minutos."), a vitima gritando ("Jorginho, seu cuzao!"), desabafo ("Eu odeio esse homem. Olha isso.")
+   ou pergunta ("Sabe o que esse arrombado fez no velorio da sogra?"). A 2a batida volta pro comeco, sempre com frase DIFERENTE
+   ("Rebobina essa merda.", "Senta que la vem desgraca.", "Pior que tem explicacao."). A pessoa tem que pensar "que porra e essa?".
 2. TRES REGRAS em ESCALADA. Cada regra ocupa 2 cenas:
-   a) o narrador anuncia xingando ("Regra numero um, seu jumento: nunca ...") e o Jorginho FAZ a besteira (batida muda com acao + sfx);
+   a) o narrador anuncia xingando com um xingamento NOVO a cada regra ("Regra um, seu lazarento: nunca ...") e o Jorginho FAZ a besteira (batida muda com acao + sfx);
    b) a REACAO: a outra pessoa explode (xinga curto e grosso, ate 10 palavras, grita, joga torta, desmaia) e entra o carimbo.
    A regra 1 ja e absurda; a 2 e pior; a 3 e IMPOSSIVEL de prever (e a do flash-forward).
-3. FECHO (ultima cena): "Comenta a maior merda que voce ja fez num <situacao>. E segue, porque o Jorginho nao aprende nunca."
+3. FECHO (ultima cena): pede um comentario especifico do tema e chama pra seguir com uma piada nova a cada video (ex.: "Comenta o pior
+   primeiro dia da tua vida. E segue, que amanha esse lazarento volta."). Nada de fecho igual ao do video anterior.
 
 USE "beats" (batidas) em cada cena: lista de {{"quem": "narrador|prot|f0|f1|f2", "texto": "...", "cam": "...", "acoes": [...], "sfx": "...",
 "dur": 1.6, "regra": "REGRA Nº 1", "carimbo": true, "censura": true}}. Batida muda (sem texto) com "dur" serve para a acao acontecer.
@@ -351,6 +396,20 @@ Responda SOMENTE com JSON valido: {{"descricao": "...", "tags": ["..."], "thumb_
 # NFI: o roteiro de humor sai sempre 3D e com o formato "nao-faca"
 def _quer_2d(titulo, motor_de=None):
     return None, None
+
+
+def variacao(titulo, formato=""):
+    """Sorteio de abertura e xingamentos do humor (o do Plano B fala de historia/voto e nao serve aqui)."""
+    import zlib
+    h = zlib.crc32(titulo.encode("utf-8"))
+    aberturas = ["flash-forward com xingamento", "contagem (tres regras quebradas)", "a vitima gritando o nome dele com xingamento",
+                 "desabafo do narrador", "pergunta absurda ao espectador"]
+    xing = ["filho da puta", "arrombado", "desgracado do caralho", "corno", "cuzao", "pau no cu", "traste", "lazarento", "energumeno",
+            "encosto", "erro de fabrica", "bosta ambulante", "desgraca humana", "filho do capeta", "porco imundo", "cabeca de bagre",
+            "jegue", "anta", "toupeira", "cretino", "vagabundo"]
+    esc = [xing[(h >> (4 * k)) % len(xing)] for k in range(4)]
+    return ("\nVARIEDADE (obrigatorio): abertura do tipo " + aberturas[h % len(aberturas)] + "; xingamentos principais deste video: "
+            + ", ".join(dict.fromkeys(esc)) + " (mais outros do banco, sem repetir).\n")
 
 
 _validar_planob = _validar
