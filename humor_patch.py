@@ -61,7 +61,10 @@ troca("pov3d/diretor3d.js",
 anexar("config.py", f'''# NFI: canal de humor "{NOME}" (antigo Zero Gravidade BR). Liga o modo humor no motor do Plano B.
 CANAL_NOME = "{NOME}"
 CANAL_HUMOR = True
-SEM_LONGO = True''', "NFI: canal de humor")
+SEM_LONGO = True
+SHORTS_POR_DIA = int(os.getenv("SHORTS_POR_DIA", "4"))   # o teste de 2/dia e so do Plano B
+LONGOS_PAUSADOS = True
+DURACAO_MAX_SHORT = 52.0                                   # comedia respira um pouco mais que o Plano B''', "NFI: canal de humor")
 troca("render.py", 'HANDLE = "@planobdahistoria"', f'HANDLE = "{HANDLE}"   # NFI:handle', "NFI:handle")
 troca("publish.py", 'HASHTAGS = "#shorts #historia #historiaalternativa #eseo #curiosidades #brasil"',
       'HASHTAGS = "#shorts #humor #comedia #naofacaisso #memes #zoeira #brasil"   # NFI:hashtags', "NFI:hashtags")
@@ -76,7 +79,8 @@ troca("publish.py", """    return (f"{c['titulo']}\\n\\nSegue @planobdahistoria 
       """    return (f"{c['titulo']}\\n\\nSegue @naofacaisso: o manual do que NUNCA fazer!\\n\\n#humor #comedia #memes #zoeira")   # NFI:ig""", "NFI:ig", obrigatorio=False)
 troca("programador.py", 'ORDEM_MOTOR = ["3d"]', 'ORDEM_MOTOR = ["3d"]   # NFI:3d', "NFI:3d", obrigatorio=False)
 troca("programador.py", '    if not ag.get("longo") or ag["longo"]["id"] not in pubs:',
-      '    if not getattr(config, "SEM_LONGO", False) and (not ag.get("longo") or ag["longo"]["id"] not in pubs):   # NFI:semlongo', "NFI:semlongo")
+      '    if not getattr(config, "SEM_LONGO", False) and (not ag.get("longo") or ag["longo"]["id"] not in pubs):   # NFI:semlongo', "NFI:semlongo",
+      obrigatorio=False)   # o Plano B ja tem LONGOS_PAUSADOS (o config do humor liga)
 troca("musica_real.py", 'UA = "PlanoBDaHistoria/1.0 (canal educativo de YouTube; contato.luard@gmail.com)"',
       'UA = "NaoFacaIsso/1.0 (canal de humor no YouTube; contato.luard@gmail.com)"   # NFI:ua', "NFI:ua", obrigatorio=False)
 
@@ -252,20 +256,31 @@ PROMPT = """Voce e roteirista de Shorts de HUMOR ABSURDO em portugues do Brasil 
 Formato: {formato}. Tema: {titulo}{bloco_2d}
 
 O CANAL: o manual do que NUNCA fazer na vida, versao SEM FREIO. O protagonista e sempre o JORGINHO ("prot"), um animal sem nocao
-que faz o PIOR possivel, do jeito mais ABSURDO e EXAGERADO, na frente de quem nao devia. O narrador e um brasileiro puto da vida com o
-Jorginho, que conta tudo gritando e XINGANDO ele ("seu animal", "seu jumento", "esse desgracado", "filho da mae", "olha esse
-arrombado") com palavrao a vontade (porra, caralho, merda, cacete, puta que pariu, vai tomar no cu, fudeu). Ritmo de metralhadora.
+que faz o PIOR possivel, do jeito mais ABSURDO e EXAGERADO, na frente de quem nao devia. O canal EXISTE para o Jorginho ser
+XINGADO: o narrador e um brasileiro PUTO DA VIDA que conta tudo gritando e xingando o Jorginho com xingamento PESADO, criativo e
+absurdo, do tipo que faz rir de nervoso. Palavrao a vontade (porra, caralho, merda, cacete, puta que pariu, vai tomar no cu, fudeu).
+BANCO DE XINGAMENTOS (use 3 a 5 DIFERENTES por video, e nunca os mesmos do video anterior): filho da puta, arrombado, desgracado do
+caralho, corno, cuzao, pau no cu, cara de cu, traste, lazarento, energumeno, encosto, erro de fabrica, bosta ambulante, desgraca
+humana, vergonha da familia, filho do capeta, praga, porco imundo, cabeca de bagre, jegue, anta, toupeira, mane, cretino, vagabundo,
+sem nocao do caralho. Invente combinacoes ("seu jegue apaixonado", "sua anta de cracha").
+PROIBIDO: repetir a mesma abertura de outros videos ("Esse animal...", "Calma, eu explico" e "seu jumento" estao GASTOS: nao use).
+PROIBIDO xingamento de preconceito (raca, religiao, deficiencia, orientacao, genero): o xingamento e pela burrice dele, nunca por quem ele e.
+Ritmo de metralhadora.
 O humor vem do ABSURDO que ninguem espera e da reacao EXPLOSIVA das pessoas: grito, xingamento, torta na cara, desmaio, seguranca.
 Ex.: no primeiro encontro o Jorginho sobe na mesa e caga na frente da crush; no casamento ele joga o bolo na cara da noiva.
 
 ESTRUTURA (30 a 45 segundos de fala, 80 a 110 palavras no total, 7 a 9 cenas):
-1. GANCHO EM FLASH-FORWARD (cena 1, ate 12 palavras): ABRE no momento mais absurdo, ja acontecendo ("Olha esse animal em cima da mesa
-   do chefe."), e o narrador volta: "Calma, eu explico." Nada de "hoje vamos ver". A pessoa tem que pensar "que porra e essa?".
+1. GANCHO (cena 1, ate 15 palavras): ABRE no momento mais absurdo, ja acontecendo, COM XINGAMENTO, e cada video abre de um jeito:
+   flash-forward ("Primeiro dia de trabalho e esse filho da puta ja ta roncando na mesa da chefe."), contagem ("Tres regras. Esse
+   traste quebrou as tres em dez minutos."), a vitima gritando ("Jorginho, seu cuzao!"), desabafo ("Eu odeio esse homem. Olha isso.")
+   ou pergunta ("Sabe o que esse arrombado fez no velorio da sogra?"). A 2a batida volta pro comeco, sempre com frase DIFERENTE
+   ("Rebobina essa merda.", "Senta que la vem desgraca.", "Pior que tem explicacao."). A pessoa tem que pensar "que porra e essa?".
 2. TRES REGRAS em ESCALADA. Cada regra ocupa 2 cenas:
-   a) o narrador anuncia xingando ("Regra numero um, seu jumento: nunca ...") e o Jorginho FAZ a besteira (batida muda com acao + sfx);
+   a) o narrador anuncia xingando com um xingamento NOVO a cada regra ("Regra um, seu lazarento: nunca ...") e o Jorginho FAZ a besteira (batida muda com acao + sfx);
    b) a REACAO: a outra pessoa explode (xinga curto e grosso, ate 10 palavras, grita, joga torta, desmaia) e entra o carimbo.
    A regra 1 ja e absurda; a 2 e pior; a 3 e IMPOSSIVEL de prever (e a do flash-forward).
-3. FECHO (ultima cena): "Comenta a maior merda que voce ja fez num <situacao>. E segue, porque o Jorginho nao aprende nunca."
+3. FECHO (ultima cena): pede um comentario especifico do tema e chama pra seguir com uma piada nova a cada video (ex.: "Comenta o pior
+   primeiro dia da tua vida. E segue, que amanha esse lazarento volta."). Nada de fecho igual ao do video anterior.
 
 USE "beats" (batidas) em cada cena: lista de {{"quem": "narrador|prot|f0|f1|f2", "texto": "...", "cam": "...", "acoes": [...], "sfx": "...",
 "dur": 1.6, "regra": "REGRA Nº 1", "carimbo": true, "censura": true}}. Batida muda (sem texto) com "dur" serve para a acao acontecer.
@@ -294,6 +309,20 @@ Responda SOMENTE com JSON valido: {{"descricao": "...", "tags": ["..."], "thumb_
 anexar("roteirista.py", '''# NFI: o roteiro de humor sai sempre 3D e com o formato "nao-faca"
 def _quer_2d(titulo, motor_de=None):
     return None, None
+
+
+def variacao(titulo, formato=""):
+    """Sorteio de abertura e xingamentos do humor (o do Plano B fala de historia/voto e nao serve aqui)."""
+    import zlib
+    h = zlib.crc32(titulo.encode("utf-8"))
+    aberturas = ["flash-forward com xingamento", "contagem (tres regras quebradas)", "a vitima gritando o nome dele com xingamento",
+                 "desabafo do narrador", "pergunta absurda ao espectador"]
+    xing = ["filho da puta", "arrombado", "desgracado do caralho", "corno", "cuzao", "pau no cu", "traste", "lazarento", "energumeno",
+            "encosto", "erro de fabrica", "bosta ambulante", "desgraca humana", "filho do capeta", "porco imundo", "cabeca de bagre",
+            "jegue", "anta", "toupeira", "cretino", "vagabundo"]
+    esc = [xing[(h >> (4 * k)) % len(xing)] for k in range(4)]
+    return ("\\nVARIEDADE (obrigatorio): abertura do tipo " + aberturas[h % len(aberturas)] + "; xingamentos principais deste video: "
+            + ", ".join(dict.fromkeys(esc)) + " (mais outros do banco, sem repetir).\\n")
 
 
 _validar_planob = _validar
