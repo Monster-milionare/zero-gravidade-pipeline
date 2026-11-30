@@ -1,19 +1,20 @@
 {
- "atualizado": "29/11/2026 08:40 UTC",
+ "atualizado": "30/11/2026 09:47 UTC",
  "tema_peso": {
-  "generico": 0.978,
-  "nasa": 1.009,
+  "generico": 0.863,
+  "nasa": 0.935,
   "missao-controle": 0.667,
-  "asteroide": 0.933,
-  "europa": 1.417
+  "asteroide": 0.805,
+  "europa": 1.066,
+  "encontro": 1.46,
+  "entrevista": 1.551,
+  "casamento": 1.166,
+  "elevador": 0.667
  },
  "formato_peso": {
-  "escolha": 1.0
+  "escolha": 0.805,
+  "nao-faca": 1.422
  },
- "alertas": [
-  "ESTOQUE baixo de Shorts 2D liberados: 0 (meta >= 3)."
- ],
- "tarefas": [
-  "Escrever mais Shorts 2D (temas novos, cenarios novos)."
- ]
+ "alertas": [],
+ "tarefas": []
 }
