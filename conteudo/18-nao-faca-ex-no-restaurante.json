@@ -40,7 +40,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Olha esse animal chorando de pé na mesa da ex.",
+     "texto": "De pé na mesa, chorando e lendo textão pra ex. Que bosta ambulante.",
      "cam": "ampla",
      "sfx": "buzina",
      "acoes": [
@@ -59,13 +59,13 @@
     },
     {
      "quem": "narrador",
-     "texto": "Calma, eu explico.",
+     "texto": "Senta, que é pior do que parece.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Olha esse animal chorando de pé na mesa da ex. Calma, eu explico.",
+   "fala": "De pé na mesa, chorando e lendo textão pra ex. Que bosta ambulante. Senta, que é pior do que parece.",
    "presentes": [
     "f0",
     "f1"
@@ -76,7 +76,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número um, seu jumento: não finge que ficou rico.",
+     "texto": "Regra um, seu iludido: não finge que ficou rico.",
      "cam": "ampla",
      "regra": "REGRA Nº 1"
     },
@@ -96,7 +96,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número um, seu jumento: não finge que ficou rico. Garçom! O vinho mais caro! No fiado!"
+   "fala": "Regra um, seu iludido: não finge que ficou rico. Garçom! O vinho mais caro! No fiado!"
   },
   {
    "amb": "restaurante",
@@ -124,7 +124,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número dois: não rebola pra mostrar que superou.",
+     "texto": "Regra dois, seu cabeça de bagre: não rebola pra mostrar que superou.",
      "cam": "ampla",
      "regra": "REGRA Nº 2"
     },
@@ -144,7 +144,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número dois: não rebola pra mostrar que superou. Olha o que você perdeu, neném!"
+   "fala": "Regra dois, seu cabeça de bagre: não rebola pra mostrar que superou. Olha o que você perdeu, neném!"
   },
   {
    "amb": "restaurante",
@@ -172,7 +172,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "E a regra três, seu desgraçado: nunca sobe na mesa pra ler o textão.",
+     "texto": "E a três, sua desgraça humana: nunca sobe na mesa pra ler o textão.",
      "cam": "ampla",
      "regra": "REGRA Nº 3"
     },
@@ -209,7 +209,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "E a regra três, seu desgraçado: nunca sobe na mesa pra ler o textão. Parágrafo um de quarenta e sete!"
+   "fala": "E a três, sua desgraça humana: nunca sobe na mesa pra ler o textão. Parágrafo um de quarenta e sete!"
   },
   {
    "amb": "restaurante",
@@ -243,13 +243,13 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Comenta o que você faz quando vê a ex. E segue, que o Jorginho não aprende nunca.",
+     "texto": "Comenta a maior vergonha que você já passou por causa de ex. E segue, que esse iludido já tá escrevendo outro textão.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Comenta o que você faz quando vê a ex. E segue, que o Jorginho não aprende nunca."
+   "fala": "Comenta a maior vergonha que você já passou por causa de ex. E segue, que esse iludido já tá escrevendo outro textão."
   }
  ]
 }

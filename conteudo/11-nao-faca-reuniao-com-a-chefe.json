@@ -38,7 +38,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Esse desgraçado subiu na mesa da chefe no meio da reunião.",
+     "texto": "Reunião com a diretoria e o desgraçado do caralho tá em cima da mesa.",
      "cam": "ampla",
      "acoes": [
       {
@@ -52,7 +52,7 @@
     },
     {
      "quem": "narrador",
-     "texto": "Calma, eu explico.",
+     "texto": "Pior que tem explicação.",
      "cam": "eu-frente"
     }
    ],
@@ -61,14 +61,14 @@
    "presentes": [
     "f0"
    ],
-   "fala": "Esse desgraçado subiu na mesa da chefe no meio da reunião. Calma, eu explico."
+   "fala": "Reunião com a diretoria e o desgraçado do caralho tá em cima da mesa. Pior que tem explicação."
   },
   {
    "amb": "escritorio",
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número um, seu jumento: não leva marmita de ovo e abre na mesa.",
+     "texto": "Regra número um, seu energúmeno: não leva marmita de ovo e abre na mesa.",
      "cam": "ampla",
      "regra": "REGRA Nº 1"
     },
@@ -94,7 +94,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número um, seu jumento: não leva marmita de ovo e abre na mesa. Servida? Tem cinco ovos e repolho."
+   "fala": "Regra número um, seu energúmeno: não leva marmita de ovo e abre na mesa. Servida? Tem cinco ovos e repolho."
   },
   {
    "amb": "escritorio",
@@ -122,7 +122,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número dois, seu animal: não imita a chefe achando que ela não tá vendo.",
+     "texto": "Número dois, seu vagabundo: não imita a chefe achando que ela não tá vendo.",
      "cam": "ampla",
      "regra": "REGRA Nº 2"
     },
@@ -140,7 +140,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número dois, seu animal: não imita a chefe achando que ela não tá vendo. Eu quero pra ontem, tá, queridos?"
+   "fala": "Número dois, seu vagabundo: não imita a chefe achando que ela não tá vendo. Eu quero pra ontem, tá, queridos?"
   },
   {
    "amb": "escritorio",
@@ -168,7 +168,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "E a regra de ouro, seu desgraçado: nunca mostra pra ela o histórico do seu computador.",
+     "texto": "E a de ouro, seu pau no cu: nunca mostra pra ela o histórico do seu computador.",
      "cam": "ampla",
      "regra": "REGRA Nº 3"
     },
@@ -193,7 +193,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "E a regra de ouro, seu desgraçado: nunca mostra pra ela o histórico do seu computador. Esse aqui é o gráfico do mês! Primeira busca: como fingir que trabalha."
+   "fala": "E a de ouro, seu pau no cu: nunca mostra pra ela o histórico do seu computador. Esse aqui é o gráfico do mês! Primeira busca: como fingir que trabalha."
   },
   {
    "amb": "escritorio",
@@ -233,13 +233,13 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Comenta aí, seu safado, o seu pior mico em reunião. E segue, que o Jorginho não aprende nunca.",
+     "texto": "Comenta o maior mico que você já pagou numa reunião. E segue, que esse vagabundo ainda tá empregado. Não sei como.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Comenta aí, seu safado, o seu pior mico em reunião. E segue, que o Jorginho não aprende nunca."
+   "fala": "Comenta o maior mico que você já pagou numa reunião. E segue, que esse vagabundo ainda tá empregado. Não sei como."
   }
  ]
 }

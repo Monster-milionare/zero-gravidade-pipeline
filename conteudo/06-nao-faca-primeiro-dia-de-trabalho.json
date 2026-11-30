@@ -38,7 +38,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Esse animal tá dormindo na mesa da chefe. No primeiro dia.",
+     "texto": "Primeiro dia de trabalho e esse filho da puta já tá roncando na mesa da chefe.",
      "cam": "mesa",
      "acoes": [
       {
@@ -56,13 +56,13 @@
     },
     {
      "quem": "narrador",
-     "texto": "Calma, eu explico.",
+     "texto": "Rebobina essa merda.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Esse animal tá dormindo na mesa da chefe. No primeiro dia. Calma, eu explico.",
+   "fala": "Primeiro dia de trabalho e esse filho da puta já tá roncando na mesa da chefe. Rebobina essa merda.",
    "presentes": [
     "f0"
    ]
@@ -72,7 +72,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número um, seu jumento: não chama a chefe de mozão.",
+     "texto": "Regra um, seu lazarento: não chama a chefe de mozão.",
      "cam": "ampla",
      "regra": "REGRA Nº 1"
     },
@@ -91,7 +91,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número um, seu jumento: não chama a chefe de mozão. Valeu, mozão!"
+   "fala": "Regra um, seu lazarento: não chama a chefe de mozão. Valeu, mozão!"
   },
   {
    "amb": "escritorio",
@@ -113,7 +113,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra dois: não pergunta das férias antes de sentar.",
+     "texto": "Regra dois, sua anta de crachá: não pergunta das férias antes de sentar.",
      "cam": "ampla",
      "regra": "REGRA Nº 2"
     },
@@ -132,7 +132,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra dois: não pergunta das férias antes de sentar. E as férias, chefe? Começam amanhã?"
+   "fala": "Regra dois, sua anta de crachá: não pergunta das férias antes de sentar. E as férias, chefe? Começam amanhã?"
   },
   {
    "amb": "escritorio",
@@ -161,7 +161,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "E a regra três, seu desgraçado: nunca deita na mesa da chefe pra tirar um cochilo.",
+     "texto": "E a três, seu filho do capeta: nunca deita na mesa da chefe pra tirar um cochilo.",
      "cam": "ampla",
      "regra": "REGRA Nº 3"
     },
@@ -201,7 +201,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "E a regra três, seu desgraçado: nunca deita na mesa da chefe pra tirar um cochilo. E ainda ronca, o filho da mãe."
+   "fala": "E a três, seu filho do capeta: nunca deita na mesa da chefe pra tirar um cochilo. E ainda ronca, o filho da mãe."
   },
   {
    "amb": "escritorio",
@@ -236,13 +236,13 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Comenta quanto tempo você durou no seu pior emprego. E segue, porque o Jorginho não aprende nunca.",
+     "texto": "Comenta o pior primeiro dia da tua vida. E segue, que amanhã esse lazarento volta.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Comenta quanto tempo você durou no seu pior emprego. E segue, porque o Jorginho não aprende nunca."
+   "fala": "Comenta o pior primeiro dia da tua vida. E segue, que amanhã esse lazarento volta."
   }
  ]
 }

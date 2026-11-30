@@ -41,7 +41,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Esse jumento parou um casamento por causa de coxinha.",
+     "texto": "Alguém tem algo contra esse casamento? E esse corno levantou a mão.",
      "cam": "ampla",
      "sfx": "impacto",
      "acoes": [
@@ -54,7 +54,7 @@
     },
     {
      "quem": "narrador",
-     "texto": "Calma, eu explico.",
+     "texto": "Por causa de coxinha. Juro por Deus.",
      "cam": "eu-frente"
     }
    ],
@@ -65,14 +65,14 @@
     "f1",
     "f2"
    ],
-   "fala": "Esse jumento parou um casamento por causa de coxinha. Calma, eu explico."
+   "fala": "Alguém tem algo contra esse casamento? E esse corno levantou a mão. Por causa de coxinha. Juro por Deus."
   },
   {
    "amb": "casamento",
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número um, seu animal: na hora da pergunta, não levanta a mão.",
+     "texto": "Regra um, seu corno: na hora da pergunta, não levanta a mão.",
      "cam": "ampla",
      "regra": "REGRA Nº 1"
     },
@@ -90,7 +90,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número um, seu animal: na hora da pergunta, não levanta a mão. Padre, posso ir no banheiro rapidinho?"
+   "fala": "Regra um, seu corno: na hora da pergunta, não levanta a mão. Padre, posso ir no banheiro rapidinho?"
   },
   {
    "amb": "casamento",
@@ -118,7 +118,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número dois: não faz suspense pra ganhar atenção.",
+     "texto": "Regra dois, seu mané: não faz suspense pra ganhar atenção.",
      "cam": "ampla",
      "regra": "REGRA Nº 2"
     },
@@ -144,7 +144,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número dois: não faz suspense pra ganhar atenção. Eu tenho uma coisa... mas esqueci."
+   "fala": "Regra dois, seu mané: não faz suspense pra ganhar atenção. Eu tenho uma coisa... mas esqueci."
   },
   {
    "amb": "casamento",
@@ -172,7 +172,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "E a regra três, seu desgraçado: nunca é contra porque o buffet não tem coxinha.",
+     "texto": "E a três, seu esfomeado do caralho: nunca é contra porque o buffet não tem coxinha.",
      "cam": "ampla",
      "regra": "REGRA Nº 3"
     },
@@ -191,7 +191,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "E a regra três, seu desgraçado: nunca é contra porque o buffet não tem coxinha. Sou contra! Casamento sem coxinha é golpe!"
+   "fala": "E a três, seu esfomeado do caralho: nunca é contra porque o buffet não tem coxinha. Sou contra! Casamento sem coxinha é golpe!"
   },
   {
    "amb": "casamento",
@@ -231,13 +231,13 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Comenta o que não pode faltar numa festa. E segue, porque o Jorginho não aprende nunca.",
+     "texto": "Comenta a maior treta que você já viu num casamento. E segue, que o mané já tá na fila do buffet de novo.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Comenta o que não pode faltar numa festa. E segue, porque o Jorginho não aprende nunca."
+   "fala": "Comenta a maior treta que você já viu num casamento. E segue, que o mané já tá na fila do buffet de novo."
   }
  ]
 }

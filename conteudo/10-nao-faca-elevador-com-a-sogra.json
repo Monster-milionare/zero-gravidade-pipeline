@@ -40,7 +40,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "A sogra desmaiou no elevador por causa desse jumento.",
+     "texto": "A sogra desmaiou no elevador. Por causa desse cuzão.",
      "cam": "ampla",
      "acoes": [
       {
@@ -53,7 +53,7 @@
     },
     {
      "quem": "narrador",
-     "texto": "Calma, eu explico.",
+     "texto": "Deixa eu te contar essa porra.",
      "cam": "eu-frente"
     }
    ],
@@ -63,14 +63,14 @@
     "f0",
     "f1"
    ],
-   "fala": "A sogra desmaiou no elevador por causa desse jumento. Calma, eu explico."
+   "fala": "A sogra desmaiou no elevador. Por causa desse cuzão. Deixa eu te contar essa porra."
   },
   {
    "amb": "elevador",
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número um, seu jumento: não grita que vai todo mundo morrer.",
+     "texto": "Regra um, seu cuzão: não grita que vai todo mundo morrer.",
      "cam": "ampla",
      "regra": "REGRA Nº 1"
     },
@@ -88,7 +88,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número um, seu jumento: não grita que vai todo mundo morrer. Socorro! Vou morrer do lado dela!"
+   "fala": "Regra um, seu cuzão: não grita que vai todo mundo morrer. Socorro! Vou morrer do lado dela!"
   },
   {
    "amb": "elevador",
@@ -116,7 +116,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número dois, seu animal: não tira o sapato pra ficar à vontade.",
+     "texto": "Regra dois, sua praga: não tira o sapato pra ficar à vontade.",
      "cam": "ampla",
      "regra": "REGRA Nº 2"
     },
@@ -145,7 +145,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número dois, seu animal: não tira o sapato pra ficar à vontade. Esse tênis eu não lavo desde a Copa."
+   "fala": "Regra dois, sua praga: não tira o sapato pra ficar à vontade. Esse tênis eu não lavo desde a Copa."
   },
   {
    "amb": "elevador",
@@ -173,7 +173,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "E a regra número três, seu desgraçado: nunca faz xixi no canto e culpa o calor.",
+     "texto": "E a três, seu porco imundo: nunca faz xixi no canto e culpa o calor.",
      "cam": "ampla",
      "regra": "REGRA Nº 3"
     },
@@ -199,7 +199,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "E a regra número três, seu desgraçado: nunca faz xixi no canto e culpa o calor. Relaxa, é só o ar condicionado pingando."
+   "fala": "E a três, seu porco imundo: nunca faz xixi no canto e culpa o calor. Relaxa, é só o ar condicionado pingando."
   },
   {
    "amb": "elevador",
@@ -239,13 +239,13 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Comenta aí, seu safado, com quem você ficaria preso. E segue, que o Jorginho não aprende nunca.",
+     "texto": "Comenta com quem você nunca ficaria preso num elevador. E segue, que a sogra acordou e quer vingança.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Comenta aí, seu safado, com quem você ficaria preso. E segue, que o Jorginho não aprende nunca."
+   "fala": "Comenta com quem você nunca ficaria preso num elevador. E segue, que a sogra acordou e quer vingança."
   }
  ]
 }

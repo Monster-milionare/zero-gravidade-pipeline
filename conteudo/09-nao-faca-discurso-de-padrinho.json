@@ -43,7 +43,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Esse animal tacou uma torta na cara do noivo no meio do discurso.",
+     "texto": "Padrinho, microfone na mão e torta na cara do noivo. Que traste.",
      "cam": "ampla",
      "acoes": [
       {
@@ -57,7 +57,7 @@
     },
     {
      "quem": "narrador",
-     "texto": "Calma, eu explico.",
+     "texto": "Volta comigo, que piora.",
      "cam": "eu-frente"
     }
    ],
@@ -68,14 +68,14 @@
     "f1",
     "f2"
    ],
-   "fala": "Esse animal tacou uma torta na cara do noivo no meio do discurso. Calma, eu explico."
+   "fala": "Padrinho, microfone na mão e torta na cara do noivo. Que traste. Volta comigo, que piora."
   },
   {
    "amb": "casamento",
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número um, seu jumento: não começa falando das ex do noivo.",
+     "texto": "Primeira regra, seu traste: não começa falando das ex do noivo.",
      "cam": "ampla",
      "regra": "REGRA Nº 1"
     },
@@ -94,7 +94,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número um, seu jumento: não começa falando das ex do noivo. Das nove namoradas dele, você é a minha terceira favorita!"
+   "fala": "Primeira regra, seu traste: não começa falando das ex do noivo. Das nove namoradas dele, você é a minha terceira favorita!"
   },
   {
    "amb": "casamento",
@@ -122,7 +122,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número dois, seu animal: não chora até assoar o nariz no véu da noiva.",
+     "texto": "Segunda, seu cara de cu: não chora até assoar o nariz no véu da noiva.",
      "cam": "ampla",
      "regra": "REGRA Nº 2"
     },
@@ -141,7 +141,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número dois, seu animal: não chora até assoar o nariz no véu da noiva. Desculpa, é que eu fico emocionado pra caralho."
+   "fala": "Segunda, seu cara de cu: não chora até assoar o nariz no véu da noiva. Desculpa, é que eu fico emocionado pra caralho."
   },
   {
    "amb": "casamento",
@@ -169,7 +169,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "E a regra de ouro, seu desgraçado: nunca arrota no microfone na hora do brinde.",
+     "texto": "E a de ouro, seu filho da puta: nunca arrota no microfone na hora do brinde.",
      "cam": "ampla",
      "regra": "REGRA Nº 3"
     },
@@ -199,7 +199,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "E a regra de ouro, seu desgraçado: nunca arrota no microfone na hora do brinde. Saúde pros noivos!"
+   "fala": "E a de ouro, seu filho da puta: nunca arrota no microfone na hora do brinde. Saúde pros noivos!"
   },
   {
    "amb": "casamento",
@@ -239,13 +239,13 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Comenta aí, seu safado, o pior discurso que você já ouviu. E segue, que o Jorginho não aprende nunca.",
+     "texto": "Comenta o pior discurso de casamento que você já aguentou. E segue, que o traste já foi convidado pra outro.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Comenta aí, seu safado, o pior discurso que você já ouviu. E segue, que o Jorginho não aprende nunca."
+   "fala": "Comenta o pior discurso de casamento que você já aguentou. E segue, que o traste já foi convidado pra outro."
   }
  ]
 }

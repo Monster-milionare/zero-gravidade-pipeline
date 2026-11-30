@@ -40,7 +40,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Olha esse animal jogando o bolo na cara da chefe.",
+     "texto": "Bolo de aniversário na cara da chefe. Esse cretino não tem salvação.",
      "cam": "ampla",
      "sfx": "buzina",
      "acoes": [
@@ -54,13 +54,13 @@
     },
     {
      "quem": "narrador",
-     "texto": "Calma, eu explico.",
+     "texto": "Eu explico, mas não vai ajudar.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Olha esse animal jogando o bolo na cara da chefe. Calma, eu explico.",
+   "fala": "Bolo de aniversário na cara da chefe. Esse cretino não tem salvação. Eu explico, mas não vai ajudar.",
    "presentes": [
     "f0",
     "f1"
@@ -71,7 +71,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número um, seu jumento: não chuta a idade dela.",
+     "texto": "Regra um, seu cretino: não chuta a idade dela.",
      "cam": "ampla",
      "regra": "REGRA Nº 1"
     },
@@ -91,7 +91,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número um, seu jumento: não chuta a idade dela. Parabéns pelos oitenta! Tá conservada!"
+   "fala": "Regra um, seu cretino: não chuta a idade dela. Parabéns pelos oitenta! Tá conservada!"
   },
   {
    "amb": "escritorio",
@@ -119,7 +119,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número dois: não sopra a vela dos outros.",
+     "texto": "Regra dois, seu sem noção do caralho: não sopra a vela dos outros.",
      "cam": "ampla",
      "regra": "REGRA Nº 2"
     },
@@ -139,7 +139,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número dois: não sopra a vela dos outros. Fiz o pedido primeiro! Quero o seu cargo!"
+   "fala": "Regra dois, seu sem noção do caralho: não sopra a vela dos outros. Fiz o pedido primeiro! Quero o seu cargo!"
   },
   {
    "amb": "escritorio",
@@ -168,7 +168,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "E a regra três, seu desgraçado: nunca usa o bolo como declaração.",
+     "texto": "E a três, sua vergonha da família: nunca usa o bolo como declaração.",
      "cam": "ampla",
      "regra": "REGRA Nº 3"
     },
@@ -200,7 +200,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "E a regra três, seu desgraçado: nunca usa o bolo como declaração. Feliz aniversário, agora na versão máscara facial!"
+   "fala": "E a três, sua vergonha da família: nunca usa o bolo como declaração. Feliz aniversário, agora na versão máscara facial!"
   },
   {
    "amb": "escritorio",
@@ -234,13 +234,13 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Comenta o maior mico de festa da firma. E segue, que o Jorginho não aprende nunca.",
+     "texto": "Comenta o pior presente que você já deu pra alguém. E segue, que esse cretino tá procurando emprego.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Comenta o maior mico de festa da firma. E segue, que o Jorginho não aprende nunca."
+   "fala": "Comenta o pior presente que você já deu pra alguém. E segue, que esse cretino tá procurando emprego."
   }
  ]
 }

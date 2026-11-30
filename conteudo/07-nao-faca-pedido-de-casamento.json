@@ -40,7 +40,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Esse animal pediu a menina em casamento com uma torta na cara.",
+     "texto": "Aliança de três salários e esse arrombado entregou dentro de uma torta. Na cara dela.",
      "cam": "ampla",
      "acoes": [
       {
@@ -54,13 +54,13 @@
     },
     {
      "quem": "narrador",
-     "texto": "Calma, eu explico.",
+     "texto": "Senta que lá vem desgraça.",
      "cam": "eu-frente"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Esse animal pediu a menina em casamento com uma torta na cara. Calma, eu explico.",
+   "fala": "Aliança de três salários e esse arrombado entregou dentro de uma torta. Na cara dela. Senta que lá vem desgraça.",
    "presentes": [
     "f0"
    ]
@@ -70,7 +70,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número um, seu jumento: não pede em casamento no primeiro encontro.",
+     "texto": "Regra número um, seu jegue apaixonado: não pede em casamento no primeiro encontro.",
      "cam": "ampla",
      "regra": "REGRA Nº 1"
     },
@@ -82,7 +82,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número um, seu jumento: não pede em casamento no primeiro encontro. Casa comigo? A gente se conheceu ontem, mas eu sinto."
+   "fala": "Regra número um, seu jegue apaixonado: não pede em casamento no primeiro encontro. Casa comigo? A gente se conheceu ontem, mas eu sinto."
   },
   {
    "amb": "restaurante",
@@ -110,7 +110,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra dois: não pede o garçom pra cantar pagode no meio do pedido.",
+     "texto": "Regra dois, seu otário: não pede o garçom pra cantar pagode no meio do pedido.",
      "cam": "ampla",
      "regra": "REGRA Nº 2"
     },
@@ -136,7 +136,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra dois: não pede o garçom pra cantar pagode no meio do pedido. Eu não canto pagode, senhor."
+   "fala": "Regra dois, seu otário: não pede o garçom pra cantar pagode no meio do pedido. Eu não canto pagode, senhor."
   },
   {
    "amb": "restaurante",
@@ -164,7 +164,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "E a regra três, seu desgraçado: nunca esconde a aliança dentro de uma torta e taca na cara dela.",
+     "texto": "E a três, seu arrombado: nunca esconde a aliança dentro de uma torta e taca na cara dela.",
      "cam": "ampla",
      "regra": "REGRA Nº 3"
     },
@@ -190,7 +190,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "E a regra três, seu desgraçado: nunca esconde a aliança dentro de uma torta e taca na cara dela. Achou a aliança? Tá aí no seu nariz!"
+   "fala": "E a três, seu arrombado: nunca esconde a aliança dentro de uma torta e taca na cara dela. Achou a aliança? Tá aí no seu nariz!"
   },
   {
    "amb": "restaurante",
@@ -224,13 +224,13 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Comenta o pedido mais vergonhoso que você já viu. E segue, porque o Jorginho não aprende nunca.",
+     "texto": "Comenta como foi o pedido mais vergonhoso que você já viu. E segue, porque esse otário ainda tá solteiro.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Comenta o pedido mais vergonhoso que você já viu. E segue, porque o Jorginho não aprende nunca."
+   "fala": "Comenta como foi o pedido mais vergonhoso que você já viu. E segue, porque esse otário ainda tá solteiro."
   }
  ]
 }

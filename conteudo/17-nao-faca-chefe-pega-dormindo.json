@@ -38,7 +38,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Olha esse animal roncando em cima da mesa do chefe.",
+     "texto": "Esse erro de fábrica tá roncando em cima da mesa do chefe.",
      "cam": "ampla",
      "sfx": "buzina",
      "acoes": [
@@ -57,13 +57,13 @@
     },
     {
      "quem": "narrador",
-     "texto": "Calma, eu explico.",
+     "texto": "E o chefe tá olhando.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Olha esse animal roncando em cima da mesa do chefe. Calma, eu explico.",
+   "fala": "Esse erro de fábrica tá roncando em cima da mesa do chefe. E o chefe tá olhando.",
    "presentes": [
     "f0"
    ]
@@ -73,7 +73,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número um, seu jumento: não finge que era meditação.",
+     "texto": "Regra um, seu encosto: não finge que era meditação.",
      "cam": "ampla",
      "regra": "REGRA Nº 1"
     },
@@ -93,7 +93,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número um, seu jumento: não finge que era meditação. Ommm... Tô alinhando o chakra da planilha."
+   "fala": "Regra um, seu encosto: não finge que era meditação. Ommm... Tô alinhando o chakra da planilha."
   },
   {
    "amb": "escritorio",
@@ -121,7 +121,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Regra número dois: não convida o chefe pra soneca.",
+     "texto": "Regra dois, seu preguiçoso do caralho: não convida o chefe pra soneca.",
      "cam": "ampla",
      "regra": "REGRA Nº 2"
     },
@@ -141,7 +141,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Regra número dois: não convida o chefe pra soneca. Deita aqui, chefinho. Conchinha corporativa!"
+   "fala": "Regra dois, seu preguiçoso do caralho: não convida o chefe pra soneca. Deita aqui, chefinho. Conchinha corporativa!"
   },
   {
    "amb": "escritorio",
@@ -169,7 +169,7 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "E a regra três, seu desgraçado: nunca usa a mesa dele de cama.",
+     "texto": "E a três, sua toupeira: nunca usa a mesa dele de cama.",
      "cam": "ampla",
      "regra": "REGRA Nº 3"
     },
@@ -201,7 +201,7 @@
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "E a regra três, seu desgraçado: nunca usa a mesa dele de cama. Apaga a luz e me acorda sexta!"
+   "fala": "E a três, sua toupeira: nunca usa a mesa dele de cama. Apaga a luz e me acorda sexta!"
   },
   {
    "amb": "escritorio",
@@ -235,13 +235,13 @@
    "beats": [
     {
      "quem": "narrador",
-     "texto": "Comenta onde você já cochilou escondido. E segue, que o Jorginho não aprende nunca.",
+     "texto": "Comenta onde você já dormiu escondido no trabalho. E segue, que o encosto acordou com fome.",
      "cam": "ampla"
     }
    ],
    "emocao": "feliz",
    "clima": "animada",
-   "fala": "Comenta onde você já cochilou escondido. E segue, que o Jorginho não aprende nunca."
+   "fala": "Comenta onde você já dormiu escondido no trabalho. E segue, que o encosto acordou com fome."
   }
  ]
 }
