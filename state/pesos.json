@@ -1,16 +1,16 @@
 {
  "estilos": {
-  "epico": 1.107,
-  "neon": 0.799,
-  "noir": 0.603,
-  "aquarela": 1.219
+  "epico": 0.75,
+  "neon": 0.618,
+  "noir": 0.54,
+  "aquarela": 1.488
  },
  "formatos": {
-  "escolha": 0.805,
-  "nao-faca": 1.422
+  "escolha": 0.51,
+  "nao-faca": 1.637
  },
- "amostra": 15,
- "media_views_dia": 1.0,
- "atualizado": "2026-11-30T09:47+00:00",
- "fonte_views": "oauth"
+ "amostra": 19,
+ "media_views_dia": 1.7,
+ "atualizado": "2026-12-01T15:34+00:00",
+ "fonte_views": "pagina"
 }
