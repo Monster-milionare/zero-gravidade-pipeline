@@ -3,6 +3,7 @@
 <style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
 </head><body>
 <script src="node_modules/three/build/three.min.js"></script>
+<script src="estilo25d.js"></script><!-- V25D:script -->
 <script>
 // Motor 3D low-poly "joguinho" para os POVs. Dirigido por dados: setShots([...]) e frame(t, amp).
 const W = window.__W || 1080, H = window.__H || 1920;
@@ -50,6 +51,7 @@ const mapaTex = canvasTex(512, 384, (g, w, h) => {
 // ---------------------------------------------------------------- personagem redondinho
 const chars = {};
 function personagem(id, o) {
+  if (window.personagem25d && !o.dino) return window.personagem25d(id, o);   // V25D:personagem
   if (o.dino && window.dinoBuild) return window.dinoBuild(id, o);
   _semRuido = true;
   const g = new THREE.Group();

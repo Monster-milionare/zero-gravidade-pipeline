@@ -249,7 +249,10 @@ def render_pov3d(conteudo: dict, out_path: Path, estilo_nome: str | None = None,
     with sync_playwright() as pw:
         br = pw.chromium.launch(args=FLAGS)
         pg = br.new_page(viewport={"width": W, "height": H})
-        pg.goto((MOTOR.parent / ("engine2d.html" if motor_2d else MOTOR.name)).resolve().as_uri())
+        _url = (MOTOR.parent / ("engine2d.html" if motor_2d else MOTOR.name)).resolve().as_uri()
+        if not motor_2d and (conteudo.get("visual") == "2.5d" or getattr(config, "ESTILO_25D", False)):   # V25D:url
+            _url += "?25d=1"
+        pg.goto(_url)
         pg.wait_for_timeout(600)
         if conteudo.get("elenco"):
             pg.evaluate("e => window.setElenco(e)", conteudo["elenco"])
