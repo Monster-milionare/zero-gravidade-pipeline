@@ -35,11 +35,12 @@ jobs:
                 --exclude temas.txt --exclude temas_longos.txt --exclude README.md --exclude notas_qualidade.md /tmp/pb/ ./
           if [ -f humor.zip ]; then unzip -o humor.zip && rm -f humor.zip; fi
           python3 humor_patch.py
+          if [ -f viral_patch.py ]; then python3 viral_patch.py; fi
           python3 - <<'PY'
           import glob, json
           for f in glob.glob("conteudo/*.json"):
               c = json.load(open(f, encoding="utf-8"))
-              if c.get("formato") != "nao-faca" and not c.get("desativado"):
+              if c.get("formato") not in ("nao-faca", "genial") and not c.get("desativado"):
                   c["desativado"] = True
                   c["desativado_motivo"] = "o canal virou Nao Faca Isso (humor) em 27/11/2026; roteiro guardado, nao apagado"
                   json.dump(c, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
