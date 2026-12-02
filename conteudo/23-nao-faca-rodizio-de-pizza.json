@@ -1,0 +1,252 @@
+{
+ "id": "23-nao-faca-rodizio-de-pizza",
+ "ordem": 23,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer no rodízio de pizza",
+ "titulo_youtube": "Ele quis LEVAR o rodízio pra casa na marmita",
+ "titulo_curto": "RODÍZIO",
+ "thumb_texto": "LEVOU PRA CASA",
+ "descricao": "Primeiro encontro no rodízio. O Jorginho foi com fome e com marmita.",
+ "comentario_fixado": "Rodízio: você come até passar mal ou tem limite? Comenta.",
+ "tags": [
+  "rodizio",
+  "pizza",
+  "encontro",
+  "restaurante",
+  "crush",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "crush",
+   "garcom"
+  ],
+  "amb": {
+   "restaurante": [
+    "crush",
+    "garcom"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Vinte e oito pedaços e uma marmita na mochila. O primeiro encontro desse imbecil.",
+     "cam": "ampla",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora",
+       "dur": 2.5
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Senta que lá vem desgraça.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Vinte e oito pedaços e uma marmita na mochila. O primeiro encontro desse imbecil. Senta que lá vem desgraça.",
+   "presentes": [
+    "f0",
+    "f1"
+   ]
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra um, seu otário: não segura o garçom pelo avental.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Daqui você não sai! Deixa a forma inteira!",
+     "cam": "eu-frente",
+     "sfx": "whoosh",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "f1"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra um, seu otário: não segura o garçom pelo avental. Daqui você não sai! Deixa a forma inteira!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Solta meu avental, seu esfomeado do caralho!",
+     "cam": "f1c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Solta meu avental, seu esfomeado do caralho!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra dois, sua pamonha: não come a pizza doce antes da crush pegar.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "prot",
+     "texto": "Prestígio é meu! Lei do rodízio!",
+     "cam": "eu-frente",
+     "sfx": "splat",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "joga",
+       "para": "mesa"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra dois, sua pamonha: não come a pizza doce antes da crush pegar. Prestígio é meu! Lei do rodízio!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Eu vim num encontro ou numa competição, Jorginho?!",
+     "cam": "f0c",
+     "carimbo": true,
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Eu vim num encontro ou numa competição, Jorginho?!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a três, sua desgraça ambulante: nunca abre marmita no rodízio.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "dur": 1.6,
+     "sfx": "tambor",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe-flash",
+       "para": "mesa",
+       "dur": 1.6
+      },
+      {
+       "quem": "prot",
+       "faz": "treme",
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Paguei, levo! Isso é Código do Consumidor!",
+     "cam": "mesa",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a três, sua desgraça ambulante: nunca abre marmita no rodízio. Paguei, levo! Isso é Código do Consumidor!"
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Código do consumidor é a porta da rua, seu cuzão!",
+     "cam": "f1",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "aponta",
+       "para": "porta"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "A crush foi embora de Uber e levou a última de calabresa.",
+     "cam": "ampla",
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Código do consumidor é a porta da rua, seu cuzão! A crush foi embora de Uber e levou a última de calabresa."
+  },
+  {
+   "amb": "restaurante",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta quantos pedaços você aguenta no rodízio. E segue, que esse cuzão já tá de olho no buffet de sorvete.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta quantos pedaços você aguenta no rodízio. E segue, que esse cuzão já tá de olho no buffet de sorvete."
+  }
+ ]
+}

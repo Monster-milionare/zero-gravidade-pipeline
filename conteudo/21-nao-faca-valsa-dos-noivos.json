@@ -1,0 +1,249 @@
+{
+ "id": "21-nao-faca-valsa-dos-noivos",
+ "ordem": 21,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer na valsa dos noivos",
+ "titulo_youtube": "Ele INVADIU a valsa dos noivos e pegou o microfone",
+ "titulo_curto": "A VALSA",
+ "thumb_texto": "INVADIU A VALSA",
+ "descricao": "Era só assistir a valsa dos noivos. O Jorginho resolveu participar.",
+ "comentario_fixado": "Você já viu alguém estragar um casamento? Conta aqui.",
+ "tags": [
+  "casamento",
+  "valsa",
+  "noivos",
+  "festa",
+  "padrinho",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "noiva",
+   "noivo",
+   "padre"
+  ],
+  "amb": {
+   "casamento": [
+    "noiva",
+    "noivo",
+    "padre"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Quem chamou esse traste pra minha valsa?!",
+     "cam": "f0c",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita",
+       "dur": 2
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Rebobina essa merda, que a noiva tem razão.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Quem chamou esse traste pra minha valsa?! Rebobina essa merda, que a noiva tem razão.",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra um, seu aborto da natureza: não pede pra trocar a música.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "DJ, tira esse violino e solta um funk!",
+     "cam": "eu-frente",
+     "sfx": "tambor",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "altar"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra um, seu aborto da natureza: não pede pra trocar a música. DJ, tira esse violino e solta um funk!"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Encosta em mim e eu te jogo no bolo, seu otário!",
+     "cam": "f1c",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Encosta em mim e eu te jogo no bolo, seu otário!"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra dois, seu filho de uma égua: não ensina passinho pra noiva.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "prot",
+     "texto": "Solta o quadril, Juliana! Assim, ó!",
+     "cam": "eu-frente",
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "rebola",
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra dois, seu filho de uma égua: não ensina passinho pra noiva. Solta o quadril, Juliana! Assim, ó!"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "f2",
+     "texto": "Meu filho, isso é uma igreja, sai da frente do altar!",
+     "cam": "f2c",
+     "carimbo": true,
+     "sfx": "sino",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Meu filho, isso é uma igreja, sai da frente do altar!"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a três, sua bosta de cavalo: nunca, jamais, pula no bolo pra fazer graça.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "dur": 1.6,
+     "sfx": "splat",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "cai",
+       "para": "bolo"
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Era pra ser um mortal!",
+     "cam": "eu-frente",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme",
+       "dur": 1.5
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a três, sua bosta de cavalo: nunca, jamais, pula no bolo pra fazer graça. Era pra ser um mortal!"
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Sete andares de bolo! Some daqui, seu lazarento!",
+     "cam": "f0",
+     "carimbo": true,
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Os noivos agora comemoram o aniversário de casamento sem convidar ninguém.",
+     "cam": "ampla",
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Sete andares de bolo! Some daqui, seu lazarento! Os noivos agora comemoram o aniversário de casamento sem convidar ninguém."
+  },
+  {
+   "amb": "casamento",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta a maior desgraça que você já viu num casamento. E segue, que esse otário ainda tá com glacê na orelha.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta a maior desgraça que você já viu num casamento. E segue, que esse otário ainda tá com glacê na orelha."
+  }
+ ]
+}
