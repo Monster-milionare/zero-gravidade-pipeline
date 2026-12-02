@@ -1,29 +1,25 @@
 {
- "atualizado": "01/12/2026 17:19 UTC",
+ "atualizado": "02/12/2026 22:40 UTC",
  "tema_peso": {
-  "generico": 0.672,
-  "nasa": 0.674,
+  "generico": 0.758,
+  "nasa": 0.797,
   "missao-controle": 0.667,
-  "asteroide": 0.72,
-  "europa": 0.824,
+  "asteroide": 0.733,
+  "europa": 0.866,
   "encontro": 2.0,
-  "entrevista": 0.793,
-  "casamento": 1.009,
-  "elevador": 0.843
+  "entrevista": 0.813,
+  "casamento": 1.024,
+  "elevador": 0.613
  },
  "formato_peso": {
-  "escolha": 0.516,
-  "nao-faca": 1.572
+  "escolha": 0.628,
+  "nao-faca": 1.345
  },
  "alertas": [
-  "REPETICAO de tema: 'casamento' em 3 dos ultimos 8 Shorts.",
-  "REPETICAO de tema: 'encontro' em 3 dos ultimos 8 Shorts.",
-  "2 pares de Shorts seguidos com o mesmo tema.",
-  "ESTOQUE total de roteiros liberados: 7 (meta >= 8)."
+  "REPETICAO de tema: 'entrevista' em 4 dos ultimos 8 Shorts.",
+  "5 pares de Shorts seguidos com o mesmo tema."
  ],
  "tarefas": [
-  "Criar roteiros de OUTROS temas (nao 'casamento') e novos cenarios/modelos para sair da mesmice.",
-  "Criar roteiros de OUTROS temas (nao 'encontro') e novos cenarios/modelos para sair da mesmice.",
-  "Escrever mais roteiros (temas novos, cenarios novos) ate ter pelo menos 8 liberados."
+  "Criar roteiros de OUTROS temas (nao 'entrevista') e novos cenarios/modelos para sair da mesmice."
  ]
 }
