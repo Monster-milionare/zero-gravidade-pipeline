@@ -1,0 +1,140 @@
+{
+ "id": "p01-gansos-salvaram-roma",
+ "ordem": 1,
+ "formato": "genial",
+ "visual": "2.5d",
+ "estilo": "noir",
+ "motor": "3d",
+ "tema": "gansos de roma",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "GANSOS salvaram Roma de uma invasão!",
+ "titulo_youtube": "GANSOS salvaram Roma de uma invasão surpresa! (isso aconteceu mesmo)",
+ "titulo_curto": "GANSOS X INVASÃO",
+ "thumb_texto": "SALVOS POR GANSOS",
+ "descricao": "Em 390 a.C., segundo os historiadores romanos Tito Lívio e Plutarco, os gauleses tentaram escalar o monte Capitolino à noite. Os cães não latiram, mas os gansos sagrados do templo de Juno grasnaram e acordaram Marco Mânlio, que derrubou o primeiro invasor.",
+ "comentario_fixado": "Qual animal você colocaria de vigia na sua casa: ganso ou cachorro?",
+ "tags": [
+  "roma",
+  "gansos",
+  "capitolio",
+  "historia",
+  "curiosidades",
+  "aconteceu mesmo"
+ ],
+ "elenco": {
+  "prot": "soldado-romano",
+  "f": [
+   "general-romano"
+  ],
+  "exato": true
+ },
+ "cenas": [
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Roma estava a um passo de cair. E quem salvou a cidade foi um bando de gansos."
+    }
+   ],
+   "emocao": "surpreso",
+   "amb": "cidade-antiga",
+   "hora": "noite",
+   "fala": "Roma estava a um passo de cair. E quem salvou a cidade foi um bando de gansos.",
+   "destaques": [
+    "gansos"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Ano 390 antes de Cristo. Os gauleses cercam o último morro que restava aos romanos."
+    }
+   ],
+   "emocao": "misterioso",
+   "amb": "cidade-antiga",
+   "hora": "noite",
+   "fala": "Ano 390 antes de Cristo. Os gauleses cercam o último morro que restava aos romanos.",
+   "destaques": [
+    "gauleses"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "De madrugada, eles sobem a pedra em silêncio. Nem os cães acordam."
+    }
+   ],
+   "emocao": "tenso",
+   "amb": "cidade-antiga",
+   "hora": "noite",
+   "fala": "De madrugada, eles sobem a pedra em silêncio. Nem os cães acordam.",
+   "destaques": [
+    "silêncio"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "prot",
+     "texto": "Que barulheira é essa? Os gansos de Juno enlouqueceram!"
+    }
+   ],
+   "emocao": "surpreso",
+   "amb": "cidade-antiga",
+   "hora": "noite",
+   "fala": "Que barulheira é essa? Os gansos de Juno enlouqueceram!",
+   "destaques": [
+    "gansos"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Marco Mânlio corre pro muro e derruba o primeiro invasor lá de cima."
+    }
+   ],
+   "emocao": "tenso",
+   "amb": "cidade-antiga",
+   "hora": "noite",
+   "fala": "Marco Mânlio corre pro muro e derruba o primeiro invasor lá de cima.",
+   "destaques": [
+    "derruba"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "f0",
+     "texto": "A partir de hoje, ganso aqui é sagrado. E o cachorro? Vai pro castigo!"
+    }
+   ],
+   "emocao": "feliz",
+   "amb": "cidade-antiga",
+   "hora": "manha",
+   "fala": "A partir de hoje, ganso aqui é sagrado. E o cachorro? Vai pro castigo!",
+   "destaques": [
+    "sagrado"
+   ]
+  },
+  {
+   "falas": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta: pra vigiar sua casa, ganso ou cachorro? E segue pra mais histórias que aconteceram mesmo."
+    }
+   ],
+   "emocao": "neutro",
+   "amb": "cidade-antiga",
+   "hora": "manha",
+   "fala": "Comenta: pra vigiar sua casa, ganso ou cachorro? E segue pra mais histórias que aconteceram mesmo.",
+   "destaques": [
+    "ganso"
+   ]
+  }
+ ],
+ "desativado": true,
+ "desativado_motivo": "prototipo do estilo 2.5D: so previa, aguardando aprovacao do Andre"
+}
