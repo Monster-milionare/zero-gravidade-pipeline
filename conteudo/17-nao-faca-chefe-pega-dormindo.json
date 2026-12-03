@@ -243,5 +243,7 @@
    "clima": "animada",
    "fala": "Comenta onde você já dormiu escondido no trabalho. E segue, que o encosto acordou com fome."
   }
- ]
+ ],
+ "desativado": true,
+ "desativado_motivo": "o canal virou Aconteceu Mesmo em 03/12/2026; roteiro guardado, nao apagado"
 }

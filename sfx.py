@@ -310,3 +310,20 @@ def splat(rng, dur=0.5):
 
 EFEITOS.update({"peido": peido, "scratch": scratch, "boing": boing, "buzina": buzina, "plim": plim, "risada": risada, "splat": splat})
 VOLUME.update({"peido": 0.7, "scratch": 0.45, "boing": 0.45, "buzina": 0.4, "plim": 0.35, "risada": 0.3, "splat": 0.65})
+
+
+def grasnado(rng, dur=0.95):   # V25D:grasnado - tres grasnados de ganso (dente de serra nasal caindo de tom)
+    n = int(SR * dur); t = np.arange(n) / SR
+    s = np.zeros(n)
+    for t0 in (0.0, 0.3, 0.58):
+        m = (t >= t0) & (t < t0 + 0.22)
+        tt = t[m] - t0
+        f = 430 - 140 * tt / 0.22 + rng.uniform(-25, 25)
+        fase = np.cumsum(np.full(tt.shape, 1.0) * f) / SR
+        saw = 2 * (fase % 1) - 1
+        s[m] += saw * np.sin(np.pi * tt / 0.22) ** 0.6
+    return _passa_banda(s, 350, 2800) * 0.7
+
+
+EFEITOS.update({"grasnado": grasnado})
+VOLUME.update({"grasnado": 0.5})

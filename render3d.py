@@ -149,7 +149,7 @@ def _cartao_inscreva(formato):
     bb = f1.getbbox(txt)
     d.text(((w - (bb[2] - bb[0])) // 2 - bb[0] + 40, 58 - (bb[3] - bb[1]) // 2 - bb[1]), txt, font=f1, fill=(255, 255, 255, 255))
     sub = {"escolha": "A MAIS VOTADA VIRA A PARTE 2", "quem-venceria": "TODO DIA UM DUELO NOVO",
-           "futuro": "TODO DIA UM FUTURO NOVO"}.get(formato, "TODO DIA UMA HISTÓRIA NOVA")
+           "futuro": "TODO DIA UM FUTURO NOVO", "aconteceu": "TODO DIA UMA HISTÓRIA REAL"}.get(formato, "TODO DIA UMA HISTÓRIA NOVA")   # V25D:cta
     t = R._texto_contorno(sub, 52, (255, 214, 10), 8)
     if t.width > w:
         k = w / t.width
@@ -240,7 +240,7 @@ def render_pov3d(conteudo: dict, out_path: Path, estilo_nome: str | None = None,
 
     vig = R._vinheta(0.55)
     ep = conteudo.get("episodio") or {"e-se": "E SE...?", "voce-acorda": "VOCÊ ACORDA EM...", "quem-venceria": "QUEM VENCERIA?", "debate": "QUEM TEM RAZÃO?",
-                                       "pov": "POV", "escolha": "VOCÊ ESCOLHE", "futuro": "VOCÊ ACORDA NO FUTURO", "nao-faca": "NÃO FAÇA ISSO"}.get(conteudo.get("formato", "e-se"), "PLANO B")
+                                       "pov": "POV", "escolha": "VOCÊ ESCOLHE", "futuro": "VOCÊ ACORDA NO FUTURO", "nao-faca": "NÃO FAÇA ISSO", "aconteceu": "ACONTECEU MESMO"}   # V25D:chip.get(conteudo.get("formato", "e-se"), "PLANO B")
     barra = _barra_ep(ep, conteudo.get("titulo_curto") or conteudo["titulo"])
     uis = [(tempos_cena[i], c["ui"]) for i, c in enumerate(cenas) if c.get("ui")]
     leg_idx = 0

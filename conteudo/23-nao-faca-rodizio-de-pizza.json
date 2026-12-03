@@ -248,5 +248,7 @@
    "clima": "animada",
    "fala": "Comenta quantos pedaços você aguenta no rodízio. E segue, que esse cuzão já tá de olho no buffet de sorvete."
   }
- ]
+ ],
+ "desativado": true,
+ "desativado_motivo": "o canal virou Aconteceu Mesmo em 03/12/2026; roteiro guardado, nao apagado"
 }

@@ -134,3 +134,16 @@ AMB_3D.update({
 })
 PONTOS.update({"restaurante": {"mesa", "vela", "porta", "balcao"}, "escritorio": {"mesa", "computador", "janela", "planta"},
                "casamento": {"altar", "noiva", "bancos", "bolo"}, "elevador": {"botoes", "espelho", "teto"}})
+
+
+_p3d_0 = papeis_3d_do_motor
+
+
+def papeis_3d_do_motor() -> set:   # V25D:papeis - inclui os papeis do estilo 2.5D (pov3d/estilo25d.js)
+    s = _p3d_0()
+    p = POV / "estilo25d.js"
+    if p.exists():
+        m = re.search(r"const EXTRA = \{(.*?)\n  \};", p.read_text(encoding="utf-8"), re.S)
+        if m:
+            s |= {a or b for a, b in re.findall(r"(?:'([\w-]+)'|\b([a-z][\w]*)):\s*\{", m.group(1))}
+    return s

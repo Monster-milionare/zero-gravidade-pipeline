@@ -28,7 +28,7 @@ def _renderizar(c, saida, estilo):
 
 PUB = config.STATE_DIR / "publicados.json"
 VIDEOS = config.STATE_DIR / "videos.json"
-HASHTAGS = "#shorts #humor #comedia #naofacaisso #memes #zoeira #brasil"   # NFI:hashtags
+HASHTAGS = "#shorts #curiosidades #historia #aconteceumesmo #historiareal #fatos #brasil"   # V25D:hashtags
 
 
 class CotaEsgotada(Exception):
@@ -110,9 +110,8 @@ def _descricao(c: dict) -> str:
     cred = ""
     if c.get("_creditos_musica"):
         cred = "\n\nMúsica:\n" + "\n".join(dict.fromkeys(c["_creditos_musica"]))
-    return (topo + (f"{fixo}\n\n" if fixo else "") + f"{c['descricao']}\n\nSe inscreva no Não Faça Isso: o manual do que NUNCA fazer na vida (o Jorginho faz por você).\n"
-            f"Comenta a pior coisa que você já fez nessa situação!\n\n"
-            f"Humor e ficção: não tente fazer isso em casa (nem em lugar nenhum).{cred}\n\n{HASHTAGS}")   # NFI:descricao
+    return (topo + (f"{fixo}\n\n" if fixo else "") + f"{c['descricao']}\n\n" + (f"Fonte: {c['fonte']}\n\n" if c.get('fonte') else "") + f"Se inscreva no Aconteceu Mesmo: todo dia uma história absurda que aconteceu DE VERDADE.\n"
+            f"Comenta qual história absurda você quer ver!{cred}\n\n{HASHTAGS}")   # V25D:descricao
 
 
 def _enviar_youtube(video: Path, c: dict, publicar_em: str | None = None) -> str:
@@ -142,7 +141,7 @@ def registrar(c: dict, video_id: str, estilo: str, agora_iso: str, ig_id=None, a
 
 
 def _legenda_ig(c: dict) -> str:
-    return (f"{c['titulo']}\n\nSegue @naofacaisso: o manual do que NUNCA fazer!\n\n#humor #comedia #memes #zoeira")   # NFI:ig
+    return (f"{c['titulo']}\n\nSegue o Aconteceu Mesmo: histórias absurdas que aconteceram de verdade!\n\n#curiosidades #historia #fatos")   # V25D:ig
 
 
 def _so_instagram(fila: list, a) -> int:

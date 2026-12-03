@@ -1,1 +1,241 @@
-{"id":"26-nao-faca-elevador-preso","ordem":26,"formato":"nao-faca","motor":"3d","estilo":"aquarela","titulo":"O que NÃO fazer quando o elevador trava","titulo_youtube":"Ele ligou pra mãe no alarme do elevador","titulo_curto":"ELEVADOR TRAVOU","thumb_texto":"LIGOU PRA MÃE","descricao":"Elevador travado entre dois andares. O Jorginho apertou todos os botões, ameaçou fazer xixi e ligou pra mãe no alarme.","comentario_fixado":"Já ficou preso num elevador? Conta como foi. Comenta.","tags":["elevador","preso","chefa","seguranca","susto","humor","comedia","nao faca isso","jorginho","zoeira"],"elenco":{"prot":"jorginho","f":["chefa","seguranca"],"amb":{"elevador":["chefa","seguranca"]}},"cenas":[{"amb":"elevador","beats":[{"quem":"f0","texto":"Jorginho, seu cuzão, abre essa porta!","cam":"f0c","sfx":"scratch","acoes":[{"quem":"f0","faz":"grita"}]},{"quem":"narrador","texto":"Dez minutos antes, o problema ainda era pequeno.","cam":"ampla","acoes":[{"quem":"prot","faz":"comemora","dur":2.5}]}],"emocao":"surpreso","clima":"animada","fala":"Jorginho, seu cuzão, abre essa porta! Dez minutos antes, o problema ainda era pequeno.","presentes":["f0","f1"]},{"amb":"elevador","beats":[{"quem":"narrador","texto":"Regra um, seu energúmeno: não aperta todos os botões.","cam":"ampla","regra":"REGRA Nº 1"},{"quem":"prot","texto":"Quero ver o prédio inteiro!","cam":"eu-frente","sfx":"plim","acoes":[{"quem":"prot","faz":"aponta","para":"camera"}]}],"emocao":"feliz","clima":"animada","fala":"Regra um, seu energúmeno: não aperta todos os botões. Quero ver o prédio inteiro!"},{"amb":"elevador","beats":[{"quem":"f1","texto":"Travou entre dois andares, seu energúmeno!","cam":"f1c","sfx":"impacto","acoes":[{"quem":"f1","faz":"susto"}],"carimbo":true}],"emocao":"surpreso","clima":"animada","fala":"Travou entre dois andares, seu energúmeno!"},{"amb":"elevador","beats":[{"quem":"narrador","texto":"Regra dois, seu traste: não avisa que está apertado.","cam":"ampla","regra":"REGRA Nº 2"},{"quem":"prot","texto":"Vou fazer no cantinho, ninguém vê!","cam":"eu-frente","sfx":"peido","acoes":[{"quem":"prot","faz":"agacha"}],"censura":true}],"emocao":"feliz","clima":"animada","fala":"Regra dois, seu traste: não avisa que está apertado. Vou fazer no cantinho, ninguém vê!"},{"amb":"elevador","beats":[{"quem":"f0","texto":"Nem pensa, seu porco nojento!","cam":"f0c","sfx":"scratch","acoes":[{"quem":"f0","faz":"grita"}],"carimbo":true}],"emocao":"surpreso","clima":"animada","fala":"Nem pensa, seu porco nojento!"},{"amb":"elevador","beats":[{"quem":"narrador","texto":"E a três, seu arrombado: não liga pra mãe no viva-voz do alarme.","cam":"ampla","regra":"REGRA Nº 3"},{"quem":"prot","texto":"Mãe, tô preso com a chefa, manda marmita!","cam":"eu-frente","sfx":"plim","acoes":[{"quem":"prot","faz":"grita"}]}],"emocao":"feliz","clima":"animada","fala":"E a três, seu arrombado: não liga pra mãe no viva-voz do alarme. Mãe, tô preso com a chefa, manda marmita!"},{"amb":"elevador","beats":[{"quem":"f1","texto":"Desliga isso, seu filho da puta!","cam":"f1","sfx":"scratch","acoes":[{"quem":"f1","faz":"aponta","para":"prot"}],"carimbo":true},{"quem":"narrador","texto":"A mãe chegou antes do bombeiro. Trouxe marmita pra todo mundo.","cam":"ampla","sfx":"risada"}],"emocao":"surpreso","clima":"animada","fala":"Desliga isso, seu filho da puta! A mãe chegou antes do bombeiro. Trouxe marmita pra todo mundo."},{"amb":"elevador","beats":[{"quem":"narrador","texto":"Comenta o maior perrengue num elevador. E segue, que o Jorginho já ligou de novo.","cam":"ampla"}],"emocao":"feliz","clima":"animada","fala":"Comenta o maior perrengue num elevador. E segue, que o Jorginho já ligou de novo."}]}
+{
+ "id": "26-nao-faca-elevador-preso",
+ "ordem": 26,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer quando o elevador trava",
+ "titulo_youtube": "Ele ligou pra mãe no alarme do elevador",
+ "titulo_curto": "ELEVADOR TRAVOU",
+ "thumb_texto": "LIGOU PRA MÃE",
+ "descricao": "Elevador travado entre dois andares. O Jorginho apertou todos os botões, ameaçou fazer xixi e ligou pra mãe no alarme.",
+ "comentario_fixado": "Já ficou preso num elevador? Conta como foi. Comenta.",
+ "tags": [
+  "elevador",
+  "preso",
+  "chefa",
+  "seguranca",
+  "susto",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "chefa",
+   "seguranca"
+  ],
+  "amb": {
+   "elevador": [
+    "chefa",
+    "seguranca"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Jorginho, seu cuzão, abre essa porta!",
+     "cam": "f0c",
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Dez minutos antes, o problema ainda era pequeno.",
+     "cam": "ampla",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora",
+       "dur": 2.5
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Jorginho, seu cuzão, abre essa porta! Dez minutos antes, o problema ainda era pequeno.",
+   "presentes": [
+    "f0",
+    "f1"
+   ]
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra um, seu energúmeno: não aperta todos os botões.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Quero ver o prédio inteiro!",
+     "cam": "eu-frente",
+     "sfx": "plim",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "camera"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra um, seu energúmeno: não aperta todos os botões. Quero ver o prédio inteiro!"
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Travou entre dois andares, seu energúmeno!",
+     "cam": "f1c",
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "susto"
+      }
+     ],
+     "carimbo": true
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Travou entre dois andares, seu energúmeno!"
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra dois, seu traste: não avisa que está apertado.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "prot",
+     "texto": "Vou fazer no cantinho, ninguém vê!",
+     "cam": "eu-frente",
+     "sfx": "peido",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha"
+      }
+     ],
+     "censura": true
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra dois, seu traste: não avisa que está apertado. Vou fazer no cantinho, ninguém vê!"
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Nem pensa, seu porco nojento!",
+     "cam": "f0c",
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ],
+     "carimbo": true
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Nem pensa, seu porco nojento!"
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a três, seu arrombado: não liga pra mãe no viva-voz do alarme.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "prot",
+     "texto": "Mãe, tô preso com a chefa, manda marmita!",
+     "cam": "eu-frente",
+     "sfx": "plim",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a três, seu arrombado: não liga pra mãe no viva-voz do alarme. Mãe, tô preso com a chefa, manda marmita!"
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Desliga isso, seu filho da puta!",
+     "cam": "f1",
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "aponta",
+       "para": "prot"
+      }
+     ],
+     "carimbo": true
+    },
+    {
+     "quem": "narrador",
+     "texto": "A mãe chegou antes do bombeiro. Trouxe marmita pra todo mundo.",
+     "cam": "ampla",
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Desliga isso, seu filho da puta! A mãe chegou antes do bombeiro. Trouxe marmita pra todo mundo."
+  },
+  {
+   "amb": "elevador",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta o maior perrengue num elevador. E segue, que o Jorginho já ligou de novo.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta o maior perrengue num elevador. E segue, que o Jorginho já ligou de novo."
+  }
+ ],
+ "desativado": true,
+ "desativado_motivo": "o canal virou Aconteceu Mesmo em 03/12/2026; roteiro guardado, nao apagado"
+}

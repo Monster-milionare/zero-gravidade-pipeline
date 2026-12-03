@@ -1,1 +1,247 @@
-{"id":"25-nao-faca-festa-de-fim-de-ano-da-firma","ordem":25,"formato":"nao-faca","motor":"3d","estilo":"aquarela","titulo":"O que NÃO fazer na festa de fim de ano da firma","titulo_youtube":"Ele derrubou a árvore de Natal no peru","titulo_curto":"CONFRATERNIZAÇÃO","thumb_texto":"ÁRVORE NO PERU","descricao":"Festa de fim de ano da firma. O Jorginho subiu no bufê, fez discurso e derrubou a árvore de Natal em cima do peru.","comentario_fixado":"Qual foi o maior mico da confraternização da tua firma? Comenta.","tags":["confraternizacao","fim de ano","escritorio","chefe","natal","humor","comedia","nao faca isso","jorginho","zoeira"],"elenco":{"prot":"jorginho","f":["chefe"],"amb":{"escritorio":["chefe"]}},"cenas":[{"amb":"escritorio","beats":[{"quem":"narrador","texto":"Três regras na festa da firma. Esse vagabundo quebrou as três antes do brinde.","cam":"ampla","sfx":"buzina","acoes":[{"quem":"prot","faz":"comemora","dur":2.5}]},{"quem":"narrador","texto":"Começa o relógio.","cam":"ampla"}],"emocao":"feliz","clima":"animada","fala":"Três regras na festa da firma. Esse vagabundo quebrou as três antes do brinde. Começa o relógio.","presentes":["f0"]},{"amb":"escritorio","beats":[{"quem":"narrador","texto":"Regra um, seu vagabundo: não sobe no bufê.","cam":"ampla","regra":"REGRA Nº 1"},{"quem":"prot","texto":"Mais bonito daqui de cima!","cam":"mesa","sfx":"boing","acoes":[{"quem":"prot","faz":"sobe","para":"mesa"}]}],"emocao":"feliz","clima":"animada","fala":"Regra um, seu vagabundo: não sobe no bufê. Mais bonito daqui de cima!"},{"amb":"escritorio","beats":[{"quem":"f0","texto":"Desce, desgraçado, é o meu peru!","cam":"f0c","sfx":"scratch","acoes":[{"quem":"f0","faz":"grita"}],"carimbo":true}],"emocao":"surpreso","clima":"animada","fala":"Desce, desgraçado, é o meu peru!"},{"amb":"escritorio","beats":[{"quem":"narrador","texto":"Regra dois, sua anta: nada de discurso de ano que vem.","cam":"ampla","regra":"REGRA Nº 2"},{"quem":"prot","texto":"Ano que vem sou o chefe e tu o garçom!","cam":"eu-frente","sfx":"whoosh","acoes":[{"quem":"prot","faz":"aponta","para":"f0"}]}],"emocao":"feliz","clima":"animada","fala":"Regra dois, sua anta: nada de discurso de ano que vem. Ano que vem sou o chefe e tu o garçom!"},{"amb":"escritorio","beats":[{"quem":"f0","texto":"Quem deu microfone pra esse cretino?","cam":"f0","sfx":"impacto","acoes":[{"quem":"f0","faz":"susto"}],"carimbo":true}],"emocao":"surpreso","clima":"animada","fala":"Quem deu microfone pra esse cretino?"},{"amb":"escritorio","beats":[{"quem":"narrador","texto":"E a três, bosta ambulante: não dança agarrado na árvore de Natal.","cam":"ampla","regra":"REGRA Nº 3"},{"quem":"","texto":"","cam":"ampla","sfx":"boing","acoes":[{"quem":"prot","faz":"danca"},{"quem":"prot","faz":"cai"}],"dur":1.2},{"quem":"prot","texto":"Ela me ama, chefe!","cam":"eu-frente","acoes":[{"quem":"prot","faz":"rebola"}]}],"emocao":"feliz","clima":"animada","fala":"E a três, bosta ambulante: não dança agarrado na árvore de Natal. Ela me ama, chefe!"},{"amb":"escritorio","beats":[{"quem":"f0","texto":"Meu Natal, coisa ruim! Demitido de novo!","cam":"f0c","sfx":"scratch","acoes":[{"quem":"f0","faz":"grita"}],"carimbo":true},{"quem":"narrador","texto":"A árvore tombou no peru e o chefe brindou sozinho.","cam":"ampla","sfx":"risada"}],"emocao":"surpreso","clima":"animada","fala":"Meu Natal, coisa ruim! Demitido de novo! A árvore tombou no peru e o chefe brindou sozinho."},{"amb":"escritorio","beats":[{"quem":"narrador","texto":"Comenta o maior mico da tua festa de firma. E segue, que o Jorginho foi convidado de novo.","cam":"ampla"}],"emocao":"feliz","clima":"animada","fala":"Comenta o maior mico da tua festa de firma. E segue, que o Jorginho foi convidado de novo."}]}
+{
+ "id": "25-nao-faca-festa-de-fim-de-ano-da-firma",
+ "ordem": 25,
+ "formato": "nao-faca",
+ "motor": "3d",
+ "estilo": "aquarela",
+ "titulo": "O que NÃO fazer na festa de fim de ano da firma",
+ "titulo_youtube": "Ele derrubou a árvore de Natal no peru",
+ "titulo_curto": "CONFRATERNIZAÇÃO",
+ "thumb_texto": "ÁRVORE NO PERU",
+ "descricao": "Festa de fim de ano da firma. O Jorginho subiu no bufê, fez discurso e derrubou a árvore de Natal em cima do peru.",
+ "comentario_fixado": "Qual foi o maior mico da confraternização da tua firma? Comenta.",
+ "tags": [
+  "confraternizacao",
+  "fim de ano",
+  "escritorio",
+  "chefe",
+  "natal",
+  "humor",
+  "comedia",
+  "nao faca isso",
+  "jorginho",
+  "zoeira"
+ ],
+ "elenco": {
+  "prot": "jorginho",
+  "f": [
+   "chefe"
+  ],
+  "amb": {
+   "escritorio": [
+    "chefe"
+   ]
+  }
+ },
+ "cenas": [
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Três regras na festa da firma. Esse vagabundo quebrou as três antes do brinde.",
+     "cam": "ampla",
+     "sfx": "buzina",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora",
+       "dur": 2.5
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "Começa o relógio.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Três regras na festa da firma. Esse vagabundo quebrou as três antes do brinde. Começa o relógio.",
+   "presentes": [
+    "f0"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra um, seu vagabundo: não sobe no bufê.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 1"
+    },
+    {
+     "quem": "prot",
+     "texto": "Mais bonito daqui de cima!",
+     "cam": "mesa",
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "sobe",
+       "para": "mesa"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra um, seu vagabundo: não sobe no bufê. Mais bonito daqui de cima!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Desce, desgraçado, é o meu peru!",
+     "cam": "f0c",
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ],
+     "carimbo": true
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Desce, desgraçado, é o meu peru!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Regra dois, sua anta: nada de discurso de ano que vem.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 2"
+    },
+    {
+     "quem": "prot",
+     "texto": "Ano que vem sou o chefe e tu o garçom!",
+     "cam": "eu-frente",
+     "sfx": "whoosh",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "f0"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Regra dois, sua anta: nada de discurso de ano que vem. Ano que vem sou o chefe e tu o garçom!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Quem deu microfone pra esse cretino?",
+     "cam": "f0",
+     "sfx": "impacto",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ],
+     "carimbo": true
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Quem deu microfone pra esse cretino?"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a três, bosta ambulante: não dança agarrado na árvore de Natal.",
+     "cam": "ampla",
+     "regra": "REGRA Nº 3"
+    },
+    {
+     "quem": "",
+     "texto": "",
+     "cam": "ampla",
+     "sfx": "boing",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca"
+      },
+      {
+       "quem": "prot",
+       "faz": "cai"
+      }
+     ],
+     "dur": 1.2
+    },
+    {
+     "quem": "prot",
+     "texto": "Ela me ama, chefe!",
+     "cam": "eu-frente",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "rebola"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a três, bosta ambulante: não dança agarrado na árvore de Natal. Ela me ama, chefe!"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Meu Natal, coisa ruim! Demitido de novo!",
+     "cam": "f0c",
+     "sfx": "scratch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ],
+     "carimbo": true
+    },
+    {
+     "quem": "narrador",
+     "texto": "A árvore tombou no peru e o chefe brindou sozinho.",
+     "cam": "ampla",
+     "sfx": "risada"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Meu Natal, coisa ruim! Demitido de novo! A árvore tombou no peru e o chefe brindou sozinho."
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Comenta o maior mico da tua festa de firma. E segue, que o Jorginho foi convidado de novo.",
+     "cam": "ampla"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Comenta o maior mico da tua festa de firma. E segue, que o Jorginho foi convidado de novo."
+  }
+ ],
+ "desativado": true,
+ "desativado_motivo": "o canal virou Aconteceu Mesmo em 03/12/2026; roteiro guardado, nao apagado"
+}

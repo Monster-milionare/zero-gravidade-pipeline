@@ -243,5 +243,7 @@
    "clima": "animada",
    "fala": "Comenta quanto tempo você aguentaria preso com ele. E segue, que esse babaca ainda vai pegar o elevador de volta."
   }
- ]
+ ],
+ "desativado": true,
+ "desativado_motivo": "o canal virou Aconteceu Mesmo em 03/12/2026; roteiro guardado, nao apagado"
 }

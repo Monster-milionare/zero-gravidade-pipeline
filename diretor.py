@@ -288,7 +288,7 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
 
     shots, eventos, acoes, sfx = [], [], [], []
     tem_prot = bool((conteudo.get("elenco") or {}).get("prot"))
-    humor = conteudo.get("formato") in ("nao-faca", "serie")     # canal de humor: cenarios com cameras proprias (f0c, eu-frente...)
+    humor = conteudo.get("formato") in ("nao-faca", "serie", "aconteceu")   # V25D:humor     # canal de humor: cenarios com cameras proprias (f0c, eu-frente...)
     n_ampla = 0
     for k, x in enumerate(bt):
         b, c, a, t1 = x["b"], x["c"], x["a"], x["t1"]
@@ -362,7 +362,7 @@ def planejar(conteudo: dict, sintetizar, elenco_vozes, work: Path):
         for ac in _lista(b.get("acoes")):
             ta = a + float(ac.get("atraso", 0))
             acoes.append({"quem": ac.get("quem", "todos"), "faz": ac.get("faz", "olha"), "para": ac.get("para", alvo),
-                          "t0": ta, "t1": ta + float(ac.get("dur", max(0.6, t1 - ta)))})
+                          "t0": ta, "t1": ta + float(ac.get("dur", max(0.6, t1 - ta))), "lado": ac.get("lado")})   # V25D:lado
             if ac.get("faz") == "susto":
                 sfx.append((ta, "susto"))
         for ev in _lista(b.get("evento")):

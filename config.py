@@ -47,7 +47,9 @@ SMTP_PASSWORD = os.getenv("SMTP_PASSWORD")
 NOTIFY_TO_EMAIL = os.getenv("NOTIFY_TO_EMAIL")
 
 # NFI: canal de humor "Não Faça Isso" (antigo Zero Gravidade BR). Liga o modo humor no motor do Plano B.
-CANAL_NOME = "Não Faça Isso"
+CANAL_NOME = "Aconteceu Mesmo"   # V25D:canal
+ESTILO_25D = True
+CANAL_VIRAL = True
 CANAL_HUMOR = True
 SEM_LONGO = True
 SHORTS_POR_DIA = int(os.getenv("SHORTS_POR_DIA", "4"))   # o teste de 2/dia e so do Plano B

@@ -242,5 +242,7 @@
    "clima": "animada",
    "fala": "Comenta o pior presente que você já deu pra alguém. E segue, que esse cretino tá procurando emprego."
   }
- ]
+ ],
+ "desativado": true,
+ "desativado_motivo": "o canal virou Aconteceu Mesmo em 03/12/2026; roteiro guardado, nao apagado"
 }

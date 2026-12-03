@@ -225,5 +225,7 @@
    "clima": "animada",
    "fala": "Comenta o maior mico que você já pagou numa entrevista. E segue, que o Jorginho ainda tá procurando emprego."
   }
- ]
+ ],
+ "desativado": true,
+ "desativado_motivo": "o canal virou Aconteceu Mesmo em 03/12/2026; roteiro guardado, nao apagado"
 }

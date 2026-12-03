@@ -30,7 +30,7 @@ import tts
 
 W, H, FPS = config.W, config.H, config.FPS
 FONTE = str(config.ASSETS_DIR / "fontes" / "Anton-Regular.ttf")
-HANDLE = "@naofacaisso"   # NFI:handle
+HANDLE = "@aconteceumesmoreal"   # V25D:handle
 
 
 @lru_cache(maxsize=64)

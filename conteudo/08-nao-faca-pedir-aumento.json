@@ -239,5 +239,7 @@
    "clima": "animada",
    "fala": "Comenta como foi quando você pediu aumento. E segue, porque o Jorginho não aprende nunca."
   }
- ]
+ ],
+ "desativado": true,
+ "desativado_motivo": "o canal virou Aconteceu Mesmo em 03/12/2026; roteiro guardado, nao apagado"
 }
