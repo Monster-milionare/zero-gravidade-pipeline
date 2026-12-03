@@ -136,6 +136,7 @@
     else if (nome === 'carta' || nome === 'papel') { g.rotate(-0.2); g.beginPath(); g.rect(-30, -50, 60, 44); contorno(g, '#f6f1e2', 4); g.strokeStyle = '#999'; g.lineWidth = 3; for (let i = 0; i < 3; i++) { g.beginPath(); g.moveTo(-20, -38 + i * 11); g.lineTo(20, -38 + i * 11); g.stroke(); } }
     else if (nome === 'binoculo') { for (const s of [-1, 1]) { g.beginPath(); g.rect(s * 14 - 10, -40, 20, 34); contorno(g, '#333', 4); } }
     else if (nome === 'pao') { g.beginPath(); g.ellipse(0, -16, 34, 16, -0.3, 0, Math.PI * 2); contorno(g, '#d9a050', 4); }
+    else if (nome === 'balde') { g.beginPath(); g.moveTo(-26, 0); g.lineTo(26, 0); g.lineTo(20, 52); g.lineTo(-20, 52); g.closePath(); contorno(g, '#8a6a3a', 4); g.strokeStyle = '#5a4a2a'; g.lineWidth = 4; for (const yy of [14, 36]) { g.beginPath(); g.moveTo(-24, yy); g.lineTo(24, yy); g.stroke(); } g.strokeStyle = '#111'; g.beginPath(); g.arc(0, 0, 24, Math.PI, Math.PI * 2); g.stroke(); }
     else if (nome === 'saco') { g.beginPath(); g.ellipse(0, 30, 34, 40, 0, 0, Math.PI * 2); contorno(g, '#b8a070', 4); g.fillStyle = '#111'; g.font = 'bold 34px sans-serif'; g.textAlign = 'center'; g.fillText('$', 0, 44); }
     g.restore();
   }
@@ -183,6 +184,7 @@
   function onda(g, x, y, st) { g.strokeStyle = '#111'; g.lineWidth = 5; const k = (st.t * 6) % 1; for (let i = 0; i < 3; i++) { const r = 14 + i * 14 + k * 14; g.globalAlpha = 1 - (i + k) / 3; g.beginPath(); g.arc(x, y, r, -0.7, 0.7); g.stroke(); } g.globalAlpha = 1; }
 
   const QUAD = {
+    coelho: {cor: '#e8e0d2', larg: 40, alt: 26, perna: 16, cab: 24, orelha: 'longa', rabo: 'toco', focinho: 8},
     cachorro: {cor: '#c98a4a', larg: 78, alt: 34, perna: 44, cab: 34, orelha: 'caida', rabo: 'abana', focinho: 24},
     gato: {cor: '#e08a3a', larg: 70, alt: 28, perna: 40, cab: 30, orelha: 'ponta', rabo: 'longo', focinho: 8, listras: true},
     rato: {cor: '#9a9aa8', larg: 40, alt: 20, perna: 14, cab: 20, orelha: 'redonda', rabo: 'fino', focinho: 14},
@@ -217,7 +219,8 @@
     // orelhas
     for (const s of [-1, 1]) { const ox = hx - 8 + s * P.cab * 0.45, oy = hy - P.cab * 0.75;
       g.beginPath();
-      if (P.orelha === 'ponta') { g.moveTo(ox - 10, oy + 6); g.lineTo(ox, oy - P.cab * 0.65); g.lineTo(ox + 10, oy + 6); g.closePath(); }
+      if (P.orelha === 'longa') { g.ellipse(ox + s * 2, oy - P.cab * 0.9, 8, P.cab * 0.95, s * 0.15 + Math.sin(st.t * 7 + s) * 0.08, 0, Math.PI * 2); }
+      else if (P.orelha === 'ponta') { g.moveTo(ox - 10, oy + 6); g.lineTo(ox, oy - P.cab * 0.65); g.lineTo(ox + 10, oy + 6); g.closePath(); }
       else if (P.orelha === 'redonda') g.arc(ox, oy, P.cab * 0.34, 0, Math.PI * 2);
       else { g.ellipse(hx - 16, hy - 4, 12, P.cab * 0.7, 0.35 + Math.sin(st.t * 9) * (st.correndo ? 0.4 : 0.05), 0, Math.PI * 2); }
       contorno(g, escurecer(parseInt(cor.slice(1), 16), 0.15), 5); if (P.orelha === 'caida') break; }
@@ -301,6 +304,14 @@
     executivo: {roupa: 0x2a2f3a, gravata: 0xc8281e, cabelo: 0x2a1a10, cinto: 0x111111},
     policial: {roupa: 0x1c2a4a, chapeu: 'quepe', corChapeu: 0x1c2a4a, botoes: 0xd9b24a, cinto: 0x111111},
     fazendeiro: {roupa: 0x3a5a8a, chapeu: 'palha', corChapeu: 0xd9b860, cinto: 0x5b3a20, barba: 0x6a4a2a},
+    'soldado-modena': {roupa: 0x2f5a8a, chapeu: 'elmo-cavaleiro', corChapeu: 0x8a8f98, cinto: 0x5b3a20, objeto: 'balde', escudo: 0xe8c14a},
+    'soldado-bolonha': {roupa: 0xb8281e, chapeu: 'elmo-cavaleiro', corChapeu: 0x8a8f98, cinto: 0x5b3a20, lanca: true, brava: true},
+    vigarista: {roupa: 0x2a2f3a, chapeu: 'cartola', corChapeu: 0x15151c, gravata: 0xb8281e, bigode: 0x2a1a10, objeto: 'papel'},
+    parlamentar: {roupa: 0x2a2a36, chapeu: 'cartola', corChapeu: 0x15151c, gravata: 0x6a1f2e, bigode: 0x8a8a8a, gola: true},
+    'imperador-norton': {roupa: 0x1c2a5c, chapeu: 'bicorne', corChapeu: 0x15151c, botoes: 0xe8c14a, cinto: 0xe8c14a, barba: 0x9a9a9a, espada: true, gola: true},
+    'soldado-japones': {roupa: 0x6a6a3a, chapeu: 'quepe', corChapeu: 0x5a5a32, cinto: 0x3a2a1a, lanca: true},
+    professor: {roupa: 0x3a3a46, chapeu: 'largo', corChapeu: 0x2a2a2a, barba: 0xe8e8e8, gola: true},
+    coelho: {bicho: 'coelho'}, coelhos: {bicho: 'coelho', bando: 4},
     ganso: {bicho: 'ganso'}, gansos: {bicho: 'ganso', bando: 3}, pato: {bicho: 'pato'}, galinha: {bicho: 'galinha'}, galinhas: {bicho: 'galinha', bando: 3},
     pombo: {bicho: 'pombo'}, pombos: {bicho: 'pombo', bando: 3}, emu: {bicho: 'emu'}, emus: {bicho: 'emu', bando: 3}, corvo: {bicho: 'corvo'},
     cachorro: {bicho: 'cachorro'}, gato: {bicho: 'gato'}, rato: {bicho: 'rato'}, ratos: {bicho: 'rato', bando: 4}, porco: {bicho: 'porco'},
@@ -335,7 +346,7 @@
     for (const ac of acoes) {
       if (t >= ac.t1) continue;
       const u = t - ac.t0;
-      if (ac.faz === 'pula') { p.y += Math.abs(Math.sin(u * Math.PI / 0.55)) * 0.9; p.bE = -2.4; p.bD = 2.4; }
+      if (ac.faz === 'pula') { p.y += Math.abs(Math.sin(u * Math.PI / 0.55)) * (d.o.bicho ? 0.4 : 0.9); p.bE = -2.4; p.bD = 2.4; }
       if (ac.faz === 'voa') { p.y += Math.min(1, u / 0.5) * 1.6 + Math.sin(t * 7) * 0.2; }
       if (ac.faz === 'gira') c.rotation.y += u * 14;
       if (ac.faz === 'entra' || ac.faz === 'foge' || ac.faz === 'corre-volta' || ac.faz === 'persegue') { p.y += Math.abs(Math.sin(u * 16)) * 0.12; p.bE = 0.25 + Math.sin(u * 16) * 0.9; p.bD = -0.25 + Math.sin(u * 16) * 0.9; }
@@ -361,6 +372,10 @@
     for (const c of TODOS) {
       const d = c.userData; if (!visivel(c)) { d._px = undefined; continue; }
       if (d._some) { c.visible = false; continue; }
+      const todosMeus = TLx.acoes.filter(x => x.quem === d.id || (d.prot && x.quem === 'prot'));
+      // quem ainda vai "entrar" em cena nao aparece antes da hora (a historia se constroi)
+      let mov1 = null; for (const x of todosMeus) if ((x.faz === 'entra' || x.faz === 'foge') && (!mov1 || x.t0 < mov1.t0)) mov1 = x;
+      if (mov1 && mov1.faz === 'entra' && t < mov1.t0) { c.visible = false; d._px = undefined; continue; }
       const meus = TLx.acoes.filter(x => (x.quem === d.id || (d.prot && x.quem === 'prot') || x.quem === 'todos') && x.t0 <= t);
       const ativas = meus.filter(x => t < x.t1);
       let expr = '';
