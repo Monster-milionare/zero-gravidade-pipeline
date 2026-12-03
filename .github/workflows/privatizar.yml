@@ -1,0 +1,34 @@
+name: Deixar privados os videos antigos (Nao Faca Isso)
+
+on:
+  workflow_dispatch:
+    inputs:
+      antes_de:
+        description: "privatiza tudo enviado antes deste horario UTC"
+        default: "2026-12-03T15:00:00Z"
+
+permissions:
+  contents: write
+
+jobs:
+  privatizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install google-api-python-client google-auth-oauthlib google-auth-httplib2
+      - name: Privatizar
+        env:
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+        run: |
+          printf '%s' "$YOUTUBE_TOKEN_JSON" > token.json
+          python privatizar.py "${{ github.event.inputs.antes_de }}"
+          rm -f token.json
+          git config user.name "aconteceumesmo-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f state/privatizados.json
+          git diff --cached --quiet || git commit -m "chore: videos antigos privados (nada apagado)"
+          for i in 1 2 3; do git push && break; git pull --rebase --autostash origin main; sleep 3; done
