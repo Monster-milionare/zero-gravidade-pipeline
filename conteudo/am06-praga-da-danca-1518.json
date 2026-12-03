@@ -1,0 +1,247 @@
+{
+ "id": "am06-praga-da-danca-1518",
+ "ordem": 106,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Uma cidade inteira DANÇOU sem conseguir parar",
+ "titulo_youtube": "Uma cidade inteira começou a DANÇAR e não conseguia parar (a praga da dança de 1518)",
+ "titulo_curto": "A PRAGA DA DANÇA",
+ "thumb_texto": "NINGUÉM PARAVA",
+ "descricao": "Em julho de 1518, em Estrasburgo (hoje na França), uma mulher chamada Frau Troffea começou a dançar na rua e não parou por dias. Em poucas semanas, dezenas de pessoas tinham entrado na dança. As autoridades acharam que era 'sangue quente' e contrataram músicos para eles dançarem mais. Até hoje a causa é discutida.",
+ "fonte": "John Waller, A Time to Dance, a Time to Die (2008); registros da cidade de Estrasburgo",
+ "comentario_fixado": "Qual música te faria dançar por uma semana?",
+ "tags": [
+  "1518",
+  "praga da danca",
+  "estrasburgo",
+  "historia bizarra",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "camponesa",
+  "f": [
+   "campones",
+   "cidada",
+   "cidadao"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Em 1518, uma cidade começou a dançar. E não conseguia parar.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca",
+       "dur": 4
+      }
+     ],
+     "sfx": [
+      "tambor"
+     ],
+     "regra": "ESTRASBURGO, 1518"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Em 1518, uma cidade começou a dançar. E não conseguia parar.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Começou com uma mulher, Frau Troffea. Ela dançou na rua por dias.",
+     "cam": "prot",
+     "mov": "segue",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Começou com uma mulher, Frau Troffea. Ela dançou na rua por dias.",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Ela tá dançando desde segunda-feira!",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Ela tá dançando desde segunda-feira!",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Em poucas semanas, dezenas de pessoas tinham entrado na dança.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca"
+      },
+      {
+       "quem": "f0",
+       "faz": "danca",
+       "atraso": 0.4
+      },
+      {
+       "quem": "f1",
+       "faz": "danca",
+       "atraso": 0.8
+      }
+     ],
+     "sfx": [
+      "tambor"
+     ],
+     "zoom": 1.4
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Em poucas semanas, dezenas de pessoas tinham entrado na dança.",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E a solução das autoridades foi genial: contratar músicos. Pra eles dançarem mais.",
+     "cam": "f2",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "aponta",
+       "para": "prot"
+      }
+     ]
+    },
+    {
+     "quem": "f2",
+     "texto": "É sangue quente! Tem que dançar até passar!",
+     "cam": "f2",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E a solução das autoridades foi genial: contratar músicos. Pra eles dançarem mais. É sangue quente! Tem que dançar até passar!",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Não passou. Piorou.",
+     "cam": "ampla",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "todos",
+       "faz": "danca"
+      }
+     ],
+     "sfx": [
+      "scratch"
+     ],
+     "carimbo": "ACONTECEU!",
+     "zoom": 1.3
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Não passou. Piorou.",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Até hoje ninguém sabe direito o que causou a praga da dança.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "cai"
+      }
+     ]
+    }
+   ],
+   "emocao": "misterioso",
+   "clima": "animada",
+   "fala": "Até hoje ninguém sabe direito o que causou a praga da dança.",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Qual música te faria dançar por uma semana? Comenta.",
+     "cam": "f0",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Qual música te faria dançar por uma semana? Comenta.",
+   "hora": "dia"
+  }
+ ]
+}

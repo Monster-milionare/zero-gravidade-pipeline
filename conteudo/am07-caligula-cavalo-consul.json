@@ -1,0 +1,229 @@
+{
+ "id": "am07-caligula-cavalo-consul",
+ "ordem": 107,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Um imperador quis fazer do CAVALO um político",
+ "titulo_youtube": "O imperador Calígula quis fazer do próprio CAVALO um cônsul de Roma",
+ "titulo_curto": "O CAVALO CÔNSUL",
+ "thumb_texto": "CAVALO NO PODER",
+ "descricao": "Segundo o historiador Suetônio, o cavalo Incitatus, do imperador Calígula, tinha baia de mármore, cocho de marfim, mantas roxas, colar de pedras preciosas e até casa com empregados. Suetônio e Dião Cássio contam que Calígula pretendia (ou prometeu) torná-lo cônsul. Historiadores discutem se era loucura ou deboche contra o Senado.",
+ "fonte": "Suetônio, A Vida dos Doze Césares (Calígula, 55); Dião Cássio, História Romana (59.14)",
+ "comentario_fixado": "Que cargo você daria pro seu bicho de estimação?",
+ "tags": [
+  "roma",
+  "caligula",
+  "incitatus",
+  "imperador",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "imperador",
+  "f": [
+   "cavalo",
+   "soldado-romano",
+   "general-romano"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Um imperador romano quis transformar o próprio cavalo em político.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "pula"
+      }
+     ],
+     "sfx": [
+      "boing"
+     ],
+     "regra": "ROMA, ANO 40"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Um imperador romano quis transformar o próprio cavalo em político.",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O cavalo se chamava Incitatus. E vivia melhor que o povo.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "corre-volta"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "O cavalo se chamava Incitatus. E vivia melhor que o povo."
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Baia de mármore, cocho de marfim, manta roxa e colar de pedras preciosas.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "gira",
+       "dur": 1.2
+      },
+      {
+       "quem": "f1",
+       "faz": "agacha",
+       "atraso": 0.6
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "zoom": 1.4
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Baia de mármore, cocho de marfim, manta roxa e colar de pedras preciosas."
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Tinha até casa própria. Com empregados.",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Tinha até casa própria. Com empregados."
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Convidem o Incitatus pro jantar!",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ]
+    },
+    {
+     "quem": "f2",
+     "texto": "Senhor... é um cavalo.",
+     "cam": "f2",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Convidem o Incitatus pro jantar! Senhor... é um cavalo."
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Segundo os historiadores Suetônio e Dião Cássio, Calígula quis fazer dele cônsul.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "pula"
+      }
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Segundo os historiadores Suetônio e Dião Cássio, Calígula quis fazer dele cônsul."
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Se era loucura ou deboche com o Senado, ninguém sabe.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "misterioso",
+   "clima": "animada",
+   "fala": "Se era loucura ou deboche com o Senado, ninguém sabe."
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Que cargo você daria pro seu bicho de estimação? Comenta.",
+     "cam": "f0",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "corre-volta"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Que cargo você daria pro seu bicho de estimação? Comenta."
+  }
+ ]
+}

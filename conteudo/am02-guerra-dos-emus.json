@@ -1,0 +1,308 @@
+{
+ "id": "am02-guerra-dos-emus",
+ "ordem": 102,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "A Austrália declarou GUERRA contra pássaros e PERDEU",
+ "titulo_youtube": "A Austrália declarou GUERRA contra EMUS e perdeu (isso aconteceu mesmo)",
+ "titulo_curto": "GUERRA DOS EMUS",
+ "thumb_texto": "PERDEU PRA PÁSSARO",
+ "descricao": "Em 1932, uns 20 mil emus invadiram as plantações de trigo do oeste da Austrália. O governo mandou o major Meredith, dois soldados e duas metralhadoras. Os emus se espalhavam a cada tiro, a operação gastou milhares de balas e o exército desistiu.",
+ "fonte": "Australian War Memorial; jornais australianos de novembro e dezembro de 1932",
+ "comentario_fixado": "Qual bicho você acha que ganharia de um exército?",
+ "tags": [
+  "australia",
+  "emus",
+  "guerra dos emus",
+  "1932",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "oficial-ww2",
+  "f": [
+   "emus",
+   "soldado-australiano",
+   "emus"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "A Austrália declarou guerra contra pássaros. E perdeu.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "corre-volta"
+      }
+     ],
+     "sfx": [
+      "grasnado"
+     ],
+     "regra": "AUSTRÁLIA, 1932"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "A Austrália declarou guerra contra pássaros. E perdeu.",
+   "hora": "tarde",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Uns vinte mil emus invadiram as plantações de trigo.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "entra",
+       "lado": -1,
+       "dur": 1.6
+      },
+      {
+       "quem": "f2",
+       "faz": "entra",
+       "lado": 1,
+       "dur": 1.8
+      }
+     ],
+     "sfx": [
+      "passos"
+     ],
+     "zoom": 1.5
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Uns vinte mil emus invadiram as plantações de trigo.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O governo mandou o exército: um major, dois soldados e duas metralhadoras.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "f0"
+      },
+      {
+       "quem": "f1",
+       "faz": "entra",
+       "lado": 1,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Vai ser rapidinho, rapaziada.",
+     "cam": "eu-frente",
+     "mov": "punch"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "O governo mandou o exército: um major, dois soldados e duas metralhadoras. Vai ser rapidinho, rapaziada.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "No primeiro tiro, os emus se espalharam pra todo lado.",
+     "cam": "f0",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "foge",
+       "lado": 1
+      },
+      {
+       "quem": "f2",
+       "faz": "foge",
+       "lado": -1,
+       "atraso": 0.2
+      }
+     ],
+     "sfx": [
+      "impacto",
+      "grasnado"
+     ]
+    },
+    {
+     "quem": "f1",
+     "texto": "Eles correm a cinquenta por hora, major!",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "No primeiro tiro, os emus se espalharam pra todo lado. Eles correm a cinquenta por hora, major!",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Milhares de balas depois, os emus continuavam lá.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "entra",
+       "lado": -1,
+       "dur": 1.2
+      },
+      {
+       "quem": "f2",
+       "faz": "entra",
+       "lado": 1,
+       "dur": 1.2
+      },
+      {
+       "quem": "prot",
+       "faz": "treme",
+       "atraso": 0.8
+      }
+     ],
+     "zoom": 1.5
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Milhares de balas depois, os emus continuavam lá.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Se eu tivesse um exército que aguentasse bala igual esses bichos, enfrentava o mundo.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Se eu tivesse um exército que aguentasse bala igual esses bichos, enfrentava o mundo.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O exército desistiu. Os emus venceram a guerra.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "pula"
+      },
+      {
+       "quem": "f2",
+       "faz": "danca"
+      }
+     ],
+     "sfx": [
+      "boing"
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "O exército desistiu. Os emus venceram a guerra.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Que bicho você acha que ganharia de um exército? Comenta.",
+     "cam": "f2",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "corre-volta"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Que bicho você acha que ganharia de um exército? Comenta.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}

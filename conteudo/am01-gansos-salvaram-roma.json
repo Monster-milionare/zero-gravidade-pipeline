@@ -1,0 +1,283 @@
+{
+ "id": "am01-gansos-salvaram-roma",
+ "ordem": 101,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "GANSOS salvaram Roma de uma invasão!",
+ "titulo_youtube": "GANSOS salvaram Roma de uma invasão surpresa (isso aconteceu mesmo)",
+ "titulo_curto": "GANSOS X INVASÃO",
+ "thumb_texto": "SALVOS POR GANSOS",
+ "descricao": "Em 390 a.C., segundo Tito Lívio e Plutarco, os gauleses tentaram escalar o monte Capitolino de madrugada. Os cães não latiram, mas os gansos sagrados do templo de Juno grasnaram e acordaram Marco Mânlio, que derrubou o primeiro invasor.",
+ "fonte": "Tito Lívio, História de Roma (livro 5); Plutarco, Vida de Camilo",
+ "comentario_fixado": "Ganso ou cachorro de vigia: qual você escolhe?",
+ "tags": [
+  "roma",
+  "gansos",
+  "capitolio",
+  "gauleses",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "soldado-romano",
+  "f": [
+   "gansos",
+   "gaules",
+   "gaules2"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "cidade-antiga",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Roma quase caiu numa noite. E quem salvou a cidade foi um bando de gansos.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ],
+     "sfx": [
+      "grasnado"
+     ],
+     "regra": "390 a.C."
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Roma quase caiu numa noite. E quem salvou a cidade foi um bando de gansos.",
+   "hora": "noite",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "amb": "cidade-antiga",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Os gauleses já tinham tomado a cidade. Só sobrou o morro do Capitólio.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "entra",
+       "lado": 1,
+       "dur": 1.6
+      },
+      {
+       "quem": "f2",
+       "faz": "entra",
+       "lado": -1,
+       "dur": 1.8,
+       "atraso": 0.3
+      }
+     ],
+     "sfx": [
+      "passos"
+     ],
+     "zoom": 1.6
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Os gauleses já tinham tomado a cidade. Só sobrou o morro do Capitólio.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-antiga",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "De madrugada, eles sobem a pedra em silêncio. Nem os cachorros latem.",
+     "cam": "f1",
+     "mov": "segue",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "agacha"
+      },
+      {
+       "quem": "f2",
+       "faz": "agacha"
+      }
+     ]
+    },
+    {
+     "quem": "f1",
+     "texto": "Shhh... tá todo mundo dormindo.",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "De madrugada, eles sobem a pedra em silêncio. Nem os cachorros latem. Shhh... tá todo mundo dormindo.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-antiga",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Só que os gansos sagrados do templo estavam acordados.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ]
+    },
+    {
+     "quem": "narrador",
+     "texto": "E abriram o berreiro.",
+     "cam": "f0",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      },
+      {
+       "quem": "f0",
+       "faz": "voa",
+       "atraso": 0.2
+      }
+     ],
+     "sfx": [
+      "grasnado"
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Só que os gansos sagrados do templo estavam acordados. E abriram o berreiro.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-antiga",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Que barulheira é essa?!",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Que barulheira é essa?!",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-antiga",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Marco Mânlio acorda, corre e derruba o primeiro invasor lá de cima.",
+     "cam": "ampla",
+     "mov": "chicote",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "ataca",
+       "para": "f1"
+      },
+      {
+       "quem": "f1",
+       "faz": "cai",
+       "atraso": 0.9
+      },
+      {
+       "quem": "f2",
+       "faz": "foge",
+       "atraso": 1.2,
+       "lado": -1
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "zoom": 1.5
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Marco Mânlio acorda, corre e derruba o primeiro invasor lá de cima.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-antiga",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Os gansos viraram heróis. Os cachorros ficaram com fama de inúteis por séculos.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "pula"
+      }
+     ],
+     "sfx": [
+      "boing"
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Os gansos viraram heróis. Os cachorros ficaram com fama de inúteis por séculos.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-antiga",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Você confia mais num ganso ou num cachorro de vigia? Comenta aí.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Você confia mais num ganso ou num cachorro de vigia? Comenta aí.",
+   "hora": "noite"
+  }
+ ]
+}

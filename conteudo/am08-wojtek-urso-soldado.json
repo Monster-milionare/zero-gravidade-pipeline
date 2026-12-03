@@ -1,0 +1,261 @@
+{
+ "id": "am08-wojtek-urso-soldado",
+ "ordem": 108,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Um URSO virou soldado na Segunda Guerra",
+ "titulo_youtube": "Um URSO virou soldado de verdade na Segunda Guerra (e foi promovido!)",
+ "titulo_curto": "O URSO SOLDADO",
+ "thumb_texto": "URSO PROMOVIDO",
+ "descricao": "Wojtek era um urso-pardo adotado ainda filhote por soldados poloneses no Irã, em 1942. Para viajar com a tropa, foi alistado oficialmente na 22ª Companhia de Suprimento de Artilharia do 2º Corpo Polonês. Na Batalha de Monte Cassino (1944), segundo relatos dos soldados, ajudava a carregar caixas de munição. O símbolo da companhia virou um urso carregando um projétil e ele foi promovido a cabo. Viveu no Zoológico de Edimburgo até 1963.",
+ "fonte": "Aileen Orr, Wojtek the Bear: Polish War Hero (2010); Imperial War Museums",
+ "comentario_fixado": "Qual bicho você alistaria no exército?",
+ "tags": [
+  "segunda guerra",
+  "urso",
+  "wojtek",
+  "polonia",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "soldado-ww2",
+  "f": [
+   "urso",
+   "soldado-ww2",
+   "oficial-ww2"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Na Segunda Guerra, um urso virou soldado. Com número e tudo.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "pula"
+      }
+     ],
+     "sfx": [
+      "boing"
+     ],
+     "regra": "ITÁLIA, 1944"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Na Segunda Guerra, um urso virou soldado. Com número e tudo.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Soldados poloneses adotaram um filhote de urso e deram o nome de Wojtek.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "corre-volta"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Soldados poloneses adotaram um filhote de urso e deram o nome de Wojtek.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Pra ele poder viajar de navio com a tropa, alistaram o urso oficialmente.",
+     "cam": "f2",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "aponta",
+       "para": "f0"
+      }
+     ]
+    },
+    {
+     "quem": "f2",
+     "texto": "Soldado Wojtek, apresentar!",
+     "cam": "f2",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Pra ele poder viajar de navio com a tropa, alistaram o urso oficialmente. Soldado Wojtek, apresentar!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Na batalha de Monte Cassino, contam que ele carregava caixas de munição.",
+     "cam": "ampla",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "entra",
+       "lado": -1,
+       "dur": 1.4
+      },
+      {
+       "quem": "prot",
+       "faz": "susto",
+       "atraso": 1.0
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "zoom": 1.4,
+     "tremor": 1
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Na batalha de Monte Cassino, contam que ele carregava caixas de munição.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "O urso tá trabalhando mais que eu!",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "O urso tá trabalhando mais que eu!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O símbolo da companhia virou um urso carregando um projétil. E ele foi promovido a cabo.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "comemora"
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "O símbolo da companhia virou um urso carregando um projétil. E ele foi promovido a cabo.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Depois da guerra, Wojtek foi morar num zoológico na Escócia.",
+     "cam": "f0",
+     "mov": "recua"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Depois da guerra, Wojtek foi morar num zoológico na Escócia.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Qual bicho você alistaria no exército? Comenta.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Qual bicho você alistaria no exército? Comenta.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}

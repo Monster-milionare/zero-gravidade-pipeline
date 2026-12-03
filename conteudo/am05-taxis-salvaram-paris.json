@@ -1,0 +1,263 @@
+{
+ "id": "am05-taxis-salvaram-paris",
+ "ordem": 105,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Paris foi salva por... TÁXIS",
+ "titulo_youtube": "Paris foi salva por 600 TÁXIS (e o taxímetro ficou rodando)",
+ "titulo_curto": "TÁXIS NA GUERRA",
+ "thumb_texto": "TAXÍMETRO RODANDO",
+ "descricao": "Em setembro de 1914, com os alemães a poucas dezenas de quilômetros de Paris, o general Gallieni requisitou cerca de 600 táxis para levar uns 5 mil soldados ao front da Batalha do Marne. Os taxistas cobraram pelo taxímetro e o governo pagou as corridas.",
+ "fonte": "Musée de l'Armée (Paris); Encyclopaedia Britannica, 'First Battle of the Marne'",
+ "comentario_fixado": "Quanto você acha que deu essa corrida?",
+ "tags": [
+  "paris",
+  "primeira guerra",
+  "taxis do marne",
+  "1914",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "soldado-frances-1914",
+  "f": [
+   "taxista",
+   "soldado-frances-1914",
+   "taxista"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Paris foi defendida por... táxis.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "entra",
+       "lado": 1,
+       "dur": 1.2
+      }
+     ],
+     "sfx": [
+      "buzina"
+     ],
+     "regra": "PARIS, 1914"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Paris foi defendida por... táxis.",
+   "hora": "noite",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O inimigo estava a poucas dezenas de quilômetros da cidade.",
+     "cam": "ampla",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "todos",
+       "faz": "treme"
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "zoom": 1.4,
+     "tremor": 1
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "O inimigo estava a poucas dezenas de quilômetros da cidade.",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Aí o general Gallieni teve a ideia: usar os táxis de Paris pra levar soldados pro front.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "f0"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Aí o general Gallieni teve a ideia: usar os táxis de Paris pra levar soldados pro front.",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Seiscentos táxis? Pra hoje?!",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Seiscentos táxis? Pra hoje?!",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Quase seiscentos táxis levaram uns cinco mil soldados pela noite.",
+     "cam": "ampla",
+     "mov": "chicote",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "corre-volta"
+      },
+      {
+       "quem": "f2",
+       "faz": "entra",
+       "lado": -1,
+       "dur": 1.0
+      }
+     ],
+     "sfx": [
+      "buzina",
+      "passos"
+     ],
+     "zoom": 1.4
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Quase seiscentos táxis levaram uns cinco mil soldados pela noite.",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "f2",
+     "texto": "Mas o taxímetro tá rodando, hein!",
+     "cam": "f2",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "aponta",
+       "para": "prot"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Mas o taxímetro tá rodando, hein!",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E tava mesmo: o governo pagou as corridas.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme"
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E tava mesmo: o governo pagou as corridas.",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Paris não caiu. Quanto você acha que deu essa corrida? Comenta.",
+     "cam": "ampla",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "todos",
+       "faz": "comemora"
+      }
+     ],
+     "zoom": 1.3
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Paris não caiu. Quanto você acha que deu essa corrida? Comenta.",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}

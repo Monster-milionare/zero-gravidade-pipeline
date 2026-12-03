@@ -1,0 +1,258 @@
+{
+ "id": "am04-cher-ami-pombo-heroi",
+ "ordem": 104,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Um POMBO salvou 194 soldados voando ferido",
+ "titulo_youtube": "Um POMBO salvou 194 soldados voando FERIDO (a história de Cher Ami)",
+ "titulo_curto": "O POMBO HERÓI",
+ "thumb_texto": "SALVOS POR UM POMBO",
+ "descricao": "Em outubro de 1918, o 'Batalhão Perdido' do major Charles Whittlesey estava cercado na floresta de Argonne, na França, e passou a ser atingido pela própria artilharia americana. O pombo-correio Cher Ami levou o bilhete pedindo o cessar-fogo, mesmo atingido no peito e perdendo uma perna. 194 soldados sobreviveram. Ele ganhou a Croix de Guerre e está exposto no Museu Nacional de História Americana (Smithsonian).",
+ "fonte": "Smithsonian, Museu Nacional de História Americana",
+ "comentario_fixado": "Qual bicho herói você quer ver aqui?",
+ "tags": [
+  "primeira guerra",
+  "pombo",
+  "cher ami",
+  "1918",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "soldado-ww2",
+  "f": [
+   "pombo",
+   "soldado-ww2",
+   "oficial-ww2"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Um pombo salvou cento e noventa e quatro soldados. Voando ferido.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "voa"
+      }
+     ],
+     "sfx": [
+      "asas"
+     ],
+     "regra": "FRANÇA, 1918"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Um pombo salvou cento e noventa e quatro soldados. Voando ferido.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Um batalhão americano estava cercado. E a própria artilharia americana começou a atirar neles.",
+     "cam": "ampla",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "todos",
+       "faz": "agacha"
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "zoom": 1.4,
+     "tremor": 1
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Um batalhão americano estava cercado. E a própria artilharia americana começou a atirar neles.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "f2",
+     "texto": "Mandem o último pombo!",
+     "cam": "f2",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Mandem o último pombo!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O nome dele era Cher Ami. Levava um bilhete: parem de atirar em nós.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "pula"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "O nome dele era Cher Ami. Levava um bilhete: parem de atirar em nós.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Levou um tiro no peito, perdeu uma perna... e continuou voando.",
+     "cam": "f0",
+     "mov": "segue",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "voa"
+      }
+     ],
+     "sfx": [
+      "impacto",
+      "asas"
+     ]
+    }
+   ],
+   "emocao": "triste",
+   "clima": "tensa",
+   "fala": "Levou um tiro no peito, perdeu uma perna... e continuou voando.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O bilhete chegou. A artilharia parou.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "susto"
+      }
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "Salvos por um pombo!",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      },
+      {
+       "quem": "f1",
+       "faz": "comemora"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "O bilhete chegou. A artilharia parou. Salvos por um pombo!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Cher Ami ganhou medalha de guerra e até hoje está num museu em Washington.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "pula"
+      }
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Cher Ami ganhou medalha de guerra e até hoje está num museu em Washington.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Qual bicho herói você quer ver aqui? Comenta.",
+     "cam": "f0",
+     "mov": "recua"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Qual bicho herói você quer ver aqui? Comenta.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}
