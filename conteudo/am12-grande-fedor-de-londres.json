@@ -1,0 +1,270 @@
+{
+ "id": "am12-grande-fedor-de-londres",
+ "ordem": 112,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "O FEDOR de um rio obrigou o governo a trabalhar",
+ "titulo_youtube": "Londres fedeu tanto que os políticos finalmente trabalharam (o Grande Fedor de 1858)",
+ "titulo_curto": "O GRANDE FEDOR",
+ "thumb_texto": "FEDEU TANTO QUE...",
+ "descricao": "No verão de 1858, o calor fez o esgoto jogado no rio Tâmisa feder tanto que o episódio ficou conhecido como 'o Grande Fedor'. As cortinas do Parlamento foram encharcadas com cal clorada para aguentar o cheiro. Em poucas semanas, os deputados aprovaram a lei que permitiu ao engenheiro Joseph Bazalgette construir a rede de esgoto de Londres, usada até hoje.",
+ "fonte": "UK Parliament (parliament.uk), 'The Great Stink'; Museum of London",
+ "comentario_fixado": "O que faria os políticos da sua cidade trabalharem rápido?",
+ "tags": [
+  "londres",
+  "1858",
+  "grande fedor",
+  "historia bizarra",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "parlamentar",
+  "f": [
+   "cidadao",
+   "cidada",
+   "parlamentar"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Uma cidade fedeu tanto que os políticos finalmente trabalharam.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme"
+      }
+     ],
+     "sfx": [
+      "scratch"
+     ],
+     "regra": "LONDRES, 1858"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Uma cidade fedeu tanto que os políticos finalmente trabalharam.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Era verão. E todo o esgoto da cidade ia direto pro rio.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "agacha"
+      },
+      {
+       "quem": "f1",
+       "faz": "agacha",
+       "atraso": 0.4
+      }
+     ],
+     "sfx": [
+      "vento"
+     ],
+     "zoom": 1.3
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Era verão. E todo o esgoto da cidade ia direto pro rio.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Que cheiro é esse, meu Deus?!",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Que cheiro é esse, meu Deus?!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O fedor chegou no Parlamento. Encharcaram as cortinas com produto químico pra aguentar.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme"
+      },
+      {
+       "quem": "f2",
+       "faz": "foge",
+       "lado": 1,
+       "atraso": 0.8
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "O fedor chegou no Parlamento. Encharcaram as cortinas com produto químico pra aguentar.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Aprova logo esse esgoto antes que eu desmaie!",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "cai",
+       "atraso": 1.2
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Aprova logo esse esgoto antes que eu desmaie!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Em poucas semanas, a lei passou.",
+     "cam": "f2",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "entra",
+       "lado": 1,
+       "dur": 0.8
+      },
+      {
+       "quem": "f2",
+       "faz": "comemora",
+       "atraso": 0.8
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Em poucas semanas, a lei passou.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E o esgoto que construíram depois do Grande Fedor é usado em Londres até hoje.",
+     "cam": "ampla",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "todos",
+       "faz": "comemora"
+      }
+     ],
+     "zoom": 1.3
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E o esgoto que construíram depois do Grande Fedor é usado em Londres até hoje.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O que faria os políticos da sua cidade trabalharem rápido? Comenta.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "aponta",
+       "para": "prot"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "O que faria os políticos da sua cidade trabalharem rápido? Comenta.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}

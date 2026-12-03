@@ -1,0 +1,258 @@
+{
+ "id": "am11-soldado-lutou-29-anos-depois",
+ "ordem": 111,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Ele continuou na guerra 29 ANOS depois que ela acabou",
+ "titulo_youtube": "Um soldado continuou lutando 29 ANOS depois que a guerra acabou (Hiroo Onoda)",
+ "titulo_curto": "A GUERRA QUE NÃO ACABOU",
+ "thumb_texto": "29 ANOS ESCONDIDO",
+ "descricao": "O tenente japonês Hiroo Onoda foi enviado em 1944 para a ilha de Lubang, nas Filipinas, com ordem de nunca se render. Ele não acreditou nos avisos de que a Segunda Guerra tinha acabado e ficou na selva até 1974. Foi encontrado pelo jovem aventureiro Norio Suzuki e só se rendeu quando o seu antigo comandante, o major Yoshimi Taniguchi, foi até a ilha dar a ordem pessoalmente.",
+ "fonte": "Hiroo Onoda, No Surrender: My Thirty-Year War (1974); The New York Times (março de 1974)",
+ "comentario_fixado": "Você teria acreditado nos panfletos ou ficaria na selva?",
+ "tags": [
+  "segunda guerra",
+  "japao",
+  "hiroo onoda",
+  "1974",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "soldado-japones",
+  "f": [
+   "cidadao2",
+   "oficial-ww2",
+   "macaco"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse soldado continuou na guerra vinte e nove anos depois que ela acabou.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha"
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "regra": "FILIPINAS, 1974"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Esse soldado continuou na guerra vinte e nove anos depois que ela acabou.",
+   "hora": "dia",
+   "presentes": [
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O tenente Hiroo Onoda recebeu uma ordem em 1944: nunca se render.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "camera"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "O tenente Hiroo Onoda recebeu uma ordem em 1944: nunca se render.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "A guerra acabou. Jogaram panfletos avisando. Ele achou que era truque do inimigo.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "corre-volta"
+      },
+      {
+       "quem": "f2",
+       "faz": "pula",
+       "atraso": 0.5
+      }
+     ],
+     "sfx": [
+      "vento"
+     ],
+     "zoom": 1.4
+    }
+   ],
+   "emocao": "misterioso",
+   "clima": "animada",
+   "fala": "A guerra acabou. Jogaram panfletos avisando. Ele achou que era truque do inimigo.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Isso é armadilha. Eu não saio daqui.",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Isso é armadilha. Eu não saio daqui.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Em 1974, um jovem aventureiro foi procurar o soldado perdido. E achou.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "entra",
+       "lado": 1,
+       "dur": 1.4
+      },
+      {
+       "quem": "prot",
+       "faz": "susto",
+       "atraso": 1.2
+      }
+     ],
+     "sfx": [
+      "passos"
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Em 1974, um jovem aventureiro foi procurar o soldado perdido. E achou.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "A guerra acabou faz quase trinta anos!",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "A guerra acabou faz quase trinta anos!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Ele só se rendeu quando o antigo comandante viajou até a ilha pra dar a ordem.",
+     "cam": "f1",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "entra",
+       "lado": -1,
+       "dur": 1.4
+      },
+      {
+       "quem": "prot",
+       "faz": "agacha",
+       "atraso": 1.4
+      }
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "triste",
+   "clima": "tensa",
+   "fala": "Ele só se rendeu quando o antigo comandante viajou até a ilha pra dar a ordem.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Você teria acreditado nos panfletos? Comenta.",
+     "cam": "prot",
+     "mov": "recua"
+    }
+   ],
+   "emocao": "misterioso",
+   "clima": "animada",
+   "fala": "Você teria acreditado nos panfletos? Comenta.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}

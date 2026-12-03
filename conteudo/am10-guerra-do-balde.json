@@ -1,0 +1,252 @@
+{
+ "id": "am10-guerra-do-balde",
+ "ordem": 110,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Duas cidades foram à GUERRA por causa de um balde",
+ "titulo_youtube": "Duas cidades italianas foram à GUERRA por causa de um BALDE (e ele existe até hoje)",
+ "titulo_curto": "A GUERRA DO BALDE",
+ "thumb_texto": "GUERRA POR UM BALDE",
+ "descricao": "Em 1325, Módena e Bolonha, na Itália, já eram rivais. Soldados de Módena entraram em Bolonha e levaram um balde de madeira de um poço. Bolonha exigiu o balde de volta e a briga terminou na Batalha de Zappolino, vencida por Módena, apesar de ter menos soldados. O balde está guardado em Módena até hoje.",
+ "fonte": "Comune di Modena; Encyclopaedia Britannica e crônicas da Batalha de Zappolino (1325)",
+ "comentario_fixado": "Qual é o objeto mais besta que você brigaria pra recuperar?",
+ "tags": [
+  "italia",
+  "idade media",
+  "guerra do balde",
+  "1325",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "soldado-modena",
+  "f": [
+   "soldado-bolonha",
+   "campones",
+   "soldado-bolonha"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Duas cidades foram à guerra por causa de um balde.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "regra": "ITÁLIA, 1325"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Duas cidades foram à guerra por causa de um balde.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Módena e Bolonha já se odiavam. Aí uns soldados de Módena entraram em Bolonha...",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "corre-volta"
+      }
+     ],
+     "sfx": [
+      "passos"
+     ],
+     "zoom": 1.3
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Módena e Bolonha já se odiavam. Aí uns soldados de Módena entraram em Bolonha...",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "e roubaram um balde de madeira do poço da cidade.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "foge",
+       "lado": -1,
+       "atraso": 0.6
+      }
+     ],
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "e roubaram um balde de madeira do poço da cidade.",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Devolve o nosso balde!",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Devolve o nosso balde!",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Bolonha juntou um exército muito maior e foi buscar o balde.",
+     "cam": "ampla",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      },
+      {
+       "quem": "f2",
+       "faz": "entra",
+       "lado": 1,
+       "dur": 1.5,
+       "atraso": 0.3
+      }
+     ],
+     "sfx": [
+      "tambor"
+     ],
+     "zoom": 1.3,
+     "tremor": 1
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Bolonha juntou um exército muito maior e foi buscar o balde.",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E perdeu.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "cai"
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ]
+    },
+    {
+     "quem": "prot",
+     "texto": "O balde é nosso!",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E perdeu. O balde é nosso!",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O balde está guardado em Módena até hoje.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "pula"
+      }
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "O balde está guardado em Módena até hoje.",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Qual é a coisa mais boba que você brigaria pra recuperar? Comenta.",
+     "cam": "f1",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "aponta",
+       "para": "prot"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Qual é a coisa mais boba que você brigaria pra recuperar? Comenta.",
+   "hora": "dia"
+  }
+ ]
+}

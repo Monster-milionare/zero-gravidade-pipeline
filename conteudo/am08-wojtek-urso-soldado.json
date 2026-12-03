@@ -138,9 +138,7 @@
      "acoes": [
       {
        "quem": "f0",
-       "faz": "entra",
-       "lado": -1,
-       "dur": 1.4
+       "faz": "corre-volta"
       },
       {
        "quem": "prot",

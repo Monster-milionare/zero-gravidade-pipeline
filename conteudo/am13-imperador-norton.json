@@ -1,0 +1,253 @@
+{
+ "id": "am13-imperador-norton",
+ "ordem": 113,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Um homem se declarou IMPERADOR dos EUA e a cidade aceitou",
+ "titulo_youtube": "Um homem se declarou IMPERADOR dos Estados Unidos... e a cidade entrou na brincadeira",
+ "titulo_curto": "O IMPERADOR NORTON",
+ "thumb_texto": "IMPERADOR DE MENTIRA",
+ "descricao": "Em 1859, Joshua Norton, um comerciante que tinha perdido tudo, mandou uma carta a um jornal de São Francisco se declarando 'Imperador dos Estados Unidos'. A cidade entrou na brincadeira: ele andava de uniforme, emitia o próprio dinheiro, aceito em alguns estabelecimentos, e publicava 'decretos' nos jornais, como o de construir uma ponte na baía. Quando morreu, em 1880, milhares de pessoas foram ao enterro.",
+ "fonte": "The Emperor Norton Trust; San Francisco Chronicle (arquivo)",
+ "comentario_fixado": "Que decreto você faria se fosse imperador por um dia?",
+ "tags": [
+  "sao francisco",
+  "imperador norton",
+  "1859",
+  "historia bizarra",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "imperador-norton",
+  "f": [
+   "cidadao",
+   "policial",
+   "cidada"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Um homem se declarou imperador dos Estados Unidos. E a cidade aceitou.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ],
+     "sfx": [
+      "tambor"
+     ],
+     "regra": "SÃO FRANCISCO, 1859"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Um homem se declarou imperador dos Estados Unidos. E a cidade aceitou.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Joshua Norton tinha perdido todo o dinheiro. Aí mandou uma carta pro jornal.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "triste",
+   "clima": "animada",
+   "fala": "Joshua Norton tinha perdido todo o dinheiro. Aí mandou uma carta pro jornal.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Eu, Norton Primeiro, sou o imperador dos Estados Unidos!",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "camera"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Eu, Norton Primeiro, sou o imperador dos Estados Unidos!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E o jornal publicou. A cidade inteira entrou na brincadeira.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "danca"
+      },
+      {
+       "quem": "f2",
+       "faz": "comemora",
+       "atraso": 0.4
+      }
+     ],
+     "sfx": [
+      "risada"
+     ],
+     "zoom": 1.3
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E o jornal publicou. A cidade inteira entrou na brincadeira.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Ele imprimia o próprio dinheiro. E tinha lugar que aceitava!",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ],
+     "sfx": [
+      "plim"
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Ele imprimia o próprio dinheiro. E tinha lugar que aceitava!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Bom dia, majestade!",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Bom dia, majestade!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Ele até decretou uma ponte na baía. Hoje ela existe.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "pula"
+      }
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Ele até decretou uma ponte na baía. Hoje ela existe.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Que decreto você faria se fosse imperador por um dia? Comenta.",
+     "cam": "ampla",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "todos",
+       "faz": "comemora"
+      }
+     ],
+     "zoom": 1.3
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Que decreto você faria se fosse imperador por um dia? Comenta.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}
