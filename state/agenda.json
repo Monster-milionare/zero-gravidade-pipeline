@@ -1,31 +1,25 @@
 {
- "data": "2026-12-02",
+ "data": "2026-12-03",
  "shorts": [
   {
-   "slot": 0,
-   "id": "19-nao-faca-aniversario-da-chefe",
-   "motor": "3d",
-   "publicar_em": "2026-12-02T10:00:00Z"
-  },
-  {
    "slot": 1,
-   "id": "06-nao-faca-primeiro-dia-de-trabalho",
+   "id": "am01-gansos-salvaram-roma",
    "motor": "3d",
-   "publicar_em": "2026-12-02T15:10:00Z"
+   "publicar_em": "2026-12-03T14:10:00Z"
   },
   {
    "slot": 2,
-   "id": "11-nao-faca-reuniao-com-a-chefe",
+   "id": "am03-exercito-fantasma-tanque-inflavel",
    "motor": "3d",
-   "publicar_em": "2026-12-02T17:05:00Z"
+   "publicar_em": "2026-12-03T16:05:00Z"
   },
   {
    "slot": 3,
-   "id": "17-nao-faca-chefe-pega-dormindo",
+   "id": "am07-caligula-cavalo-consul",
    "motor": "3d",
-   "publicar_em": "2026-12-02T22:15:00Z"
+   "publicar_em": "2026-12-03T21:15:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-02T12:30:50+00:00"
+ "gerado_em": "2026-12-03T10:10:37+00:00"
 }
