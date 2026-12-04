@@ -1,0 +1,249 @@
+{
+ "id": "am18-ladrao-do-suco-de-limao",
+ "ordem": 118,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Ele achou que suco de LIMÃO deixava invisível",
+ "titulo_youtube": "Um ladrão passou suco de LIMÃO na cara achando que ficaria invisível pras câmeras",
+ "titulo_curto": "INVISÍVEL COM LIMÃO",
+ "thumb_texto": "LIMÃO NA CARA",
+ "descricao": "Em 1995, em Pittsburgh (EUA), McArthur Wheeler assaltou dois bancos sem disfarce, com o rosto coberto de suco de limão: ele acreditava que, como o limão serve de 'tinta invisível', deixaria o rosto invisível para as câmeras. As imagens passaram na TV e ele foi preso na mesma noite. O caso inspirou os psicólogos David Dunning e Justin Kruger no estudo de 1999 que deu origem ao 'efeito Dunning-Kruger'.",
+ "fonte": "Kruger e Dunning, 'Unskilled and Unaware of It' (Journal of Personality and Social Psychology, 1999)",
+ "comentario_fixado": "Qual foi a maior certeza errada que você já teve?",
+ "tags": [
+  "dunning kruger",
+  "1995",
+  "suco de limao",
+  "psicologia",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "cidadao2",
+  "f": [
+   "executivo",
+   "policial"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse homem passou suco de limão na cara pra ficar invisível. E foi assaltar um banco.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "regra": "EUA, 1995"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Esse homem passou suco de limão na cara pra ficar invisível. E foi assaltar um banco.",
+   "hora": "dia",
+   "presentes": [
+    "f0"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "A lógica dele: limão vira tinta invisível no papel. Então no rosto também.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "camera"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "A lógica dele: limão vira tinta invisível no papel. Então no rosto também.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Pode olhar pra câmera. Ela não me vê.",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Pode olhar pra câmera. Ela não me vê.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Eu tô te vendo, moço.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Eu tô te vendo, moço.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "As câmeras viram tudo. Naquela noite, o rosto dele passou na televisão.",
+     "cam": "ampla",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "entra",
+       "lado": 1,
+       "dur": 1.2
+      },
+      {
+       "quem": "prot",
+       "faz": "treme",
+       "atraso": 1.0
+      }
+     ],
+     "sfx": [
+      "sirene"
+     ],
+     "zoom": 1.2
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "As câmeras viram tudo. Naquela noite, o rosto dele passou na televisão.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Mas eu usei o limão!",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Mas eu usei o limão!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O caso inspirou dois psicólogos a estudar quem tem muita certeza e pouco conhecimento.",
+     "cam": "f1",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "aponta",
+       "para": "prot"
+      }
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "O caso inspirou dois psicólogos a estudar quem tem muita certeza e pouco conhecimento.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Qual foi a maior certeza errada que você já teve? Comenta.",
+     "cam": "prot",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Qual foi a maior certeza errada que você já teve? Comenta.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}
