@@ -1,25 +1,31 @@
 {
- "data": "2026-12-03",
+ "data": "2026-12-04",
  "shorts": [
   {
-   "slot": 1,
-   "id": "am01-gansos-salvaram-roma",
+   "slot": 0,
+   "id": "am12-grande-fedor-de-londres",
    "motor": "3d",
-   "publicar_em": "2026-12-03T14:10:00Z"
+   "publicar_em": "2026-12-04T10:00:00Z"
+  },
+  {
+   "slot": 1,
+   "id": "am13-imperador-norton",
+   "motor": "3d",
+   "publicar_em": "2026-12-04T16:10:00Z"
   },
   {
    "slot": 2,
-   "id": "am03-exercito-fantasma-tanque-inflavel",
+   "id": "am16-homem-que-vendeu-a-torre-eiffel",
    "motor": "3d",
-   "publicar_em": "2026-12-03T16:05:00Z"
+   "publicar_em": "2026-12-04T21:05:00Z"
   },
   {
    "slot": 3,
-   "id": "am07-caligula-cavalo-consul",
+   "id": "am14-cavalo-que-sabia-fazer-conta",
    "motor": "3d",
-   "publicar_em": "2026-12-03T21:15:00Z"
+   "publicar_em": "2026-12-05T01:15:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-03T16:39:01+00:00"
+ "gerado_em": "2026-12-04T07:14:10+00:00"
 }
