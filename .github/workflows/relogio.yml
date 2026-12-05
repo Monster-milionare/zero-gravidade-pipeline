@@ -1,0 +1,57 @@
+name: Relogio (garante programar e publicar mesmo quando o cron do GitHub falha)
+
+# O cron do GitHub atrasa e pula horarios (no dia 05/12 ficou 18 h sem disparar o publicar). Este workflow fica
+# ligado ~5h50 conferindo a cada 10 min: se a agenda de hoje nao foi feita, dispara 'Programar o dia'; se o
+# meta_dia.py diz que estamos atrasados na meta de Shorts, dispara 'Publicar'. No fim ele se dispara de novo
+# (workflow_dispatch funciona com o GITHUB_TOKEN), entao a corrente nao depende do cron. O cron abaixo so religa.
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: relogio
+  cancel-in-progress: false
+
+env:
+  TZ: America/Sao_Paulo
+
+jobs:
+  relogio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 358
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -q -r requirements.txt || true
+      - name: Vigiar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          fim=$(( $(date +%s) + 345*60 ))
+          ult_pub=0; ult_prog=0
+          rodando() { gh run list --workflow "$1" --status in_progress --limit 1 --json databaseId -q 'length' 2>/dev/null; }
+          na_fila() { gh run list --workflow "$1" --status queued --limit 1 --json databaseId -q 'length' 2>/dev/null; }
+          while [ "$(date +%s)" -lt "$fim" ]; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            agora=$(date +%s); h=$((10#$(date +%H))); hoje=$(date +%F)
+            ag=$(python3 -c "import json;print(json.load(open('state/agenda.json')).get('data',''))" 2>/dev/null || echo "")
+            if [ "$h" -ge 5 ] && [ "$ag" != "$hoje" ] && [ $((agora - ult_prog)) -gt 3000 ] && [ "$(rodando programar_dia.yml)" = "0" ]; then
+              echo "$(date +%H:%M) agenda de hoje ainda nao feita ($ag): disparando Programar o dia"
+              gh workflow run programar_dia.yml && ult_prog=$agora
+            fi
+            if [ $((agora - ult_pub)) -gt 2100 ] && [ "$(rodando publicar.yml)" = "0" ] && [ "$(na_fila publicar.yml)" = "0" ]; then
+              dec=$(python3 meta_dia.py 2>&1 | tail -1); echo "$(date +%H:%M) $dec"
+              if echo "$dec" | grep -q "publicar=True"; then gh workflow run publicar.yml && ult_pub=$agora; fi
+            fi
+            sleep 600
+          done
+          echo "fim do turno: religando a corrente"
+          gh workflow run relogio.yml
