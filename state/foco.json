@@ -1,25 +1,26 @@
 {
- "atualizado": "04/12/2026 01:58 UTC",
+ "atualizado": "05/12/2026 08:58 UTC",
  "tema_peso": {
-  "generico": 0.866,
-  "nasa": 0.951,
+  "generico": 0.863,
+  "nasa": 0.947,
   "missao-controle": 0.667,
-  "asteroide": 0.753,
-  "europa": 0.925,
-  "encontro": 2.0,
-  "entrevista": 0.8,
-  "casamento": 0.948,
-  "elevador": 0.629
+  "asteroide": 0.752,
+  "europa": 0.924,
+  "encontro": 1.919,
+  "entrevista": 0.629,
+  "casamento": 0.862,
+  "elevador": 0.629,
+  "napoleao": 1.472,
+  "roma": 1.595,
+  "samurai": 0.667
  },
  "formato_peso": {
-  "escolha": 0.771,
-  "nao-faca": 1.166
+  "escolha": 0.767,
+  "nao-faca": 1.013,
+  "aconteceu": 1.466
  },
  "alertas": [
-  "REPETICAO de tema: 'entrevista' em 4 dos ultimos 8 Shorts.",
-  "4 pares de Shorts seguidos com o mesmo tema."
+  "2 pares de Shorts seguidos com o mesmo tema."
  ],
- "tarefas": [
-  "Criar roteiros de OUTROS temas (nao 'entrevista') e novos cenarios/modelos para sair da mesmice."
- ]
+ "tarefas": []
 }
