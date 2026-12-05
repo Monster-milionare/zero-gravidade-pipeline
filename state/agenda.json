@@ -1,31 +1,13 @@
 {
- "data": "2026-12-04",
+ "data": "2026-12-05",
  "shorts": [
   {
-   "slot": 0,
-   "id": "am12-grande-fedor-de-londres",
-   "motor": "3d",
-   "publicar_em": "2026-12-04T10:00:00Z"
-  },
-  {
-   "slot": 1,
-   "id": "am13-imperador-norton",
-   "motor": "3d",
-   "publicar_em": "2026-12-04T16:10:00Z"
-  },
-  {
-   "slot": 2,
-   "id": "am16-homem-que-vendeu-a-torre-eiffel",
-   "motor": "3d",
-   "publicar_em": "2026-12-04T21:05:00Z"
-  },
-  {
    "slot": 3,
-   "id": "am14-cavalo-que-sabia-fazer-conta",
+   "id": "am09-napoleao-atacado-por-coelhos",
    "motor": "3d",
-   "publicar_em": "2026-12-05T01:15:00Z"
+   "publicar_em": "2026-12-06T01:15:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-04T22:02:21+00:00"
+ "gerado_em": "2026-12-05T17:07:32+00:00"
 }
