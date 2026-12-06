@@ -98,6 +98,9 @@ VOLUME.update({"grasnado": 0.5})
 """, encoding="utf-8")
     print("[viral_patch] sfx.py: ok (V25D:grasnado)")
 
+troca("config.py", 'SHORTS_POR_DIA = int(os.getenv("SHORTS_POR_DIA", "4"))   # o teste de 2/dia e so do Plano B',
+      'SHORTS_POR_DIA = int(os.getenv("SHORTS_POR_DIA", "6"))   # 06/12: 6 por dia (pedido do Andre)  V25D:6pordia', "V25D:6pordia", obrigatorio=False)
+
 # fila antiga do Nao Faca Isso: guardada e DESATIVADA (nada apagado)
 import json
 for f in sorted((BASE / "conteudo").glob("*.json")):

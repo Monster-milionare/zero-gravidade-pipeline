@@ -52,6 +52,6 @@ ESTILO_25D = True
 CANAL_VIRAL = True
 CANAL_HUMOR = True
 SEM_LONGO = True
-SHORTS_POR_DIA = int(os.getenv("SHORTS_POR_DIA", "4"))   # o teste de 2/dia e so do Plano B
+SHORTS_POR_DIA = int(os.getenv("SHORTS_POR_DIA", "6"))   # 06/12: 6 por dia (pedido do Andre)
 LONGOS_PAUSADOS = True
 DURACAO_MAX_SHORT = 52.0                                   # comedia respira um pouco mais que o Plano B
