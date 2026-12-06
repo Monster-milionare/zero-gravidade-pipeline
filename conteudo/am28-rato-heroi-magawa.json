@@ -1,0 +1,243 @@
+{
+ "id": "am28-rato-heroi-magawa",
+ "ordem": 128,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Um RATO ganhou medalha de ouro por salvar vidas",
+ "titulo_youtube": "Um RATO ganhou medalha de ouro por farejar minas terrestres (Magawa)",
+ "titulo_curto": "O RATO HERÓI",
+ "thumb_texto": "RATO COM MEDALHA",
+ "descricao": "Magawa era um rato-gigante-africano treinado pela organização APOPO para farejar minas terrestres no Camboja. Leve demais para detonar as minas, ele encontrou mais de 100 minas e explosivos em cinco anos e liberou áreas do tamanho de dezenas de campos de futebol. Em 2020 recebeu a medalha de ouro da instituição britânica PDSA. Morreu em 2022.",
+ "fonte": "APOPO; PDSA (People's Dispensary for Sick Animals), 2020",
+ "comentario_fixado": "Que outro bicho você treinaria pra salvar vidas?",
+ "tags": [
+  "magawa",
+  "rato",
+  "camboja",
+  "heroi",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "rato",
+  "f": [
+   "soldado-ww2",
+   "fazendeiro",
+   "cidada"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse rato ganhou uma medalha de ouro. Por salvar vidas.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "pula"
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "regra": "CAMBOJA, 2020"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Esse rato ganhou uma medalha de ouro. Por salvar vidas.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O Magawa foi treinado pra farejar minas terrestres escondidas no chão.",
+     "cam": "prot",
+     "mov": "segue",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "corre-volta"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "O Magawa foi treinado pra farejar minas terrestres escondidas no chão.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E ele tinha uma vantagem: era leve demais pra explodir a mina.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "pula"
+      }
+     ],
+     "sfx": [
+      "boing"
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "E ele tinha uma vantagem: era leve demais pra explodir a mina.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Ele parou e cavou. Achou mais uma!",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "aponta",
+       "para": "prot"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Ele parou e cavou. Achou mais uma!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Em cinco anos, achou mais de cem minas e explosivos. Liberou terra pra famílias plantarem.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "comemora"
+      },
+      {
+       "quem": "f2",
+       "faz": "danca",
+       "atraso": 0.4
+      }
+     ],
+     "zoom": 1.3
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Em cinco anos, achou mais de cem minas e explosivos. Liberou terra pra famílias plantarem.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Em 2020, recebeu a medalha de ouro de uma instituição britânica de animais.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Em 2020, recebeu a medalha de ouro de uma instituição britânica de animais.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "f2",
+     "texto": "O maior herói daqui mede trinta centímetros.",
+     "cam": "f2",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "O maior herói daqui mede trinta centímetros.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "campo",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Que outro bicho você treinaria pra salvar vidas? Comenta.",
+     "cam": "prot",
+     "mov": "recua"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Que outro bicho você treinaria pra salvar vidas? Comenta.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}

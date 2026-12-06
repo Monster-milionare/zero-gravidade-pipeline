@@ -1,0 +1,229 @@
+{
+ "id": "am32-incendio-de-londres-padaria",
+ "ordem": 132,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Uma PADARIA quase destruiu Londres inteira",
+ "titulo_youtube": "O Grande Incêndio de Londres começou numa padaria (1666)",
+ "titulo_curto": "UMA PADARIA E LONDRES",
+ "thumb_texto": "O FORNO FICOU ACESO",
+ "descricao": "Na madrugada de 2 de setembro de 1666, um incêndio começou na padaria de Thomas Farriner, na Pudding Lane, em Londres. Com casas de madeira e vento forte, o fogo durou cerca de quatro dias e destruiu mais de 13 mil casas e a antiga Catedral de São Paulo. O prefeito da cidade, no começo, disse que o fogo era pequeno. Depois disso Londres foi reconstruída com tijolo e pedra.",
+ "fonte": "Museum of London; The Monument (Londres); diário de Samuel Pepys",
+ "comentario_fixado": "Qual foi o maior estrago que você já fez na cozinha?",
+ "tags": [
+  "londres",
+  "1666",
+  "grande incendio",
+  "historia",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "campones",
+  "f": [
+   "parlamentar",
+   "camponesa",
+   "cidadao"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Uma padaria quase destruiu Londres inteira.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "susto"
+      }
+     ],
+     "sfx": [
+      "fogo"
+     ],
+     "regra": "LONDRES, 1666"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Uma padaria quase destruiu Londres inteira.",
+   "hora": "noite",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Madrugada. Na padaria do Thomas Farriner, o forno ficou aceso.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha"
+      }
+     ],
+     "sfx": [
+      "fogo"
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Madrugada. Na padaria do Thomas Farriner, o forno ficou aceso.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Fogo! A padaria tá pegando fogo!",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "grita"
+      }
+     ],
+     "sfx": [
+      "sino"
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Fogo! A padaria tá pegando fogo!",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Chamaram o prefeito. E ele disse que o fogo era pequeno e foi dormir.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "danca"
+      }
+     ],
+     "sfx": [
+      "risada"
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Chamaram o prefeito. E ele disse que o fogo era pequeno e foi dormir.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Casas de madeira, vento forte. O fogo durou quatro dias.",
+     "cam": "ampla",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "todos",
+       "faz": "foge"
+      }
+     ],
+     "sfx": [
+      "fogo"
+     ],
+     "zoom": 1.3,
+     "tremor": 1
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Casas de madeira, vento forte. O fogo durou quatro dias.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Mais de treze mil casas e a catedral da cidade viraram cinza.",
+     "cam": "f2",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "cai"
+      }
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "triste",
+   "clima": "tensa",
+   "fala": "Mais de treze mil casas e a catedral da cidade viraram cinza.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Depois disso, Londres foi reconstruída com tijolo e pedra.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Depois disso, Londres foi reconstruída com tijolo e pedra.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-medieval",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Qual foi o maior estrago que você já fez na cozinha? Comenta.",
+     "cam": "prot",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Qual foi o maior estrago que você já fez na cozinha? Comenta.",
+   "hora": "noite"
+  }
+ ]
+}

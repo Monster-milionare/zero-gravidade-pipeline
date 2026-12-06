@@ -1,0 +1,242 @@
+{
+ "id": "am29-pizza-mais-cara-da-historia",
+ "ordem": 129,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Ele pagou duas pizzas com uma FORTUNA sem saber",
+ "titulo_youtube": "As duas pizzas mais caras da história: pagas com 10 mil bitcoins",
+ "titulo_curto": "A PIZZA MAIS CARA",
+ "thumb_texto": "10 MIL BITCOINS",
+ "descricao": "Em 22 de maio de 2010, o programador Laszlo Hanyecz, da Flórida, ofereceu 10 mil bitcoins em um fórum para quem lhe entregasse duas pizzas. Na época isso valia cerca de 40 dólares. Foi uma das primeiras compras com bitcoin. Anos depois, essa quantia passou a valer centenas de milhões de dólares, e o 22 de maio virou o 'Bitcoin Pizza Day'.",
+ "fonte": "Fórum bitcointalk.org (maio de 2010); reportagens da CNBC e da BBC",
+ "comentario_fixado": "Você teria guardado ou comido a pizza?",
+ "tags": [
+  "bitcoin",
+  "pizza",
+  "2010",
+  "historia da internet",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "cidadao2",
+  "f": [
+   "executivo",
+   "cidada"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse homem pagou duas pizzas com uma fortuna. Sem saber.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "regra": "EUA, 2010"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Esse homem pagou duas pizzas com uma fortuna. Sem saber.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Em 2010, um programador ofereceu dez mil bitcoins pra quem trouxesse duas pizzas.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "camera"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Em 2010, um programador ofereceu dez mil bitcoins pra quem trouxesse duas pizzas.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Na época, isso valia uns quarenta dólares.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Na época, isso valia uns quarenta dólares.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Fechado! Calabresa?",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "corre-volta"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Fechado! Calabresa?",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Melhor negócio da minha vida!",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "pula"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Melhor negócio da minha vida!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Anos depois, aqueles dez mil bitcoins passaram a valer centenas de milhões de dólares.",
+     "cam": "prot",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "cai"
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "carimbo": "ACONTECEU!",
+     "tremor": 1
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Anos depois, aqueles dez mil bitcoins passaram a valer centenas de milhões de dólares.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Hoje o dia 22 de maio é comemorado como o Dia da Pizza do Bitcoin.",
+     "cam": "f1",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "comemora"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Hoje o dia 22 de maio é comemorado como o Dia da Pizza do Bitcoin.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Você teria guardado ou comido a pizza? Comenta.",
+     "cam": "prot",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Você teria guardado ou comido a pizza? Comenta.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}

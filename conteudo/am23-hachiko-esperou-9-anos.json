@@ -1,0 +1,208 @@
+{
+ "id": "am23-hachiko-esperou-9-anos",
+ "ordem": 123,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Um cachorro esperou o dono na estação por 9 ANOS",
+ "titulo_youtube": "Hachiko: o cachorro que esperou o dono na estação por quase 10 anos",
+ "titulo_curto": "ELE ESPEROU 9 ANOS",
+ "thumb_texto": "TODO DIA NA ESTAÇÃO",
+ "descricao": "Hachiko, um cão da raça akita, esperava o professor Hidesaburo Ueno todo fim de tarde na estação de Shibuya, em Tóquio. Em 1925 o professor morreu no trabalho e nunca voltou. Hachiko continuou indo à estação todos os dias por quase dez anos, até morrer em 1935. Hoje ele tem uma estátua na saída da estação.",
+ "fonte": "Universidade de Tóquio; Fundação Akita Inu; estátua de Hachiko na estação de Shibuya",
+ "comentario_fixado": "Qual bicho você acha mais leal: cachorro ou gato?",
+ "tags": [
+  "hachiko",
+  "cachorro",
+  "japao",
+  "lealdade",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "cachorro",
+  "f": [
+   "professor",
+   "cidada",
+   "cidadao"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "cidade-oriental",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse cachorro esperou o dono na estação por quase dez anos.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "pula"
+      }
+     ],
+     "regra": "TÓQUIO, 1925"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Esse cachorro esperou o dono na estação por quase dez anos.",
+   "hora": "entardecer",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "amb": "cidade-oriental",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Todo fim de tarde, o Hachiko ia buscar o professor Ueno na estação.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "comemora"
+      },
+      {
+       "quem": "prot",
+       "faz": "corre-volta",
+       "atraso": 0.4
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Todo fim de tarde, o Hachiko ia buscar o professor Ueno na estação.",
+   "hora": "entardecer"
+  },
+  {
+   "amb": "cidade-oriental",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Bom garoto! Vamos pra casa.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Bom garoto! Vamos pra casa.",
+   "hora": "entardecer"
+  },
+  {
+   "amb": "cidade-oriental",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Um dia, o professor morreu no trabalho. E não voltou.",
+     "cam": "ampla",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "foge",
+       "lado": -1
+      }
+     ],
+     "zoom": 1.3
+    }
+   ],
+   "emocao": "triste",
+   "clima": "tensa",
+   "fala": "Um dia, o professor morreu no trabalho. E não voltou.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-oriental",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O Hachiko voltou no dia seguinte. E no outro. E no outro. Por quase dez anos.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "triste",
+   "clima": "tensa",
+   "fala": "O Hachiko voltou no dia seguinte. E no outro. E no outro. Por quase dez anos.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-oriental",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Ele ainda tá esperando...",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "treme"
+      }
+     ]
+    }
+   ],
+   "emocao": "triste",
+   "clima": "tensa",
+   "fala": "Ele ainda tá esperando...",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-oriental",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Hoje ele tem uma estátua na saída da estação, no lugar onde esperava.",
+     "cam": "prot",
+     "mov": "zoom",
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "triste",
+   "clima": "tensa",
+   "fala": "Hoje ele tem uma estátua na saída da estação, no lugar onde esperava.",
+   "hora": "noite"
+  },
+  {
+   "amb": "cidade-oriental",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Qual bicho você acha mais leal? Comenta.",
+     "cam": "ampla",
+     "mov": "recua",
+     "zoom": 1.3
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Qual bicho você acha mais leal? Comenta.",
+   "hora": "noite"
+  }
+ ]
+}

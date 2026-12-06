@@ -1,0 +1,262 @@
+{
+ "id": "am24-mulher-que-sobreviveu-a-3-navios",
+ "ordem": 124,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Ela sobreviveu a 3 NAUFRÁGIOS, incluindo o Titanic",
+ "titulo_youtube": "A mulher que sobreviveu ao Titanic... e a mais dois navios iguais a ele",
+ "titulo_curto": "A INAFUNDÁVEL",
+ "thumb_texto": "3 NAVIOS, 1 MULHER",
+ "descricao": "Violet Jessop trabalhava como comissária em navios. Em 1911 estava no Olympic quando ele bateu no navio de guerra HMS Hawke. Em 1912 sobreviveu ao naufrágio do Titanic. E em 1916, como enfermeira, sobreviveu ao afundamento do Britannic, o terceiro navio da mesma família. Ganhou o apelido de 'Miss Inafundável'.",
+ "fonte": "Violet Jessop, Titanic Survivor (memórias, 1997); Encyclopaedia Titanica",
+ "comentario_fixado": "Você embarcaria num quarto navio?",
+ "tags": [
+  "titanic",
+  "violet jessop",
+  "naufragio",
+  "inafundavel",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "cidada",
+  "f": [
+   "marinheiro",
+   "oficial-ww2",
+   "cidadao"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "vapor",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Essa mulher sobreviveu ao Titanic. E a mais dois navios.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "susto"
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "regra": "ATLÂNTICO, 1912"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Essa mulher sobreviveu ao Titanic. E a mais dois navios.",
+   "hora": "noite",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "vapor",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Violet Jessop era comissária de bordo. Em 1911, o navio dela, o Olympic, bateu num navio de guerra.",
+     "cam": "ampla",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "todos",
+       "faz": "treme"
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "zoom": 1.3,
+     "tremor": 1
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Violet Jessop era comissária de bordo. Em 1911, o navio dela, o Olympic, bateu num navio de guerra.",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "vapor",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Ela sobreviveu. E no ano seguinte, embarcou no Titanic.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Ela sobreviveu. E no ano seguinte, embarcou no Titanic.",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "vapor",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Iceberg à frente!",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "grita"
+      }
+     ],
+     "sfx": [
+      "sirene"
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Iceberg à frente!",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "vapor",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O Titanic afundou. Ela escapou num bote salva-vidas.",
+     "cam": "prot",
+     "mov": "chicote",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "foge",
+       "lado": 1
+      }
+     ],
+     "sfx": [
+      "agua"
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "O Titanic afundou. Ela escapou num bote salva-vidas.",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "vapor",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Em 1916, como enfermeira, estava no Britannic, irmão do Titanic. Ele afundou também.",
+     "cam": "f1",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "cai"
+      },
+      {
+       "quem": "prot",
+       "faz": "entra",
+       "lado": -1,
+       "dur": 1.0,
+       "atraso": 0.8
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "tremor": 1
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Em 1916, como enfermeira, estava no Britannic, irmão do Titanic. Ele afundou também.",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "vapor",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "E ela sobreviveu de novo. Ganhou o apelido de Inafundável.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "pula"
+      }
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "E ela sobreviveu de novo. Ganhou o apelido de Inafundável.",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "vapor",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Você embarcaria num quarto navio? Comenta.",
+     "cam": "prot",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Você embarcaria num quarto navio? Comenta.",
+   "hora": "noite",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "id": "am25-homem-atingido-por-raio-7-vezes",
+ "ordem": 125,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "titulo": "Esse homem foi atingido por RAIO 7 vezes",
+ "titulo_youtube": "Ele foi atingido por um RAIO sete vezes... e sobreviveu a todas",
+ "titulo_curto": "7 RAIOS, 1 HOMEM",
+ "thumb_texto": "O PARA-RAIOS HUMANO",
+ "descricao": "Roy Sullivan, guarda-florestal do Parque Nacional de Shenandoah, nos Estados Unidos, foi atingido por raios sete vezes entre 1942 e 1977 e sobreviveu a todas. Ele está no Guinness como a pessoa atingida por raios mais vezes registradas. Perdeu a unha do dedão, o cabelo pegou fogo e ficou com queimaduras, mas viveu até 1983.",
+ "fonte": "Guinness World Records; National Park Service (Shenandoah)",
+ "comentario_fixado": "Depois do terceiro raio, você mudava de emprego?",
+ "tags": [
+  "raio",
+  "roy sullivan",
+  "guinness",
+  "recorde",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "soldado-australiano",
+  "f": [
+   "fazendeiro",
+   "cidada"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Esse homem foi atingido por um raio sete vezes. E sobreviveu a todas.",
+     "cam": "prot",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme"
+      }
+     ],
+     "sfx": [
+      "trovao"
+     ],
+     "regra": "EUA, 1942-1977",
+     "tremor": 1
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Esse homem foi atingido por um raio sete vezes. E sobreviveu a todas.",
+   "hora": "tarde",
+   "presentes": [
+    "f0",
+    "f1"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Roy Sullivan era guarda-florestal. O emprego perfeito pra quem atrai raio.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Roy Sullivan era guarda-florestal. O emprego perfeito pra quem atrai raio.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Primeiro raio: perdeu a unha do dedão.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "pula"
+      }
+     ],
+     "sfx": [
+      "trovao"
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Primeiro raio: perdeu a unha do dedão.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Num deles, o cabelo pegou fogo. Ele apagou com a água do carro.",
+     "cam": "prot",
+     "mov": "chicote",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "corre-volta"
+      }
+     ],
+     "sfx": [
+      "trovao"
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Num deles, o cabelo pegou fogo. Ele apagou com a água do carro.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Ô Roy, chegue mais pra lá, por favor.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "foge",
+       "lado": 1,
+       "atraso": 0.6
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Ô Roy, chegue mais pra lá, por favor.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Não fui eu que chamei o raio, gente!",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Não fui eu que chamei o raio, gente!",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Sete raios. Ele entrou pro livro dos recordes.",
+     "cam": "prot",
+     "mov": "tremor",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "cai"
+      }
+     ],
+     "sfx": [
+      "trovao"
+     ],
+     "carimbo": "ACONTECEU!",
+     "tremor": 1
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Sete raios. Ele entrou pro livro dos recordes.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "selva",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Depois do terceiro raio, você mudava de emprego? Comenta.",
+     "cam": "f1",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "aponta",
+       "para": "prot"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Depois do terceiro raio, você mudava de emprego? Comenta.",
+   "hora": "tarde",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}
