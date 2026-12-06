@@ -1,0 +1,243 @@
+{
+ "id": "am23-guerra-dos-bolos-mexico",
+ "ordem": 123,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "tema": "guerra-dos-bolos",
+ "titulo": "Um confeiteiro francês provocou uma GUERRA por causa de bolos",
+ "titulo_youtube": "A França entrou em GUERRA com o México por causa de BOLOS (a Guerra dos Bolos, 1838)",
+ "titulo_curto": "A GUERRA DOS BOLOS",
+ "thumb_texto": "GUERRA POR BOLO",
+ "descricao": "Em 1838, a França bloqueou o porto de Veracruz, no México, em parte por causa da queixa do confeiteiro Monsieur Remontel, que dizia que oficiais mexicanos tinham saqueado a confeitaria dele em 1832. A França cobrou uma indenização muito maior que o prejuízo e, depois de cerca de um ano de bloqueio e combates, o conflito terminou em um acordo mediado pelos britânicos. A história ficou conhecida como Guerra dos Bolos (Guerra dos Pasteis).",
+ "fonte": "Encyclopaedia Britannica, 'Pastry War'; Smithsonian Magazine",
+ "comentario_fixado": "Você cobraria até de um governo por um prejuízo desses?",
+ "tags": [
+  "mexico",
+  "franca",
+  "guerra dos bolos",
+  "1838",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "mercador",
+  "f": [
+   "soldado-frances",
+   "oficial",
+   "soldado-colonial"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "cidade-colonial",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Um confeiteiro francês provocou uma guerra por causa de bolos.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita"
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "regra": "MÉXICO, 1838"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Um confeiteiro francês provocou uma guerra por causa de bolos.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "amb": "cidade-colonial",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Segundo ele, oficiais mexicanos devoraram a confeitaria inteira sem pagar.",
+     "cam": "f2",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "entra",
+       "lado": 1,
+       "dur": 1.2
+      },
+      {
+       "quem": "f2",
+       "faz": "pula",
+       "atraso": 0.6
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Segundo ele, oficiais mexicanos devoraram a confeitaria inteira sem pagar.",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-colonial",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Quem vai pagar os meus bolos?!",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Quem vai pagar os meus bolos?!",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-colonial",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "A França abraçou a queixa e cobrou uma indenização gigante, muito maior que o prejuízo.",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "aponta",
+       "para": "camera"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "A França abraçou a queixa e cobrou uma indenização gigante, muito maior que o prejuízo.",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-colonial",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O México recusou. Então navios franceses bloquearam o porto de Veracruz.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "entra",
+       "lado": -1,
+       "dur": 1.4
+      },
+      {
+       "quem": "f2",
+       "faz": "foge",
+       "lado": 1,
+       "atraso": 0.5
+      }
+     ],
+     "sfx": [
+      "sino"
+     ],
+     "zoom": 1.4
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "O México recusou. Então navios franceses bloquearam o porto de Veracruz.",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-colonial",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Tudo isso por causa de uns bolos?!",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Tudo isso por causa de uns bolos?!",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-colonial",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Tudo. Um ano depois, um acordo mediado pelos ingleses encerrou a confusão.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      },
+      {
+       "quem": "f0",
+       "faz": "pula"
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Tudo. Um ano depois, um acordo mediado pelos ingleses encerrou a confusão.",
+   "hora": "dia"
+  },
+  {
+   "amb": "cidade-colonial",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Que prejuízo você cobraria até de um governo? Comenta.",
+     "cam": "prot",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Que prejuízo você cobraria até de um governo? Comenta.",
+   "hora": "dia"
+  }
+ ]
+}

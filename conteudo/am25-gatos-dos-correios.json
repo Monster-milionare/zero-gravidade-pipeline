@@ -1,0 +1,267 @@
+{
+ "id": "am25-gatos-dos-correios",
+ "ordem": 125,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "tema": "gatos-do-correio",
+ "titulo": "O correio da Inglaterra tinha GATOS funcionários, com verba e tudo",
+ "titulo_youtube": "O correio britânico tinha GATOS oficiais, com verba pra comida (isso aconteceu mesmo)",
+ "titulo_curto": "GATOS DO CORREIO",
+ "thumb_texto": "GATO FUNCIONÁRIO",
+ "descricao": "A partir de 1868, o correio britânico (Post Office) passou a ter gatos oficiais nas agências para caçar os ratos que roíam cartas e pacotes, com uma verba pequena destinada a alimentá-los. O mais famoso foi Tibs the Great, gato da sede do correio em Londres nos anos 1950.",
+ "fonte": "The Postal Museum (Londres), 'Post Office cats'",
+ "comentario_fixado": "Se o seu gato tivesse um emprego, qual seria?",
+ "tags": [
+  "inglaterra",
+  "gatos",
+  "correio",
+  "1868",
+  "londres",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "entregador",
+  "f": [
+   "gato",
+   "policial-vitoriano",
+   "dama-vitoriana"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O correio da Inglaterra contratou gatos. Com verba e tudo.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "pula"
+      }
+     ],
+     "sfx": [
+      "boing"
+     ],
+     "regra": "LONDRES, 1868"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "O correio da Inglaterra contratou gatos. Com verba e tudo.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Os ratos roíam cartas e pacotes nas agências.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "entra",
+       "lado": -1,
+       "dur": 1.3
+      }
+     ],
+     "sfx": [
+      "passos"
+     ],
+     "zoom": 1.4
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Os ratos roíam cartas e pacotes nas agências.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Chefe, os ratos comeram a correspondência de novo!",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "grita"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Chefe, os ratos comeram a correspondência de novo!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Então o correio passou a ter gatos oficiais, com dinheirinho só pra comida.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "pula"
+      },
+      {
+       "quem": "prot",
+       "faz": "comemora",
+       "atraso": 0.4
+      }
+     ],
+     "sfx": [
+      "plim"
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Então o correio passou a ter gatos oficiais, com dinheirinho só pra comida.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "f2",
+     "texto": "Meu gato nunca teve um emprego público. Agora ele tem.",
+     "cam": "f2",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "susto"
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Meu gato nunca teve um emprego público. Agora ele tem.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Alguns viraram celebridade. Tibs the Great, nos anos 1950, foi o mais famoso.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "danca"
+      },
+      {
+       "quem": "f1",
+       "faz": "aponta",
+       "para": "f0"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Alguns viraram celebridade. Tibs the Great, nos anos 1950, foi o mais famoso.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Gato com crachá, cuidando da correspondência.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "pula"
+      },
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Gato com crachá, cuidando da correspondência.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Se o seu gato tivesse um emprego, qual seria? Comenta.",
+     "cam": "f0",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "corre-volta"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Se o seu gato tivesse um emprego, qual seria? Comenta.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}

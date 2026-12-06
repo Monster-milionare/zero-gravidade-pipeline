@@ -1,0 +1,266 @@
+{
+ "id": "am26-mona-lisa-roubada-1911",
+ "ordem": 126,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "tema": "mona-lisa",
+ "titulo": "Roubaram a Mona Lisa e NINGUÉM percebeu por um dia",
+ "titulo_youtube": "Roubaram a MONA LISA do Louvre e o museu demorou um dia pra perceber (aconteceu mesmo)",
+ "titulo_curto": "ROUBARAM A MONA LISA",
+ "thumb_texto": "SUMIU DO MUSEU",
+ "descricao": "Em agosto de 1911, Vincenzo Peruggia, um operário italiano que já tinha trabalhado no Louvre, tirou a Mona Lisa da parede e saiu com ela escondida sob o casaco. O sumiço só foi notado no dia seguinte. Dois anos depois, ele tentou vender o quadro a um antiquário em Florença e foi preso. A obra voltou ao Louvre em 1914.",
+ "fonte": "Museu do Louvre; Smithsonian Magazine, 'The Theft That Made the Mona Lisa a Masterpiece'",
+ "comentario_fixado": "Qual obra de arte você acha que merece mais fama?",
+ "tags": [
+  "franca",
+  "mona lisa",
+  "louvre",
+  "1911",
+  "roubo",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "operario",
+  "f": [
+   "policial",
+   "vigia",
+   "cavalheiro"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Roubaram a Mona Lisa. E o museu só percebeu no dia seguinte.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "foge",
+       "lado": 1
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "regra": "PARIS, 1911"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Roubaram a Mona Lisa. E o museu só percebeu no dia seguinte.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O ladrão era um operário que já tinha trabalhado no Louvre. Conhecia as portas.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "misterioso",
+   "clima": "animada",
+   "fala": "O ladrão era um operário que já tinha trabalhado no Louvre. Conhecia as portas.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Está debaixo do meu casaco. Ninguém pode saber.",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Está debaixo do meu casaco. Ninguém pode saber.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "O quadro sumiu da parede e ninguém viu?!",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "susto"
+      },
+      {
+       "quem": "f0",
+       "faz": "grita",
+       "atraso": 0.4
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "O quadro sumiu da parede e ninguém viu?!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O sumiço virou notícia no mundo todo. A Mona Lisa ficou mais famosa que nunca.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "corre-volta"
+      },
+      {
+       "quem": "f0",
+       "faz": "entra",
+       "lado": -1,
+       "dur": 1.2
+      }
+     ],
+     "sfx": [
+      "sino"
+     ],
+     "zoom": 1.4
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "O sumiço virou notícia no mundo todo. A Mona Lisa ficou mais famosa que nunca.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Dois anos depois, ele tentou vender o quadro pra um antiquário, em Florença.",
+     "cam": "prot",
+     "mov": "chicote",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "corre-volta"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Dois anos depois, ele tentou vender o quadro pra um antiquário, em Florença.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Foi preso, e a Mona Lisa voltou pra casa.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "ataca",
+       "para": "prot"
+      },
+      {
+       "quem": "f1",
+       "faz": "comemora",
+       "atraso": 0.5
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Foi preso, e a Mona Lisa voltou pra casa.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "cidade-vitoriana",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Qual obra de arte merece mais fama? Comenta.",
+     "cam": "f1",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Qual obra de arte merece mais fama? Comenta.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}

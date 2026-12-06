@@ -1,0 +1,233 @@
+{
+ "id": "am28-einstein-recusou-presidencia",
+ "ordem": 128,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "tema": "einstein",
+ "titulo": "Pediram pro Einstein ser PRESIDENTE de um país. Ele disse não",
+ "titulo_youtube": "Einstein recusou ser PRESIDENTE de Israel (e a desculpa foi ótima)",
+ "titulo_curto": "EINSTEIN DISSE NÃO",
+ "thumb_texto": "NÃO QUIS SER PRESIDENTE",
+ "descricao": "Em novembro de 1952, depois da morte do primeiro presidente de Israel, Chaim Weizmann, o primeiro-ministro David Ben-Gurion fez ao físico Albert Einstein o convite para ser presidente do país. Einstein recusou por carta, dizendo que lhe faltavam aptidão natural e experiência para lidar com pessoas.",
+ "fonte": "Encyclopaedia Britannica; Albert Einstein Archives (carta de Einstein ao embaixador de Israel, 1952)",
+ "comentario_fixado": "Você aceitaria ser presidente de um país?",
+ "tags": [
+  "einstein",
+  "israel",
+  "1952",
+  "presidente",
+  "fisica",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "einstein",
+  "f": [
+   "jornalista",
+   "executivo",
+   "cidadao"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Pediram pro Einstein ser presidente de um país. Ele disse não.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "camera"
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "regra": "ISRAEL, 1952"
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Pediram pro Einstein ser presidente de um país. Ele disse não.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ]
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Em 1952 morreu o primeiro presidente de Israel, e o governo chamou o cientista mais famoso do mundo.",
+     "cam": "f0",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "entra",
+       "lado": -1,
+       "dur": 1.2
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Em 1952 morreu o primeiro presidente de Israel, e o governo chamou o cientista mais famoso do mundo.",
+   "hora": "dia"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "O senhor aceita, professor? O país inteiro quer.",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "aponta",
+       "para": "prot"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "O senhor aceita, professor? O país inteiro quer.",
+   "hora": "dia"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Eu entendo de equações. De gente, não entendo nada.",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha"
+      }
+     ]
+    }
+   ],
+   "emocao": "misterioso",
+   "clima": "animada",
+   "fala": "Eu entendo de equações. De gente, não entendo nada.",
+   "hora": "dia"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Mas o senhor é o homem mais inteligente do planeta!",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "susto"
+      },
+      {
+       "quem": "f2",
+       "faz": "grita",
+       "atraso": 0.4
+      }
+     ]
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Mas o senhor é o homem mais inteligente do planeta!",
+   "hora": "dia"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Ele recusou por carta, dizendo que não tinha jeito nenhum para lidar com pessoas.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme"
+      }
+     ]
+    }
+   ],
+   "emocao": "misterioso",
+   "clima": "animada",
+   "fala": "Ele recusou por carta, dizendo que não tinha jeito nenhum para lidar com pessoas.",
+   "hora": "dia"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Voltou pra física, onde as equações não discutem com ninguém.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "comemora"
+      },
+      {
+       "quem": "f0",
+       "faz": "danca"
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Voltou pra física, onde as equações não discutem com ninguém.",
+   "hora": "dia"
+  },
+  {
+   "amb": "escritorio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Você aceitaria ser presidente de um país? Comenta.",
+     "cam": "f2",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "f2",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Você aceitaria ser presidente de um país? Comenta.",
+   "hora": "dia"
+  }
+ ]
+}

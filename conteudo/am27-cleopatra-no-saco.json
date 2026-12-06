@@ -1,0 +1,263 @@
+{
+ "id": "am27-cleopatra-no-saco",
+ "ordem": 127,
+ "formato": "aconteceu",
+ "visual": "2.5d",
+ "motor": "3d",
+ "estilo": "noir",
+ "episodio": "ACONTECEU MESMO",
+ "tema": "cleopatra",
+ "titulo": "Cleópatra entrou escondida num SACO pra encontrar César",
+ "titulo_youtube": "Cleópatra foi levada escondida dentro de um SACO até Júlio César (segundo Plutarco)",
+ "titulo_curto": "CLEÓPATRA NO SACO",
+ "thumb_texto": "ENTRADA ESCONDIDA",
+ "descricao": "Segundo o historiador Plutarco, em 48 a.C. Cleópatra, afastada do trono pelo irmão, foi levada escondida, dentro de um saco de roupa de cama carregado por um servo, até o aposento de Júlio César em Alexandria. Os detalhes variam entre as fontes antigas; em filmes a história virou 'um tapete'.",
+ "fonte": "Plutarco, 'Vida de César'; Encyclopaedia Britannica, 'Cleopatra VII'",
+ "comentario_fixado": "Qual a entrada mais ousada que você já viu?",
+ "tags": [
+  "egito",
+  "cleopatra",
+  "julio cesar",
+  "plutarco",
+  "48 a.c.",
+  "aconteceu mesmo",
+  "curiosidades",
+  "historia real"
+ ],
+ "elenco": {
+  "prot": "cleopatra",
+  "f": [
+   "egipcio",
+   "general-romano",
+   "soldado-romano"
+  ],
+  "exato": true
+ },
+ "elenco_fixo": true,
+ "cenas": [
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Cleópatra entrou escondida no palácio, dentro de um saco de cobertas.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "agacha"
+      }
+     ],
+     "sfx": [
+      "impacto"
+     ],
+     "regra": "EGITO, 48 A.C."
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "Cleópatra entrou escondida no palácio, dentro de um saco de cobertas.",
+   "hora": "dia",
+   "presentes": [
+    "f0",
+    "f1",
+    "f2"
+   ],
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O irmão dela tinha tomado o trono. Ela precisava falar com César.",
+     "cam": "prot",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "aponta",
+       "para": "f1"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "O irmão dela tinha tomado o trono. Ela precisava falar com César.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "prot",
+     "texto": "Se eu passar pelos guardas, tem que ser dentro do saco.",
+     "cam": "eu-frente",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "treme"
+      }
+     ]
+    }
+   ],
+   "emocao": "tenso",
+   "clima": "animada",
+   "fala": "Se eu passar pelos guardas, tem que ser dentro do saco.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "f0",
+     "texto": "Rainha, o saco está pesado e cheirando a perfume!",
+     "cam": "f0",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f0",
+       "faz": "corre-volta"
+      },
+      {
+       "quem": "f2",
+       "faz": "susto",
+       "atraso": 0.4
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Rainha, o saco está pesado e cheirando a perfume!",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "O servo largou o saco aos pés de César. E de dentro saiu a rainha.",
+     "cam": "ampla",
+     "mov": "zoom",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "pula"
+      },
+      {
+       "quem": "f1",
+       "faz": "susto",
+       "atraso": 0.5
+      }
+     ],
+     "sfx": [
+      "whoosh"
+     ],
+     "zoom": 1.4
+    }
+   ],
+   "emocao": "surpreso",
+   "clima": "animada",
+   "fala": "O servo largou o saco aos pés de César. E de dentro saiu a rainha.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "f1",
+     "texto": "Isso sim é uma entrada triunfal.",
+     "cam": "f1",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "comemora"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Isso sim é uma entrada triunfal.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Segundo Plutarco, César ficou encantado e ajudou ela a voltar ao trono.",
+     "cam": "prot",
+     "mov": "punch",
+     "acoes": [
+      {
+       "quem": "prot",
+       "faz": "danca"
+      },
+      {
+       "quem": "f0",
+       "faz": "comemora"
+      }
+     ],
+     "sfx": [
+      "plim"
+     ],
+     "carimbo": "ACONTECEU!"
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Segundo Plutarco, César ficou encantado e ajudou ela a voltar ao trono.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  },
+  {
+   "amb": "palacio",
+   "beats": [
+    {
+     "quem": "narrador",
+     "texto": "Qual a entrada mais ousada que você já viu? Comenta.",
+     "cam": "f1",
+     "mov": "recua",
+     "acoes": [
+      {
+       "quem": "f1",
+       "faz": "danca"
+      }
+     ]
+    }
+   ],
+   "emocao": "feliz",
+   "clima": "animada",
+   "fala": "Qual a entrada mais ousada que você já viu? Comenta.",
+   "hora": "dia",
+   "permite": [
+    "epoca"
+   ]
+  }
+ ]
+}
