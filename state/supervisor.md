@@ -1,39 +1,45 @@
-# Supervisor geral - Aconteceu Mesmo (05/12/2026 08:58 UTC)
+# Supervisor geral - Aconteceu Mesmo (06/12/2026 08:48 UTC)
 
 ## Alertas
 
-- 2 pares de Shorts seguidos com o mesmo tema.
+- ESTOQUE total de roteiros liberados: 7 (meta >= 8).
+- Elenco suspeito em am10-guerra-do-balde: perfil 'generico' sem perfil explicito no roteiro.
+- Elenco suspeito em am17-projeto-pombo-missil: perfil 'generico' sem perfil explicito no roteiro.
 
 ## O que fazer
 
-- Nada urgente.
+- Escrever mais roteiros (temas novos, cenarios novos) ate ter pelo menos 8 liberados.
+- Definir 'perfil' explicito (ou criar perfil novo) em am10-guerra-do-balde.
+- Definir 'perfil' explicito (ou criar perfil novo) em am17-projeto-pombo-missil.
 
 ## Estoque liberado (fila)
 
-- 2D: 0 | 3D: 15
-- Por tema: generico=9, napoleao=2, guerra=1, ingles=1, casamento=1, roma=1
+- 2D: 0 | 3D: 7
+- Por tema: generico=7
 
 ## Foco por tema (views/dia, peso 0.5-2.0)
 
 | tema | videos | views/dia | peso |
 |---|---|---|---|
-| encontro | 4 | 2 | 1.919 |
-| roma | 2 | 2 | 1.595 |
-| napoleao | 1 | 2 | 1.472 |
-| nasa | 5 | 1 | 0.947 |
-| europa | 1 | 1 | 0.924 |
-| generico | 3 | 1 | 0.863 |
-| casamento | 4 | 1 | 0.862 |
-| asteroide | 1 | 0 | 0.752 |
+| encontro | 4 | 2 | 2.0 |
+| napoleao | 1 | 2 | 1.373 |
+| roma | 2 | 2 | 1.372 |
+| asteca | 1 | 2 | 1.342 |
+| nasa | 5 | 1 | 1.021 |
+| europa | 1 | 1 | 0.952 |
+| generico | 3 | 1 | 0.914 |
+| casamento | 4 | 1 | 0.905 |
+| asteroide | 1 | 0 | 0.762 |
 | missao-controle | 1 | 0 | 0.667 |
-| samurai | 1 | 0 | 0.667 |
-| entrevista | 6 | 0 | 0.629 |
-| elevador | 2 | 0 | 0.629 |
+| ciencia | 1 | 0 | 0.667 |
+| elevador | 2 | 0 | 0.643 |
+| entrevista | 6 | 0 | 0.616 |
+| samurai | 2 | 0 | 0.5 |
 
 ## Foco por formato
 
 | formato | videos | views/dia | peso |
 |---|---|---|---|
-| aconteceu | 4 | 2 | 1.466 |
-| nao-faca | 16 | 1 | 1.013 |
-| escolha | 11 | 1 | 0.767 |
+| nao-faca | 16 | 1 | 1.084 |
+| aconteceu | 7 | 1 | 1.071 |
+| escolha | 11 | 1 | 0.835 |

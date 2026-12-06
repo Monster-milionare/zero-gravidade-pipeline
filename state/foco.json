@@ -1,26 +1,34 @@
 {
- "atualizado": "05/12/2026 08:58 UTC",
+ "atualizado": "06/12/2026 08:48 UTC",
  "tema_peso": {
-  "generico": 0.863,
-  "nasa": 0.947,
+  "generico": 0.914,
+  "nasa": 1.021,
   "missao-controle": 0.667,
-  "asteroide": 0.752,
-  "europa": 0.924,
-  "encontro": 1.919,
-  "entrevista": 0.629,
-  "casamento": 0.862,
-  "elevador": 0.629,
-  "napoleao": 1.472,
-  "roma": 1.595,
-  "samurai": 0.667
+  "asteroide": 0.762,
+  "europa": 0.952,
+  "encontro": 2.0,
+  "entrevista": 0.616,
+  "casamento": 0.905,
+  "elevador": 0.643,
+  "napoleao": 1.373,
+  "roma": 1.372,
+  "samurai": 0.5,
+  "asteca": 1.342,
+  "ciencia": 0.667
  },
  "formato_peso": {
-  "escolha": 0.767,
-  "nao-faca": 1.013,
-  "aconteceu": 1.466
+  "escolha": 0.835,
+  "nao-faca": 1.084,
+  "aconteceu": 1.071
  },
  "alertas": [
-  "2 pares de Shorts seguidos com o mesmo tema."
+  "ESTOQUE total de roteiros liberados: 7 (meta >= 8).",
+  "Elenco suspeito em am10-guerra-do-balde: perfil 'generico' sem perfil explicito no roteiro.",
+  "Elenco suspeito em am17-projeto-pombo-missil: perfil 'generico' sem perfil explicito no roteiro."
  ],
- "tarefas": []
+ "tarefas": [
+  "Escrever mais roteiros (temas novos, cenarios novos) ate ter pelo menos 8 liberados.",
+  "Definir 'perfil' explicito (ou criar perfil novo) em am10-guerra-do-balde.",
+  "Definir 'perfil' explicito (ou criar perfil novo) em am17-projeto-pombo-missil."
+ ]
 }
