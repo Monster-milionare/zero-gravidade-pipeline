@@ -1,43 +1,13 @@
 {
- "data": "2026-12-06",
+ "data": "2026-12-07",
  "shorts": [
   {
    "slot": 0,
-   "id": "am20-napoleao-nao-era-baixinho",
+   "id": "am23-guerra-dos-bolos-mexico",
    "motor": "3d",
-   "publicar_em": "2026-12-06T10:00:00Z"
-  },
-  {
-   "slot": 1,
-   "id": "am08-wojtek-urso-soldado",
-   "motor": "3d",
-   "publicar_em": "2026-12-06T14:10:00Z"
-  },
-  {
-   "slot": 2,
-   "id": "am15-guerra-do-porco",
-   "motor": "3d",
-   "publicar_em": "2026-12-06T16:05:00Z"
-  },
-  {
-   "slot": 4,
-   "id": "am25-gatos-dos-correios",
-   "motor": "3d",
-   "publicar_em": "2026-12-06T21:00:00Z"
-  },
-  {
-   "slot": 3,
-   "id": "am17-projeto-pombo-missil",
-   "motor": "3d",
-   "publicar_em": "2026-12-06T21:15:00Z"
-  },
-  {
-   "slot": 5,
-   "id": "am29-newton-detetive-da-moeda",
-   "motor": "3d",
-   "publicar_em": "2026-12-07T01:10:00Z"
+   "publicar_em": "2026-12-07T16:00:00Z"
   }
  ],
  "longo": null,
- "gerado_em": "2026-12-06T21:55:05+00:00"
+ "gerado_em": "2026-12-07T08:04:41+00:00"
 }
