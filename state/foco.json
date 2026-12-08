@@ -1,25 +1,29 @@
 {
- "atualizado": "07/12/2026 09:44 UTC",
+ "atualizado": "08/12/2026 11:49 UTC",
  "tema_peso": {
-  "generico": 1.001,
-  "nasa": 1.015,
+  "generico": 0.914,
+  "nasa": 1.066,
   "missao-controle": 0.667,
-  "asteroide": 0.761,
-  "europa": 0.95,
+  "asteroide": 0.768,
+  "europa": 0.97,
   "encontro": 2.0,
-  "entrevista": 0.604,
-  "casamento": 1.419,
-  "elevador": 0.642,
-  "napoleao": 0.704,
-  "roma": 1.234,
-  "samurai": 0.5,
-  "asteca": 1.082,
-  "ciencia": 0.667
+  "entrevista": 0.629,
+  "casamento": 1.207,
+  "elevador": 0.652,
+  "napoleao": 0.82,
+  "roma": 1.125,
+  "samurai": 0.584,
+  "asteca": 0.984,
+  "ciencia": 0.667,
+  "ingles": 1.776,
+  "guerra": 1.092,
+  "newton-detetive": 0.667,
+  "gatos-do-correio": 0.667
  },
  "formato_peso": {
-  "escolha": 0.83,
-  "nao-faca": 1.072,
-  "aconteceu": 1.066
+  "escolha": 0.877,
+  "nao-faca": 1.139,
+  "aconteceu": 0.953
  },
  "alertas": [
   "Elenco suspeito em am10-guerra-do-balde: perfil 'generico' sem perfil explicito no roteiro.",

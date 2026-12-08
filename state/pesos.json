@@ -1,17 +1,17 @@
 {
  "estilos": {
-  "epico": 1.207,
-  "neon": 0.713,
-  "noir": 0.95,
-  "aquarela": 1.015
+  "epico": 1.274,
+  "neon": 0.727,
+  "noir": 0.876,
+  "aquarela": 1.079
  },
  "formatos": {
-  "escolha": 0.83,
-  "nao-faca": 1.072,
-  "aconteceu": 1.066
+  "escolha": 0.877,
+  "nao-faca": 1.139,
+  "aconteceu": 0.953
  },
- "amostra": 39,
- "media_views_dia": 0.9,
- "atualizado": "2026-12-07T09:44+00:00",
+ "amostra": 44,
+ "media_views_dia": 0.8,
+ "atualizado": "2026-12-08T11:49+00:00",
  "fonte_views": "oauth"
 }

@@ -1,4 +1,4 @@
-# Supervisor geral - Aconteceu Mesmo (07/12/2026 09:44 UTC)
+# Supervisor geral - Aconteceu Mesmo (08/12/2026 11:49 UTC)
 
 ## Alertas
 
@@ -12,32 +12,36 @@
 
 ## Estoque liberado (fila)
 
-- 2D: 0 | 3D: 21
-- Por tema: generico=10, entrevista=2, ingles=2, ratos-no-tribunal=1, titanic=1, futuro=1, mona-lisa=1, cleopatra=1, einstein=1, dino=1
+- 2D: 0 | 3D: 20
+- Por tema: generico=10, entrevista=2, ingles=2, ratos-no-tribunal=1, titanic=1, futuro=1, mona-lisa=1, cleopatra=1, dino=1
 
 ## Foco por tema (views/dia, peso 0.5-2.0)
 
 | tema | videos | views/dia | peso |
 |---|---|---|---|
 | encontro | 4 | 2 | 2.0 |
-| casamento | 5 | 1 | 1.419 |
-| roma | 3 | 1 | 1.234 |
-| asteca | 1 | 1 | 1.082 |
-| nasa | 5 | 1 | 1.015 |
-| generico | 4 | 1 | 1.001 |
-| europa | 1 | 1 | 0.95 |
-| asteroide | 1 | 0 | 0.761 |
-| napoleao | 3 | 0 | 0.704 |
+| ingles | 1 | 3 | 1.776 |
+| casamento | 5 | 1 | 1.207 |
+| roma | 3 | 1 | 1.125 |
+| guerra | 1 | 1 | 1.092 |
+| nasa | 5 | 1 | 1.066 |
+| asteca | 1 | 1 | 0.984 |
+| europa | 1 | 1 | 0.97 |
+| generico | 5 | 1 | 0.914 |
+| napoleao | 3 | 1 | 0.82 |
+| asteroide | 1 | 0 | 0.768 |
 | missao-controle | 1 | 0 | 0.667 |
 | ciencia | 1 | 0 | 0.667 |
-| elevador | 2 | 0 | 0.642 |
-| entrevista | 6 | 0 | 0.604 |
-| samurai | 2 | 0 | 0.5 |
+| newton-detetive | 1 | 0 | 0.667 |
+| gatos-do-correio | 1 | 0 | 0.667 |
+| elevador | 2 | 0 | 0.652 |
+| entrevista | 6 | 0 | 0.629 |
+| samurai | 2 | 0 | 0.584 |
 
 ## Foco por formato
 
 | formato | videos | views/dia | peso |
 |---|---|---|---|
-| nao-faca | 16 | 1 | 1.072 |
-| aconteceu | 12 | 1 | 1.066 |
-| escolha | 11 | 1 | 0.83 |
+| nao-faca | 16 | 1 | 1.139 |
+| aconteceu | 17 | 1 | 0.953 |
+| escolha | 11 | 1 | 0.877 |
