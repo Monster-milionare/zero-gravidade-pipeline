@@ -1,4 +1,4 @@
-# Supervisor geral - Aconteceu Mesmo (09/12/2026 12:40 UTC)
+# Supervisor geral - Aconteceu Mesmo (10/12/2026 15:19 UTC)
 
 ## Alertas
 
@@ -20,30 +20,30 @@
 | tema | videos | views/dia | peso |
 |---|---|---|---|
 | encontro | 4 | 2 | 2.0 |
-| ingles | 1 | 2 | 1.448 |
-| casamento | 5 | 1 | 1.177 |
-| nasa | 5 | 1 | 1.147 |
-| roma | 3 | 1 | 1.146 |
-| europa | 1 | 1 | 1.002 |
-| asteca | 1 | 1 | 1.002 |
-| generico | 5 | 1 | 0.965 |
-| napoleao | 3 | 1 | 0.907 |
-| guerra-dos-bolos | 1 | 1 | 0.907 |
-| newton-detetive | 1 | 0 | 0.847 |
-| asteroide | 1 | 0 | 0.778 |
-| entrevista | 6 | 0 | 0.669 |
-| elevador | 2 | 0 | 0.668 |
+| nasa | 5 | 1 | 1.219 |
+| casamento | 5 | 1 | 1.219 |
+| roma | 3 | 1 | 1.198 |
+| europa | 1 | 1 | 1.03 |
+| asteca | 1 | 1 | 1.03 |
+| generico | 5 | 1 | 0.966 |
+| ingles | 2 | 1 | 0.957 |
+| napoleao | 3 | 0 | 0.835 |
+| guerra-dos-bolos | 1 | 0 | 0.829 |
+| asteroide | 1 | 0 | 0.788 |
+| entrevista | 6 | 0 | 0.704 |
+| elevador | 2 | 0 | 0.681 |
 | missao-controle | 1 | 0 | 0.667 |
 | ciencia | 1 | 0 | 0.667 |
 | guerra | 1 | 0 | 0.667 |
+| newton-detetive | 1 | 0 | 0.667 |
 | gatos-do-correio | 1 | 0 | 0.667 |
 | einstein | 1 | 0 | 0.667 |
-| samurai | 2 | 0 | 0.584 |
+| samurai | 2 | 0 | 0.591 |
 
 ## Foco por formato
 
 | formato | videos | views/dia | peso |
 |---|---|---|---|
-| nao-faca | 16 | 1 | 1.247 |
-| escolha | 11 | 1 | 0.953 |
-| aconteceu | 19 | 1 | 0.818 |
+| nao-faca | 16 | 1 | 1.341 |
+| escolha | 11 | 1 | 1.019 |
+| aconteceu | 20 | 0 | 0.71 |
