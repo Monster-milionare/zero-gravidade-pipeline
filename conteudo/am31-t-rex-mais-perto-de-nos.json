@@ -72,7 +72,8 @@
     {
      "quem": "narrador",
      "texto": "O estegossauro viveu uns cento e cinquenta milhões de anos atrás.",
-     "cam": "f1",
+     "cam": "ampla",
+     "zoom": 1.4,
      "mov": "zoom",
      "acoes": [
       {
@@ -150,7 +151,8 @@
     {
      "quem": "narrador",
      "texto": "Ou seja: o estegossauro já era fóssil quando o tiranossauro nasceu.",
-     "cam": "f1",
+     "cam": "ampla",
+     "zoom": 1.4,
      "mov": "punch",
      "acoes": [
       {
