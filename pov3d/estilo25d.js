@@ -346,7 +346,7 @@
     for (const ac of acoes) {
       if (t >= ac.t1) continue;
       const u = t - ac.t0;
-      if (ac.faz === 'pula') { p.y += Math.abs(Math.sin(u * Math.PI / 0.55)) * (d.o.bicho ? 0.4 : 0.9); p.bE = -2.4; p.bD = 2.4; }
+      if (ac.faz === 'pula') { p.y += Math.abs(Math.sin(u * Math.PI / 0.55)) * (d.o && d.o.bicho ? 0.4 : 0.9); p.bE = -2.4; p.bD = 2.4; }
       if (ac.faz === 'voa') { p.y += Math.min(1, u / 0.5) * 1.6 + Math.sin(t * 7) * 0.2; }
       if (ac.faz === 'gira') c.rotation.y += u * 14;
       if (ac.faz === 'entra' || ac.faz === 'foge' || ac.faz === 'corre-volta' || ac.faz === 'persegue') { p.y += Math.abs(Math.sin(u * 16)) * 0.12; p.bE = 0.25 + Math.sin(u * 16) * 0.9; p.bD = -0.25 + Math.sin(u * 16) * 0.9; }
