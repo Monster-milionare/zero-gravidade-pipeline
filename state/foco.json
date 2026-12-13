@@ -1,33 +1,33 @@
 {
- "atualizado": "12/12/2026 15:33 UTC",
+ "atualizado": "13/12/2026 14:22 UTC",
  "tema_peso": {
-  "generico": 0.892,
-  "nasa": 1.126,
+  "generico": 0.945,
+  "nasa": 1.133,
   "missao-controle": 0.667,
   "asteroide": 0.776,
-  "europa": 0.993,
+  "europa": 0.996,
   "encontro": 2.0,
-  "entrevista": 0.658,
-  "casamento": 1.172,
-  "elevador": 0.663,
-  "napoleao": 0.792,
-  "roma": 1.38,
+  "entrevista": 0.662,
+  "casamento": 1.18,
+  "elevador": 0.665,
+  "napoleao": 0.795,
+  "roma": 1.454,
   "samurai": 0.582,
-  "asteca": 0.993,
+  "asteca": 0.996,
   "ciencia": 0.667,
-  "ingles": 0.99,
+  "ingles": 0.994,
   "guerra": 0.667,
   "newton-detetive": 0.667,
   "gatos-do-correio": 0.667,
-  "guerra-dos-bolos": 0.776,
+  "guerra-dos-bolos": 0.886,
   "einstein": 0.667,
-  "dino": 1.868,
-  "ratos-no-tribunal": 1.102
+  "dino": 1.62,
+  "ratos-no-tribunal": 0.894
  },
  "formato_peso": {
-  "escolha": 0.933,
-  "nao-faca": 1.218,
-  "aconteceu": 0.873
+  "escolha": 0.939,
+  "nao-faca": 1.227,
+  "aconteceu": 0.862
  },
  "alertas": [
   "Elenco suspeito em am17-projeto-pombo-missil: perfil 'generico' sem perfil explicito no roteiro."
