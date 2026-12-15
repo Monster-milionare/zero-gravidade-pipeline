@@ -1,41 +1,40 @@
 {
- "atualizado": "14/12/2026 15:32 UTC",
+ "atualizado": "15/12/2026 20:15 UTC",
  "tema_peso": {
-  "generico": 0.905,
-  "nasa": 1.082,
+  "generico": 1.09,
+  "nasa": 1.074,
   "missao-controle": 0.667,
-  "asteroide": 0.77,
-  "europa": 0.976,
+  "asteroide": 0.769,
+  "europa": 0.973,
   "encontro": 2.0,
-  "entrevista": 0.637,
-  "casamento": 1.127,
-  "elevador": 0.655,
-  "napoleao": 0.772,
-  "roma": 1.949,
+  "entrevista": 0.633,
+  "casamento": 1.162,
+  "elevador": 0.653,
+  "napoleao": 0.768,
+  "roma": 1.933,
   "samurai": 0.577,
-  "asteca": 0.976,
+  "asteca": 0.973,
   "ciencia": 0.667,
-  "ingles": 0.965,
+  "ingles": 0.96,
   "guerra": 0.667,
   "newton-detetive": 0.667,
-  "gatos-do-correio": 0.667,
-  "guerra-dos-bolos": 0.976,
-  "einstein": 0.667,
-  "dino": 1.317,
-  "ratos-no-tribunal": 0.944,
-  "titanic": 1.122
+  "gatos-do-correio": 0.769,
+  "guerra-dos-bolos": 0.973,
+  "einstein": 0.769,
+  "dino": 1.28,
+  "ratos-no-tribunal": 0.871,
+  "titanic": 0.938,
+  "mona-lisa": 0.667
  },
  "formato_peso": {
-  "escolha": 0.893,
-  "nao-faca": 1.161,
-  "aconteceu": 0.94
+  "escolha": 0.885,
+  "nao-faca": 1.15,
+  "aconteceu": 0.955
  },
  "alertas": [
-  "Elenco suspeito em am17-projeto-pombo-missil: perfil 'generico' sem perfil explicito no roteiro.",
   "Elenco suspeito em am02-guerra-dos-emus: perfil 'generico' sem perfil explicito no roteiro."
  ],
  "tarefas": [
-  "Definir 'perfil' explicito (ou criar perfil novo) em am17-projeto-pombo-missil.",
   "Definir 'perfil' explicito (ou criar perfil novo) em am02-guerra-dos-emus."
  ]
 }
