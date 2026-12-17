@@ -1,31 +1,31 @@
-# Placar do Plano B - 16/12/2026 12:19 UTC
+# Placar do Plano B - 17/12/2026 07:10 UTC
 
-Fonte das views: oauth. Videos medidos (20h+ no ar): 52. Media geral: 0.8 views/dia (janela de 4 dias).
+Fonte das views: oauth. Videos medidos (20h+ no ar): 53. Media geral: 0.8 views/dia (janela de 4 dias).
 
 
 ## Estilos de edicao
 
 | nome | videos | views/dia | peso |
 |---|---|---|---|
-| epico | 6 | 1.1 | 1.308 |
-| aquarela | 17 | 0.9 | 1.111 |
-| noir | 27 | 0.7 | 0.879 |
-| neon | 2 | 0.4 | 0.735 |
+| epico | 6 | 1.1 | 1.286 |
+| aquarela | 17 | 0.9 | 1.091 |
+| noir | 28 | 0.7 | 0.902 |
+| neon | 2 | 0.4 | 0.73 |
 
 ## Formatos
 
 | nome | videos | views/dia | peso |
 |---|---|---|---|
-| nao-faca | 16 | 1.0 | 1.173 |
-| aconteceu | 25 | 0.7 | 0.932 |
-| escolha | 11 | 0.7 | 0.901 |
+| nao-faca | 16 | 1.0 | 1.151 |
+| aconteceu | 26 | 0.8 | 0.956 |
+| escolha | 11 | 0.7 | 0.886 |
 
 ## Ultimos videos
 
 | video | estilo | formato | views |
 |---|---|---|---|
 | Cleópatra entrou escondida num SACO pra encontrar César | noir | aconteceu | 0 |
-| O ketchup já foi vendido como REMÉDIO | noir | aconteceu | 2 |
+| O ketchup já foi vendido como REMÉDIO | noir | aconteceu | 3 |
 | A Austrália declarou GUERRA contra pássaros e PERDEU | noir | aconteceu | 2 |
 | Roubaram a Mona Lisa e NINGUÉM percebeu por um dia | noir | aconteceu | 0 |
 | Ela sobreviveu a 3 NAUFRÁGIOS, incluindo o Titanic | noir | aconteceu | 2 |
